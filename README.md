@@ -37,26 +37,40 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 20:08 UTC** · 当前已核验采用仓库：**1575** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 21:08 UTC** · 当前已核验采用仓库：**1589** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 19:34 UTC → 2026-12-23 20:08 UTC）
+### 最近一轮变更（2026-12-23 20:08 UTC → 2026-12-23 21:08 UTC）
 
-- **新增采用：** +0 个
-- **撤换 / 移除：** -1 个
-- **净变化：** -1 个
+- **新增采用：** +14 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +14 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`ZackO2o/WenFeng`](https://github.com/ZackO2o/WenFeng)（★ 87）
+- [`seefun/sleep-is-all-you-need`](https://github.com/seefun/sleep-is-all-you-need)（★ 35）
+- [`The-garden-of-sinner/token-trace`](https://github.com/The-garden-of-sinner/token-trace)（★ 5）
+- [`llxisdsh/const-api-public`](https://github.com/llxisdsh/const-api-public)（★ 5）
+- [`Beonyst/RawQuick`](https://github.com/Beonyst/RawQuick)（★ 4）
+- [`iceBear67/bearbot`](https://github.com/iceBear67/bearbot)（★ 3）
+- [`Nana7mi0721/dsh-comfyui-agent`](https://github.com/Nana7mi0721/dsh-comfyui-agent)（★ 2）
+- [`badblood141/spark-inference-engine`](https://github.com/badblood141/spark-inference-engine)（★ 0）
+- [`bvdlingen/OpeningBell`](https://github.com/bvdlingen/OpeningBell)（★ 0）
+- [`RICHARDwuxiaofei/Motorsport`](https://github.com/RICHARDwuxiaofei/Motorsport)（★ 0）
+- [`k25c2yf/7z-file-run`](https://github.com/k25c2yf/7z-file-run)（★ 0）
+- [`zschwendi/RevenueDawg`](https://github.com/zschwendi/RevenueDawg)（★ 0）
+- [`Axleonex/mit-ncog`](https://github.com/Axleonex/mit-ncog)（★ 0）
+- [`KoperPlie/Koisuru-Music`](https://github.com/KoperPlie/Koisuru-Music)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`PerfectFriend/MirMir-NeXXuS`](https://github.com/PerfectFriend/MirMir-NeXXuS)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 21:08 UTC | 整点自动 | +14 | -0 | +14 | 1589 |
 | 2026-12-23 20:08 UTC | 整点自动 | +0 | -1 | -1 | 1575 |
 | 2026-12-23 19:34 UTC | 整点自动 | +2 | -0 | +2 | 1576 |
 | 2026-12-23 19:08 UTC | 整点自动 | +10 | -2 | +8 | 1574 |
@@ -66,7 +80,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 15:08 UTC | 整点自动 | +26 | -1 | +25 | 1523 |
 | 2026-12-23 14:08 UTC | 整点自动 | +21 | -2 | +19 | 1498 |
 | 2026-12-23 13:08 UTC | 整点自动 | +7 | -0 | +7 | 1479 |
-| 2026-12-23 12:15 UTC | 整点自动 | +12 | -0 | +12 | 1472 |
 <!-- MITNC-CHANGES:END -->
 
 ---
