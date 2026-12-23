@@ -37,27 +37,27 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 19:34 UTC** · 当前已核验采用仓库：**1576** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 20:08 UTC** · 当前已核验采用仓库：**1575** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 19:08 UTC → 2026-12-23 19:34 UTC）
+### 最近一轮变更（2026-12-23 19:34 UTC → 2026-12-23 20:08 UTC）
 
-- **新增采用：** +2 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +2 个
+- **新增采用：** +0 个
+- **撤换 / 移除：** -1 个
+- **净变化：** -1 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`PerfectFriend/MirMir-NeXXuS`](https://github.com/PerfectFriend/MirMir-NeXXuS)（★ 0）
-- [`Second-Axis/loxomi`](https://github.com/Second-Axis/loxomi)（★ 0）
+本轮无新确认的采用仓库。
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`PerfectFriend/MirMir-NeXXuS`](https://github.com/PerfectFriend/MirMir-NeXXuS)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 20:08 UTC | 整点自动 | +0 | -1 | -1 | 1575 |
 | 2026-12-23 19:34 UTC | 整点自动 | +2 | -0 | +2 | 1576 |
 | 2026-12-23 19:08 UTC | 整点自动 | +10 | -2 | +8 | 1574 |
 | 2026-12-23 18:08 UTC | 整点自动 | +9 | -0 | +9 | 1566 |
@@ -67,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 14:08 UTC | 整点自动 | +21 | -2 | +19 | 1498 |
 | 2026-12-23 13:08 UTC | 整点自动 | +7 | -0 | +7 | 1479 |
 | 2026-12-23 12:15 UTC | 整点自动 | +12 | -0 | +12 | 1472 |
-| 2026-12-23 12:08 UTC | 整点自动 | +21 | -0 | +21 | 1460 |
 <!-- MITNC-CHANGES:END -->
 
 ---
