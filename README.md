@@ -37,50 +37,51 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 10:08 UTC** · 当前已核验采用仓库：**1406** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 11:08 UTC** · 当前已核验采用仓库：**1439** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 09:08 UTC → 2026-12-23 10:08 UTC）
+### 最近一轮变更（2026-12-23 10:08 UTC → 2026-12-23 11:08 UTC）
 
-- **新增采用：** +33 个
+- **新增采用：** +34 个
 - **撤换 / 移除：** -1 个
-- **净变化：** +32 个
+- **净变化：** +33 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`chancetop-com/core-ai`](https://github.com/chancetop-com/core-ai)（★ 19）
-- [`LiJiangMingddd/trae-magpie-bridge`](https://github.com/LiJiangMingddd/trae-magpie-bridge)（★ 2）
-- [`Proton1917/open-agent-harness`](https://github.com/Proton1917/open-agent-harness)（★ 1）
-- [`Drwho9726/opencode-local-addons`](https://github.com/Drwho9726/opencode-local-addons)（★ 1）
-- [`yehoshu1/environ`](https://github.com/yehoshu1/environ)（★ 0）
-- [`RareVoyager/codex-routing-detector`](https://github.com/RareVoyager/codex-routing-detector)（★ 0）
-- [`NPRMB/geely-galaxy-l6-dash`](https://github.com/NPRMB/geely-galaxy-l6-dash)（★ 0）
-- [`yuunnn-w/opi5max-memperf`](https://github.com/yuunnn-w/opi5max-memperf)（★ 0）
-- [`yuunnn-w/deepseek-harness-win7`](https://github.com/yuunnn-w/deepseek-harness-win7)（★ 0）
-- [`KidIkaros/vallum-protocol`](https://github.com/KidIkaros/vallum-protocol)（★ 0）
-- [`Proton1917/Router`](https://github.com/Proton1917/Router)（★ 0）
-- [`Proton1917/video-format-converter`](https://github.com/Proton1917/video-format-converter)（★ 0）
-- [`Proton1917/Pro-API`](https://github.com/Proton1917/Pro-API)（★ 0）
-- [`Proton1917/gomoku-alphazero-ai`](https://github.com/Proton1917/gomoku-alphazero-ai)（★ 0）
-- [`1wu-davy-2/folk-customs`](https://github.com/1wu-davy-2/folk-customs)（★ 0）
-- [`hewenyu/lighthop`](https://github.com/hewenyu/lighthop)（★ 0）
-- [`JimLuan/Sona`](https://github.com/JimLuan/Sona)（★ 0）
-- [`Shangshui0302/nixos-openstick-msm8916-jz02v10`](https://github.com/Shangshui0302/nixos-openstick-msm8916-jz02v10)（★ 0）
-- [`uaeiii/DayN1b`](https://github.com/uaeiii/DayN1b)（★ 0）
-- [`alexpospekhov/muse-glimmer-apple-silicon`](https://github.com/alexpospekhov/muse-glimmer-apple-silicon)（★ 0）
-- [`ccncana/dsh-effort-gpt-skin`](https://github.com/ccncana/dsh-effort-gpt-skin)（★ 0）
-- [`xirhxq/una`](https://github.com/xirhxq/una)（★ 0）
-- [`KidIkaros/OriginSDK`](https://github.com/KidIkaros/OriginSDK)（★ 0）
-- [`jianbingguozx/Lumina-Todo`](https://github.com/jianbingguozx/Lumina-Todo)（★ 0）
-- [`Evefliver/CageUGC`](https://github.com/Evefliver/CageUGC)（★ 0）
+- [`icts-hub/stronghold-link`](https://github.com/icts-hub/stronghold-link)（★ 2）
+- [`pestopoppa/epyc-root`](https://github.com/pestopoppa/epyc-root)（★ 2）
+- [`Tyupoi-Chronoce/CKtree256`](https://github.com/Tyupoi-Chronoce/CKtree256)（★ 1）
+- [`KidIkaros/vallum`](https://github.com/KidIkaros/vallum)（★ 1）
+- [`NPRMB/geely-galaxy-l6-vhal-signals`](https://github.com/NPRMB/geely-galaxy-l6-vhal-signals)（★ 1）
+- [`Anestis271/Apogee`](https://github.com/Anestis271/Apogee)（★ 1）
+- [`pestopoppa/epyc-inference-research`](https://github.com/pestopoppa/epyc-inference-research)（★ 1）
+- [`CCL9295/comfyui-skills`](https://github.com/CCL9295/comfyui-skills)（★ 0）
+- [`icts-hub/explorer-folder-size`](https://github.com/icts-hub/explorer-folder-size)（★ 0）
+- [`icts-hub/GlassClass`](https://github.com/icts-hub/GlassClass)（★ 0）
+- [`NERONEEO/cn-procurement-crawler-skill`](https://github.com/NERONEEO/cn-procurement-crawler-skill)（★ 0）
+- [`Zero0-A/dayouworked`](https://github.com/Zero0-A/dayouworked)（★ 0）
+- [`AnfieldCorsair/AiLogHelper-Extension`](https://github.com/AnfieldCorsair/AiLogHelper-Extension)（★ 0）
+- [`Adriel-z/LiteCap`](https://github.com/Adriel-z/LiteCap)（★ 0）
+- [`lcrep/layTheSpire-HarmonyOS`](https://github.com/lcrep/layTheSpire-HarmonyOS)（★ 0）
+- [`KidIkaros/cs-course-skills`](https://github.com/KidIkaros/cs-course-skills)（★ 0）
+- [`KidIkaros/origin-tools`](https://github.com/KidIkaros/origin-tools)（★ 0）
+- [`KidIkaros/hnet-qwen-adapter`](https://github.com/KidIkaros/hnet-qwen-adapter)（★ 0）
+- [`NozdormuCDN/zephrys`](https://github.com/NozdormuCDN/zephrys)（★ 0）
+- [`NozdormuCDN/dredge`](https://github.com/NozdormuCDN/dredge)（★ 0）
+- [`aimierbear/btcvsm7`](https://github.com/aimierbear/btcvsm7)（★ 0）
+- [`bobmcmxciv/SimpleWorm`](https://github.com/bobmcmxciv/SimpleWorm)（★ 0）
+- [`bobmcmxciv/LEGO_Park`](https://github.com/bobmcmxciv/LEGO_Park)（★ 0）
+- [`bobmcmxciv/senlinji-mod`](https://github.com/bobmcmxciv/senlinji-mod)（★ 0）
+- [`bobmcmxciv/local-ai-bench`](https://github.com/bobmcmxciv/local-ai-bench)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`GPLaider/libusboid`](https://github.com/GPLaider/libusboid)（★ 0） — 原文件 `LICENSE`
+- [`GYiyouth/Gemini-Dancing-lolly`](https://github.com/GYiyouth/Gemini-Dancing-lolly)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 11:08 UTC | 整点自动 | +34 | -1 | +33 | 1439 |
 | 2026-12-23 10:08 UTC | 整点自动 | +33 | -1 | +32 | 1406 |
 | 2026-12-23 09:08 UTC | 整点自动 | +4 | -0 | +4 | 1374 |
 | 2026-12-23 08:54 UTC | 整点自动 | +1 | -1 | +0 | 1370 |
@@ -90,7 +91,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 06:00 UTC | 整点自动 | +2 | -0 | +2 | 1283 |
 | 2026-12-23 05:52 UTC | 整点自动 | +0 | -0 | +0 | 1281 |
 | 2026-12-23 05:46 UTC | 整点自动 | +6 | -0 | +6 | 1281 |
-| 2026-12-23 05:17 UTC | 整点自动 | +1 | -0 | +1 | 1275 |
 <!-- MITNC-CHANGES:END -->
 
 ---
