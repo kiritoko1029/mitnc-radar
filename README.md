@@ -37,50 +37,38 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 15:08 UTC** · 当前已核验采用仓库：**1523** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 16:08 UTC** · 当前已核验采用仓库：**1535** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 14:08 UTC → 2026-12-23 15:08 UTC）
+### 最近一轮变更（2026-12-23 15:08 UTC → 2026-12-23 16:08 UTC）
 
-- **新增采用：** +26 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +25 个
+- **新增采用：** +12 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +12 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`NemoAir/AutoLayoutFlowDemo`](https://github.com/NemoAir/AutoLayoutFlowDemo)（★ 23）
-- [`NemoAir/CustomizeAlertView`](https://github.com/NemoAir/CustomizeAlertView)（★ 12）
-- [`NemoAir/CoreAnimationLearn`](https://github.com/NemoAir/CoreAnimationLearn)（★ 5）
-- [`NemoAir/NemoStatusPrompt`](https://github.com/NemoAir/NemoStatusPrompt)（★ 4）
-- [`NemoAir/palantir-demo`](https://github.com/NemoAir/palantir-demo)（★ 2）
-- [`ChanticosFire/codol-airedux-319`](https://github.com/ChanticosFire/codol-airedux-319)（★ 1）
-- [`misanthropic-labs/noclaude`](https://github.com/misanthropic-labs/noclaude)（★ 0）
-- [`Shrimpl-Language/lsp-shrimpl-lang`](https://github.com/Shrimpl-Language/lsp-shrimpl-lang)（★ 0）
-- [`Shrimpl-Language/shrimpl-2.0`](https://github.com/Shrimpl-Language/shrimpl-2.0)（★ 0）
-- [`yumiru11/neiro`](https://github.com/yumiru11/neiro)（★ 0）
-- [`LXinH3RT/PAVL`](https://github.com/LXinH3RT/PAVL)（★ 0）
-- [`MagicianEW/netsentry`](https://github.com/MagicianEW/netsentry)（★ 0）
-- [`sabo-li/phicomm-scale-gateway`](https://github.com/sabo-li/phicomm-scale-gateway)（★ 0）
-- [`Dakara-Official/EvoMatter`](https://github.com/Dakara-Official/EvoMatter)（★ 0）
-- [`shuryak/changelist-behavior-plugin`](https://github.com/shuryak/changelist-behavior-plugin)（★ 0）
-- [`ChanticosFire/ham-log-generator-template`](https://github.com/ChanticosFire/ham-log-generator-template)（★ 0）
-- [`ChanticosFire/ChanticosFire.github.io`](https://github.com/ChanticosFire/ChanticosFire.github.io)（★ 0）
-- [`YukiKaguraA/dsh-esjzone`](https://github.com/YukiKaguraA/dsh-esjzone)（★ 0）
-- [`roselle-luo/qq-thesis-bot`](https://github.com/roselle-luo/qq-thesis-bot)（★ 0）
-- [`wkcs/ZeroView`](https://github.com/wkcs/ZeroView)（★ 0）
-- [`rtxryr/PairOffice`](https://github.com/rtxryr/PairOffice)（★ 0）
-- [`xiaojinwen/byd-double-row-btn`](https://github.com/xiaojinwen/byd-double-row-btn)（★ 0）
-- [`3490421788-droid/spec-gate`](https://github.com/3490421788-droid/spec-gate)（★ 0）
-- [`3490421788-droid/doc-batch`](https://github.com/3490421788-droid/doc-batch)（★ 0）
-- [`johnciavarella/photo-timestamp-extractor`](https://github.com/johnciavarella/photo-timestamp-extractor)（★ 0）
+- [`zhui54/MRGA`](https://github.com/zhui54/MRGA)（★ 1）
+- [`sricottlyu/NonokaBot`](https://github.com/sricottlyu/NonokaBot)（★ 0）
+- [`sanad4k/PIE`](https://github.com/sanad4k/PIE)（★ 0）
+- [`keellang/keel-lint`](https://github.com/keellang/keel-lint)（★ 0）
+- [`keellang/keel-lsp`](https://github.com/keellang/keel-lsp)（★ 0）
+- [`keellang/keel-fmt`](https://github.com/keellang/keel-fmt)（★ 0）
+- [`keellang/keel-playground`](https://github.com/keellang/keel-playground)（★ 0）
+- [`keellang/scoop-bucket`](https://github.com/keellang/scoop-bucket)（★ 0）
+- [`keellang/homebrew-tap`](https://github.com/keellang/homebrew-tap)（★ 0）
+- [`NERONEEO/revise-english-paper`](https://github.com/NERONEEO/revise-english-paper)（★ 0）
+- [`NoFires/victoria3-performance-improvement`](https://github.com/NoFires/victoria3-performance-improvement)（★ 0）
+- [`bandu-studio/bandu-studio.github.io`](https://github.com/bandu-studio/bandu-studio.github.io)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`Anestis271/Apogee`](https://github.com/Anestis271/Apogee)（★ 1） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 16:08 UTC | 整点自动 | +12 | -0 | +12 | 1535 |
 | 2026-12-23 15:08 UTC | 整点自动 | +26 | -1 | +25 | 1523 |
 | 2026-12-23 14:08 UTC | 整点自动 | +21 | -2 | +19 | 1498 |
 | 2026-12-23 13:08 UTC | 整点自动 | +7 | -0 | +7 | 1479 |
@@ -90,7 +78,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 10:08 UTC | 整点自动 | +33 | -1 | +32 | 1406 |
 | 2026-12-23 09:08 UTC | 整点自动 | +4 | -0 | +4 | 1374 |
 | 2026-12-23 08:54 UTC | 整点自动 | +1 | -1 | +0 | 1370 |
-| 2026-12-23 08:52 UTC | 整点自动 | +82 | -0 | +82 | 1370 |
 <!-- MITNC-CHANGES:END -->
 
 ---
