@@ -1,0 +1,70 @@
+name: MITNC hourly scan and Pages deploy
+
+on:
+  schedule:
+    # 每小时第 7 分钟（UTC 与本地分钟偏移一致），避开 GitHub 整点拥塞。
+    - cron: '7 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mitnc-hourly-pages
+  cancel-in-progress: false
+
+jobs:
+  scan-and-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Run real MITNC scan
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MITNC_CONCURRENCY: '10'
+        run: node scripts/seed-scan.mjs hourly
+
+      - name: Export static JSON and CSV
+        run: node scripts/export-static.mjs
+
+      - name: Build static site
+        env:
+          VITE_STATIC_MODE: 'true'
+          VITE_PUBLIC_REPO: ${{ github.repository }}
+        run: npm run build
+
+      - name: Commit updated scan state (keeps cron active)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): hourly MITNC scan $(date -u +'%Y-%m-%dT%H:%MZ') [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - name: Deploy to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PAGES_PROJECT_NAME: ${{ vars.PAGES_PROJECT_NAME }}
+        run: |
+          PROJECT="${PAGES_PROJECT_NAME:-mitnc-radar}"
+          npx wrangler pages deploy dist \
+            --project-name "$PROJECT" \
+            --branch main \
+            --commit-hash "${{ github.sha }}" \
+            --commit-message "Hourly MITNC scan ${{ github.sha }}"
