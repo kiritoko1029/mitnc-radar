@@ -37,37 +37,49 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 16:08 UTC** · 当前已核验采用仓库：**1535** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 17:08 UTC** · 当前已核验采用仓库：**1557** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 15:08 UTC → 2026-12-23 16:08 UTC）
+### 最近一轮变更（2026-12-23 16:08 UTC → 2026-12-23 17:08 UTC）
 
-- **新增采用：** +12 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +12 个
+- **新增采用：** +23 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +22 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`zhui54/MRGA`](https://github.com/zhui54/MRGA)（★ 1）
-- [`sricottlyu/NonokaBot`](https://github.com/sricottlyu/NonokaBot)（★ 0）
-- [`sanad4k/PIE`](https://github.com/sanad4k/PIE)（★ 0）
-- [`keellang/keel-lint`](https://github.com/keellang/keel-lint)（★ 0）
-- [`keellang/keel-lsp`](https://github.com/keellang/keel-lsp)（★ 0）
-- [`keellang/keel-fmt`](https://github.com/keellang/keel-fmt)（★ 0）
-- [`keellang/keel-playground`](https://github.com/keellang/keel-playground)（★ 0）
-- [`keellang/scoop-bucket`](https://github.com/keellang/scoop-bucket)（★ 0）
-- [`keellang/homebrew-tap`](https://github.com/keellang/homebrew-tap)（★ 0）
-- [`NERONEEO/revise-english-paper`](https://github.com/NERONEEO/revise-english-paper)（★ 0）
-- [`NoFires/victoria3-performance-improvement`](https://github.com/NoFires/victoria3-performance-improvement)（★ 0）
-- [`bandu-studio/bandu-studio.github.io`](https://github.com/bandu-studio/bandu-studio.github.io)（★ 0）
+- [`gaetan-puleo/llama-cpp-strix-kfd-backend`](https://github.com/gaetan-puleo/llama-cpp-strix-kfd-backend)（★ 3）
+- [`AlorsViensJouerDehors/ai-guitar-tab`](https://github.com/AlorsViensJouerDehors/ai-guitar-tab)（★ 1）
+- [`Remilia-Scarlet/VRCMuteHelper`](https://github.com/Remilia-Scarlet/VRCMuteHelper)（★ 1）
+- [`TrissElan/uniwa-q100-lineage-20`](https://github.com/TrissElan/uniwa-q100-lineage-20)（★ 1）
+- [`YuQueMAX/token-ledger`](https://github.com/YuQueMAX/token-ledger)（★ 1）
+- [`YuQueMAX/steam-free-license-cleaner`](https://github.com/YuQueMAX/steam-free-license-cleaner)（★ 1）
+- [`suencgo/SciIF`](https://github.com/suencgo/SciIF)（★ 1）
+- [`qwertyuiopasdfghjklzxcvcbnm/blessings-for-everyone`](https://github.com/qwertyuiopasdfghjklzxcvcbnm/blessings-for-everyone)（★ 1）
+- [`bsbofmusic/keen`](https://github.com/bsbofmusic/keen)（★ 1）
+- [`CN-001/anlan`](https://github.com/CN-001/anlan)（★ 1）
+- [`DiamondGo/LocalLLMEvals`](https://github.com/DiamondGo/LocalLLMEvals)（★ 1）
+- [`ZaynLeung/TransRetarget`](https://github.com/ZaynLeung/TransRetarget)（★ 1）
+- [`OrangeGamer1912/Training-data-for-anyone`](https://github.com/OrangeGamer1912/Training-data-for-anyone)（★ 0）
+- [`tojoevan/notifies`](https://github.com/tojoevan/notifies)（★ 0）
+- [`xuanq/WatchBar`](https://github.com/xuanq/WatchBar)（★ 0）
+- [`smdbhlll/biliLive-mobile`](https://github.com/smdbhlll/biliLive-mobile)（★ 0）
+- [`kerlico/vless`](https://github.com/kerlico/vless)（★ 0）
+- [`kerlico/mieru`](https://github.com/kerlico/mieru)（★ 0）
+- [`kerlico/kerlico`](https://github.com/kerlico/kerlico)（★ 0）
+- [`Arternesq/NimzoLM-harness`](https://github.com/Arternesq/NimzoLM-harness)（★ 0）
+- [`ejbkdb/gps-module`](https://github.com/ejbkdb/gps-module)（★ 0）
+- [`Nuln-Studio/DCMS`](https://github.com/Nuln-Studio/DCMS)（★ 0）
+- [`Awoodwhale/aura-studio`](https://github.com/Awoodwhale/aura-studio)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`eaonlabs/eaon-desktop`](https://github.com/eaonlabs/eaon-desktop)（★ 66） — 原文件 `LICENSE.md`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 17:08 UTC | 整点自动 | +23 | -1 | +22 | 1557 |
 | 2026-12-23 16:08 UTC | 整点自动 | +12 | -0 | +12 | 1535 |
 | 2026-12-23 15:08 UTC | 整点自动 | +26 | -1 | +25 | 1523 |
 | 2026-12-23 14:08 UTC | 整点自动 | +21 | -2 | +19 | 1498 |
@@ -77,7 +89,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 11:08 UTC | 整点自动 | +34 | -1 | +33 | 1439 |
 | 2026-12-23 10:08 UTC | 整点自动 | +33 | -1 | +32 | 1406 |
 | 2026-12-23 09:08 UTC | 整点自动 | +4 | -0 | +4 | 1374 |
-| 2026-12-23 08:54 UTC | 整点自动 | +1 | -1 | +0 | 1370 |
 <!-- MITNC-CHANGES:END -->
 
 ---
