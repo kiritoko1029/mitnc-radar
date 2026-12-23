@@ -37,50 +37,47 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 11:08 UTC** · 当前已核验采用仓库：**1439** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 12:08 UTC** · 当前已核验采用仓库：**1460** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 10:08 UTC → 2026-12-23 11:08 UTC）
+### 最近一轮变更（2026-12-23 11:08 UTC → 2026-12-23 12:08 UTC）
 
-- **新增采用：** +34 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +33 个
+- **新增采用：** +21 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +21 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`icts-hub/stronghold-link`](https://github.com/icts-hub/stronghold-link)（★ 2）
-- [`pestopoppa/epyc-root`](https://github.com/pestopoppa/epyc-root)（★ 2）
-- [`Tyupoi-Chronoce/CKtree256`](https://github.com/Tyupoi-Chronoce/CKtree256)（★ 1）
-- [`KidIkaros/vallum`](https://github.com/KidIkaros/vallum)（★ 1）
-- [`NPRMB/geely-galaxy-l6-vhal-signals`](https://github.com/NPRMB/geely-galaxy-l6-vhal-signals)（★ 1）
-- [`Anestis271/Apogee`](https://github.com/Anestis271/Apogee)（★ 1）
-- [`pestopoppa/epyc-inference-research`](https://github.com/pestopoppa/epyc-inference-research)（★ 1）
-- [`CCL9295/comfyui-skills`](https://github.com/CCL9295/comfyui-skills)（★ 0）
-- [`icts-hub/explorer-folder-size`](https://github.com/icts-hub/explorer-folder-size)（★ 0）
-- [`icts-hub/GlassClass`](https://github.com/icts-hub/GlassClass)（★ 0）
-- [`NERONEEO/cn-procurement-crawler-skill`](https://github.com/NERONEEO/cn-procurement-crawler-skill)（★ 0）
-- [`Zero0-A/dayouworked`](https://github.com/Zero0-A/dayouworked)（★ 0）
-- [`AnfieldCorsair/AiLogHelper-Extension`](https://github.com/AnfieldCorsair/AiLogHelper-Extension)（★ 0）
-- [`Adriel-z/LiteCap`](https://github.com/Adriel-z/LiteCap)（★ 0）
-- [`lcrep/layTheSpire-HarmonyOS`](https://github.com/lcrep/layTheSpire-HarmonyOS)（★ 0）
-- [`KidIkaros/cs-course-skills`](https://github.com/KidIkaros/cs-course-skills)（★ 0）
-- [`KidIkaros/origin-tools`](https://github.com/KidIkaros/origin-tools)（★ 0）
-- [`KidIkaros/hnet-qwen-adapter`](https://github.com/KidIkaros/hnet-qwen-adapter)（★ 0）
-- [`NozdormuCDN/zephrys`](https://github.com/NozdormuCDN/zephrys)（★ 0）
-- [`NozdormuCDN/dredge`](https://github.com/NozdormuCDN/dredge)（★ 0）
-- [`aimierbear/btcvsm7`](https://github.com/aimierbear/btcvsm7)（★ 0）
-- [`bobmcmxciv/SimpleWorm`](https://github.com/bobmcmxciv/SimpleWorm)（★ 0）
-- [`bobmcmxciv/LEGO_Park`](https://github.com/bobmcmxciv/LEGO_Park)（★ 0）
-- [`bobmcmxciv/senlinji-mod`](https://github.com/bobmcmxciv/senlinji-mod)（★ 0）
-- [`bobmcmxciv/local-ai-bench`](https://github.com/bobmcmxciv/local-ai-bench)（★ 0）
+- [`siddhjagani/guise`](https://github.com/siddhjagani/guise)（★ 8）
+- [`siddhjagani/meld`](https://github.com/siddhjagani/meld)（★ 7）
+- [`EliotOK/agy-context-guard`](https://github.com/EliotOK/agy-context-guard)（★ 1）
+- [`GHBQU/Run_On_macOS`](https://github.com/GHBQU/Run_On_macOS)（★ 1）
+- [`GHBQU/macos-run-dialog`](https://github.com/GHBQU/macos-run-dialog)（★ 1）
+- [`jwblove/fastground`](https://github.com/jwblove/fastground)（★ 0）
+- [`chenhaoni/antigravity-theme-starlight-neko-gemini`](https://github.com/chenhaoni/antigravity-theme-starlight-neko-gemini)（★ 0）
+- [`shixi5534/RoleplayAI--1999-`](https://github.com/shixi5534/RoleplayAI--1999-)（★ 0）
+- [`shixi5534/arkrag`](https://github.com/shixi5534/arkrag)（★ 0）
+- [`kelsuita/Starroad`](https://github.com/kelsuita/Starroad)（★ 0）
+- [`arawn-software/agentsave`](https://github.com/arawn-software/agentsave)（★ 0）
+- [`siddhjagani/SquidPanel`](https://github.com/siddhjagani/SquidPanel)（★ 0）
+- [`GHBQU/shanyao-hongshu-shorts`](https://github.com/GHBQU/shanyao-hongshu-shorts)（★ 0）
+- [`GHBQU/run-dialog-linux`](https://github.com/GHBQU/run-dialog-linux)（★ 0）
+- [`GHBQU/MsnWidget`](https://github.com/GHBQU/MsnWidget)（★ 0）
+- [`GHBQU/MetroStart`](https://github.com/GHBQU/MetroStart)（★ 0）
+- [`GHBQU/jiyu-toolbox`](https://github.com/GHBQU/jiyu-toolbox)（★ 0）
+- [`GHBQU/game`](https://github.com/GHBQU/game)（★ 0）
+- [`GHBQU/code-defense`](https://github.com/GHBQU/code-defense)（★ 0）
+- [`XiaMo233M/steam-relay`](https://github.com/XiaMo233M/steam-relay)（★ 0）
+- [`06jiuri/PSStudio`](https://github.com/06jiuri/PSStudio)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`GYiyouth/Gemini-Dancing-lolly`](https://github.com/GYiyouth/Gemini-Dancing-lolly)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 12:08 UTC | 整点自动 | +21 | -0 | +21 | 1460 |
 | 2026-12-23 11:08 UTC | 整点自动 | +34 | -1 | +33 | 1439 |
 | 2026-12-23 10:08 UTC | 整点自动 | +33 | -1 | +32 | 1406 |
 | 2026-12-23 09:08 UTC | 整点自动 | +4 | -0 | +4 | 1374 |
@@ -90,7 +87,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 06:23 UTC | 整点自动 | +5 | -0 | +5 | 1288 |
 | 2026-12-23 06:00 UTC | 整点自动 | +2 | -0 | +2 | 1283 |
 | 2026-12-23 05:52 UTC | 整点自动 | +0 | -0 | +0 | 1281 |
-| 2026-12-23 05:46 UTC | 整点自动 | +6 | -0 | +6 | 1281 |
 <!-- MITNC-CHANGES:END -->
 
 ---
