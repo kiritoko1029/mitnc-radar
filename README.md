@@ -37,21 +37,17 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 06:23 UTC** · 当前已核验采用仓库：**1288** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 06:27 UTC** · 当前已核验采用仓库：**1288** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 06:00 UTC → 2026-12-23 06:23 UTC）
+### 最近一轮变更（2026-12-23 06:23 UTC → 2026-12-23 06:27 UTC）
 
-- **新增采用：** +5 个
+- **新增采用：** +0 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +5 个
+- **净变化：** +0 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`XWIDE/dsh-draft-keeper`](https://github.com/XWIDE/dsh-draft-keeper)（★ 2）
-- [`FiresChain/onmyoji-flow`](https://github.com/FiresChain/onmyoji-flow)（★ 1）
-- [`XWIDE/DSH_X-Wide-Thought-Chain`](https://github.com/XWIDE/DSH_X-Wide-Thought-Chain)（★ 1）
-- [`XWIDE/dsh-picflow`](https://github.com/XWIDE/dsh-picflow)（★ 1）
-- [`ifdjdhj926-design/desk-pet`](https://github.com/ifdjdhj926-design/desk-pet)（★ 0）
+本轮无新确认的采用仓库。
 
 #### 撤换 / 移除名单
 
@@ -61,6 +57,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 06:27 UTC | 整点自动 | +0 | -0 | +0 | 1288 |
 | 2026-12-23 06:23 UTC | 整点自动 | +5 | -0 | +5 | 1288 |
 | 2026-12-23 06:00 UTC | 整点自动 | +2 | -0 | +2 | 1283 |
 | 2026-12-23 05:52 UTC | 整点自动 | +0 | -0 | +0 | 1281 |
