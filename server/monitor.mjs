@@ -149,6 +149,7 @@ export class MonitorService {
     };
     this.lastCodeNote = '';
     this.lastAuthLabel = 'anonymous';
+    this.currentRunRemoved = [];
     this.timer = null;
     this.saveChain = Promise.resolve();
     this.lastManualStartAt = 0;
@@ -719,13 +720,16 @@ export class MonitorService {
     candidate.checkError = null;
     if (wasVerified) {
       this.run.removed += 1;
+      const reason = '根目录许可证文件已移除、内容变更或读取为其他许可证';
       this.removals.unshift({
         fullName: candidate.fullName,
         htmlUrl: candidate.htmlUrl,
         checkedAt: now,
         previousPath: preferred,
-        reason: '根目录许可证文件已移除、内容变更或读取为其他许可证',
+        reason,
       });
+      if (!Array.isArray(this.currentRunRemoved)) this.currentRunRemoved = [];
+      this.currentRunRemoved.push(this.changeItem({ ...candidate, licensePath: preferred, reason }));
       this.removals = this.removals.slice(0, 200);
     }
     return false;
@@ -750,6 +754,7 @@ export class MonitorService {
         return { started: false, reason: `手动触发过于频繁，请 ${Math.ceil((15_000 - elapsed) / 1000)} 秒后重试` };
       }
       this.lastManualStartAt = Date.now();
+    this.currentRunRemoved = [];
     }
 
     await this.resolveAuthProfile();
@@ -774,6 +779,7 @@ export class MonitorService {
       message: '正在连接 GitHub 并搜索候选仓库…',
     };
 
+    this.currentRunRemoved = [];
     // Run asynchronously; callers receive immediate progress state.
     this.executeScan(runId, trigger, startedAtMs).catch(async (error) => {
       this.run.running = false;
@@ -792,6 +798,9 @@ export class MonitorService {
   async executeScan(runId, trigger, startedAtMs) {
     const runWarnings = await this.discover();
     if (this.disposed) return;
+    const previousVerifiedKeys = new Set(
+      Array.from(this.candidates.values()).filter((c) => c.verified).map((c) => c.fullName.toLowerCase()),
+    );
     const selection = this.selectVerificationTargets(startedAtMs);
     this.run.candidatePool = selection.poolSize;
     this.run.targetCount = selection.toCheck.length;
@@ -838,7 +847,18 @@ export class MonitorService {
       candidateCount: selection.poolSize,
       checkedCount: this.run.checked,
       toCheck: selection.toCheck.length,
-      removedCount: this.run.removed,
+      isBaseline: this.snapshots.length === 0,
+      addedCount: this.snapshots.length === 0
+        ? 0
+        : verifiedRepos.filter((c) => !previousVerifiedKeys.has(c.fullName.toLowerCase())).length,
+      addedRepos: this.snapshots.length === 0
+        ? []
+        : verifiedRepos
+            .filter((c) => !previousVerifiedKeys.has(c.fullName.toLowerCase()))
+            .map((c) => this.changeItem(c))
+            .sort((a, b) => (b.stars || 0) - (a.stars || 0)),
+      removedCount: this.snapshots.length === 0 ? 0 : this.currentRunRemoved.length,
+      removedRepos: this.snapshots.length === 0 ? [] : this.currentRunRemoved.slice(),
       authMode: this.lastAuthLabel,
       warnings: runWarnings.slice(0, 8),
     };
@@ -854,6 +874,60 @@ export class MonitorService {
     this.schedule.nextRunAt = nextTopOfHour(completedAtMs);
     this.scheduleTimer();
     await this.persist();
+  }
+
+  changeItem(c) {
+    return {
+      fullName: c.fullName,
+      htmlUrl: c.htmlUrl || `https://github.com/${c.fullName}`,
+      stars: typeof c.stars === 'number' ? c.stars : null,
+      language: c.language || null,
+      licensePath: c.licensePath || null,
+      reason: c.reason || '',
+    };
+  }
+
+  buildChanges() {
+    const list = this.snapshots;
+    const pool = Array.from(this.candidates.values());
+    const result = [];
+    for (let i = 1; i < list.length; i += 1) {
+      const curr = list[i];
+      const prev = list[i - 1];
+      const startMs = Date.parse(prev.completedAt);
+      const endMs = Date.parse(curr.completedAt);
+      let added = Array.isArray(curr.addedRepos)
+        ? curr.addedRepos
+        : pool
+            .filter((c) => c.firstVerifiedAt && Date.parse(c.firstVerifiedAt) > startMs && Date.parse(c.firstVerifiedAt) <= endMs)
+            .map((c) => this.changeItem(c));
+      let removed = Array.isArray(curr.removedRepos)
+        ? curr.removedRepos
+        : this.removals
+            .filter((r) => Date.parse(r.checkedAt) > startMs && Date.parse(r.checkedAt) <= endMs)
+            .map((r) => ({
+              fullName: r.fullName,
+              htmlUrl: r.htmlUrl,
+              stars: null,
+              language: null,
+              licensePath: r.previousPath || null,
+              reason: r.reason || '',
+            }));
+      added = [...added].sort((a, b) => (b.stars || 0) - (a.stars || 0));
+      result.push({
+        snapshotId: curr.id,
+        fromAt: prev.completedAt,
+        toAt: curr.completedAt,
+        trigger: curr.trigger,
+        addedCount: added.length,
+        removedCount: removed.length,
+        netChange: added.length - removed.length,
+        verifiedCount: curr.verifiedCount,
+        addedRepos: added,
+        removedRepos: removed,
+      });
+    }
+    return result.reverse();
   }
 
   publicCandidate(c) {
@@ -936,6 +1010,7 @@ export class MonitorService {
         candidateCount: this.candidates.size,
       },
       snapshots: this.snapshots.slice(-720),
+      changes: this.buildChanges().slice(0, 48),
       removals: this.removals.slice(0, 50),
       warnings: this.warnings.slice(0, 6),
       queries: MITNC_QUERIES,

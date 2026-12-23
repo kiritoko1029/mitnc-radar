@@ -51,6 +51,32 @@ export interface Snapshot {
   removedCount: number
   authMode: string
   warnings?: string[]
+  isBaseline?: boolean
+  addedCount?: number
+  addedRepos?: ChangeRepoItem[]
+  removedRepos?: ChangeRepoItem[]
+}
+
+export interface ChangeRepoItem {
+  fullName: string
+  htmlUrl: string
+  stars: number | null
+  language: string | null
+  licensePath: string | null
+  reason?: string
+}
+
+export interface ScanChange {
+  snapshotId: string
+  fromAt: string
+  toAt: string
+  trigger: string
+  addedCount: number
+  removedCount: number
+  netChange: number
+  verifiedCount: number
+  addedRepos: ChangeRepoItem[]
+  removedRepos: ChangeRepoItem[]
 }
 
 export interface RemovalRecord {
@@ -101,6 +127,7 @@ export interface MonitorStatus {
     candidateCount: number
   }
   snapshots: Snapshot[]
+  changes?: ScanChange[]
   removals: RemovalRecord[]
   warnings: string[]
   queries: {

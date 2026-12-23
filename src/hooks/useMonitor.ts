@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import type { MonitorStatus } from '@/types/monitor'
 import { IS_STATIC, PUBLIC_GITHUB_REPO, STATIC_DATA_BASE, WORKFLOW_FILE, nextCloudRunIso } from '@/lib/mode'
 import { formatDateTime } from '@/lib/format'
+import { useI18n } from '@/i18n/useI18n'
 
 async function parseJson<T>(res: Response): Promise<T> {
   const data = await res.json().catch(() => ({}))
@@ -20,6 +21,7 @@ function normalizeCloudStatus(data: MonitorStatus): MonitorStatus {
 }
 
 export function useMonitor() {
+  const { t } = useI18n()
   const [status, setStatus] = useState<MonitorStatus | null>(null)
   const [loading, setLoading] = useState(true)
   const [connectionError, setConnectionError] = useState<string | null>(null)
@@ -106,17 +108,17 @@ export function useMonitor() {
       })
       const data = await res.json().catch(() => ({}))
       if (res.ok) {
-        notify('新一轮 GitHub 扫描已启动，核验进度会实时更新。')
+        notify(t('新一轮 GitHub 扫描已启动，核验进度会实时更新。'))
       } else {
-        notify(data.error || data.reason || '暂时无法启动扫描', 'warn')
+        notify(t(data.error || data.reason || '暂时无法启动扫描'), 'warn')
       }
       await fetchStatus(true)
     } catch (error) {
-      notify(error instanceof Error ? error.message : '启动扫描失败', 'warn')
+      notify(error instanceof Error ? error.message : t('启动扫描失败'), 'warn')
     } finally {
       setBusyAction(null)
     }
-  }, [fetchStatus, notify, status?.summary.lastCompletedAt])
+  }, [fetchStatus, notify, t, status?.summary.lastCompletedAt])
 
   const saveSettings = useCallback(
     async (payload: Record<string, unknown>) => {
@@ -133,16 +135,16 @@ export function useMonitor() {
         })
         const data = await parseJson<{ ok: boolean; message?: string; status: MonitorStatus }>(res)
         setStatus(data.status)
-        notify(data.message || '设置已保存')
+        notify(t(data.message || '设置已保存'))
         return true
       } catch (error) {
-        notify(error instanceof Error ? error.message : '保存失败', 'warn')
+        notify(error instanceof Error ? error.message : t('保存失败'), 'warn')
         return false
       } finally {
         setBusyAction(null)
       }
     },
-    [notify],
+    [notify, t],
   )
 
   return {

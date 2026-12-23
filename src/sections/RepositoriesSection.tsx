@@ -14,8 +14,10 @@ import {
 import type { MonitorStatus, RepoQueryResponse, VerifiedRepo } from '@/types/monitor'
 import { LanguageDot } from '@/components/Shared'
 import { RepoDetailSheet } from '@/components/RepoDetailSheet'
+import { ChangesPanel } from '@/sections/ChangesPanel'
 import { formatDateTime, formatNumber, timeAgo } from '@/lib/format'
 import { Switch } from '@/components/ui/switch'
+import { useI18n } from '@/i18n/useI18n'
 import { IS_STATIC, STATIC_DATA_BASE } from '@/lib/mode'
 
 interface Props {
@@ -25,7 +27,8 @@ interface Props {
 }
 
 export function RepositoriesSection({ status, includeOfficial, onIncludeOfficialChange }: Props) {
-  const [tab, setTab] = useState<'current' | 'removed'>('current')
+  const { t, lang } = useI18n()
+  const [tab, setTab] = useState<'current' | 'changes' | 'removed'>('current')
   const [query, setQuery] = useState('')
   const [debouncedQuery, setDebouncedQuery] = useState('')
   const [language, setLanguage] = useState('')
@@ -143,13 +146,13 @@ export function RepositoriesSection({ status, includeOfficial, onIncludeOfficial
         <div>
           <div className="flex items-center gap-2">
             <FileSearch className="h-5 w-5 text-[var(--mint)]" />
-            <h2 className="text-xl font-semibold tracking-tight sm:text-2xl">已核验仓库名录</h2>
+            <h2 className="text-xl font-semibold tracking-tight sm:text-2xl">{t('已核验仓库名录')}</h2>
           </div>
-          <p className="mt-1 text-sm muted-text">每一行都对应一个已成功读取并匹配 MITNC 特征的仓库根许可证文件；公网版每小时随云端任务更新。</p>
+          <p className="mt-1 text-sm muted-text">{t('每一行都对应一个已成功读取并匹配 MITNC 特征的仓库根许可证文件。')}</p>
         </div>
         <a href={IS_STATIC ? `${STATIC_DATA_BASE}/export.csv` : '/api/export.csv'} download className="btn-secondary inline-flex min-h-11 items-center gap-2 px-4 text-xs">
           <Download className="h-4 w-4" />
-          导出当前核验名录 CSV
+          {t('导出当前核验名录 CSV')}
         </a>
       </div>
 
@@ -164,7 +167,17 @@ export function RepositoriesSection({ status, includeOfficial, onIncludeOfficial
                 tab === 'current' ? 'bg-[var(--forest)] text-white' : 'bg-[var(--surface-soft)] muted-text hover:text-[var(--ink)]'
               }`}
             >
-              当前采用 {data ? `(${formatNumber(includeOfficial ? status.summary.verifiedCount : status.summary.verifiedExcludingOfficial)})` : ''}
+              {t('当前采用')} {data ? `(${formatNumber(includeOfficial ? status.summary.verifiedCount : status.summary.verifiedExcludingOfficial)})` : ''}
+            </button>
+            <button
+              type="button"
+              onClick={() => setTab('changes')}
+              aria-pressed={tab === 'changes'}
+              className={`min-h-10 rounded-lg px-3.5 text-xs font-medium transition-colors cursor-pointer ${
+                tab === 'changes' ? 'bg-[var(--forest)] text-white' : 'bg-[var(--surface-soft)] muted-text hover:text-[var(--ink)]'
+              }`}
+            >
+              {t('每小时变更')}
             </button>
             <button
               type="button"
@@ -174,17 +187,23 @@ export function RepositoriesSection({ status, includeOfficial, onIncludeOfficial
                 tab === 'removed' ? 'bg-[var(--forest)] text-white' : 'bg-[var(--surface-soft)] muted-text hover:text-[var(--ink)]'
               }`}
             >
-              撤换记录 ({status.removals.length})
+              {t('历史撤换')} ({status.removals.length})
             </button>
           </div>
 
-          <label className="flex min-h-11 cursor-pointer items-center gap-2.5 text-xs muted-text">
-            <Switch checked={includeOfficial} onCheckedChange={onIncludeOfficialChange} aria-label="在名录中包含发起仓库" />
-            显示发起仓库
-          </label>
+          {tab === 'current' ? (
+            <label className="flex min-h-11 cursor-pointer items-center gap-2.5 text-xs muted-text">
+              <Switch checked={includeOfficial} onCheckedChange={onIncludeOfficialChange} aria-label="在名录中包含发起仓库" />
+              {t('显示发起仓库')}
+            </label>
+          ) : tab === 'changes' ? (
+            <span className="text-xs muted-text">{t('按真实扫描区间对比新增与撤换')}</span>
+          ) : null}
         </div>
 
-        {tab === 'current' ? (
+        {tab === 'changes' ? (
+          <ChangesPanel changes={status.changes || []} />
+        ) : tab === 'current' ? (
           <>
             <div className="grid gap-3 border-b border-[var(--line)] p-4 sm:grid-cols-12 sm:px-6">
               <div className="relative sm:col-span-6">
@@ -193,8 +212,8 @@ export function RepositoriesSection({ status, includeOfficial, onIncludeOfficial
                   type="search"
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
-                  placeholder="搜索仓库名、简介或 topic…"
-                  aria-label="搜索已核验仓库"
+                  placeholder={t('搜索仓库名、简介或 topic…')}
+                  aria-label={t('搜索已核验仓库')}
                   className="input-shell min-h-11 w-full pl-10 pr-3 text-sm"
                 />
               </div>
@@ -202,10 +221,10 @@ export function RepositoriesSection({ status, includeOfficial, onIncludeOfficial
                 <select
                   value={language}
                   onChange={(e) => { setLanguage(e.target.value); setPage(1) }}
-                  aria-label="按语言筛选"
+                  aria-label={t('按语言筛选')}
                   className="input-shell min-h-11 w-full px-3 text-sm cursor-pointer"
                 >
-                  <option value="">全部语言</option>
+                  <option value="">{t('全部语言')}</option>
                   {(data?.languages || []).map((lang) => (
                     <option key={lang} value={lang}>{lang}</option>
                   ))}
@@ -215,39 +234,39 @@ export function RepositoriesSection({ status, includeOfficial, onIncludeOfficial
                 <select
                   value={sort}
                   onChange={(e) => { setSort(e.target.value); setPage(1) }}
-                  aria-label="排序方式"
+                  aria-label={t('排序方式')}
                   className="input-shell min-h-11 w-full px-3 text-sm cursor-pointer"
                 >
-                  <option value="stars">按 Stars 从高到低</option>
-                  <option value="recent">按最近推送时间</option>
-                  <option value="verified">按首次确认时间</option>
+                  <option value="stars">{t('按 Stars 从高到低')}</option>
+                  <option value="recent">{t('按最近推送时间')}</option>
+                  <option value="verified">{t('按首次确认时间')}</option>
                 </select>
               </div>
             </div>
 
             {loading ? (
               <div className="flex h-64 items-center justify-center gap-2 text-sm muted-text" role="status">
-                <Loader2 className="h-4 w-4 animate-spin" /> 正在读取本地核验名录…
+                <Loader2 className="h-4 w-4 animate-spin" /> {t('正在读取本地核验名录…')}
               </div>
             ) : fetchError ? (
               <div className="flex h-64 flex-col items-center justify-center gap-3 text-sm">
-                <p className="text-[var(--signal)]">{fetchError}</p>
-                <button type="button" onClick={() => void loadRepos(false)} className="btn-secondary min-h-11 px-4 text-xs cursor-pointer">重试</button>
+                <p className="text-[var(--signal)]">{t(fetchError)}</p>
+                <button type="button" onClick={() => void loadRepos(false)} className="btn-secondary min-h-11 px-4 text-xs cursor-pointer">{t('重试')}</button>
               </div>
             ) : !data?.items.length ? (
               <div className="flex h-64 flex-col items-center justify-center px-6 text-center">
                 <Github className="h-8 w-8 text-[var(--subtle)]" />
                 <p className="mt-3 text-sm font-medium">
-                  {status.run.running ? '正在核验候选仓库，匹配结果会陆续出现在这里' : '没有匹配的已核验仓库'}
+                  {status.run.running && !IS_STATIC ? t('正在核验候选仓库，匹配结果会陆续出现在这里') : t('没有匹配的已核验仓库')}
                 </p>
-                <p className="mt-1 text-xs muted-text">尝试清空搜索词，或等待本轮扫描推进。</p>
+                <p className="mt-1 text-xs muted-text">{t('尝试清空搜索词，或等待本轮扫描推进。')}</p>
                 {(query || language) && (
                   <button
                     type="button"
                     onClick={() => { setQuery(''); setLanguage(''); }}
                     className="btn-secondary mt-4 min-h-10 px-4 text-xs cursor-pointer"
                   >
-                    清空筛选
+                    {t('清空筛选')}
                   </button>
                 )}
               </div>
@@ -258,12 +277,12 @@ export function RepositoriesSection({ status, includeOfficial, onIncludeOfficial
                   <table className="w-full text-left text-xs">
                     <thead>
                       <tr className="border-b border-[var(--line)] bg-[var(--surface-soft)]/60 text-[var(--subtle)]">
-                        <th className="py-3 pl-6 pr-3 font-medium">仓库</th>
-                        <th className="px-3 py-3 font-medium">语言</th>
+                        <th className="py-3 pl-6 pr-3 font-medium">{lang === 'zh' ? '仓库' : 'Repository'}</th>
+                        <th className="px-3 py-3 font-medium">{t('语言')}</th>
                         <th className="px-3 py-3 text-right font-medium">Stars</th>
-                        <th className="px-3 py-3 font-medium">许可文件</th>
-                        <th className="px-3 py-3 font-medium">最近推送</th>
-                        <th className="py-3 pl-3 pr-6 text-right font-medium">详情</th>
+                        <th className="px-3 py-3 font-medium">{t('许可文件')}</th>
+                        <th className="px-3 py-3 font-medium">{t('最近推送')}</th>
+                        <th className="py-3 pl-3 pr-6 text-right font-medium">{t('详情')}</th>
                       </tr>
                     </thead>
                     <tbody>
@@ -279,7 +298,7 @@ export function RepositoriesSection({ status, includeOfficial, onIncludeOfficial
                                 {repo.fullName}
                               </button>
                               {repo.isOfficial && (
-                                <span className="rounded bg-[var(--signal-soft)] px-1.5 py-0.5 text-[10px] font-medium text-[var(--signal)]">发起</span>
+                                <span className="rounded bg-[var(--signal-soft)] px-1.5 py-0.5 text-[10px] font-medium text-[var(--signal)]">{t('发起')}</span>
                               )}
                             </div>
                             {repo.description && (
@@ -303,16 +322,16 @@ export function RepositoriesSection({ status, includeOfficial, onIncludeOfficial
                             ) : '—'}
                           </td>
                           <td className="whitespace-nowrap px-3 py-3.5 muted-text" title={formatDateTime(repo.pushedAt, true)}>
-                            {timeAgo(repo.pushedAt)}
+                            {timeAgo(repo.pushedAt, lang)}
                           </td>
                           <td className="whitespace-nowrap py-3.5 pl-3 pr-6 text-right">
                             <button
                               type="button"
                               onClick={() => setSelectedRepo(repo)}
                               className="btn-secondary inline-flex min-h-9 items-center gap-1 px-2.5 text-xs cursor-pointer"
-                              aria-label={`查看 ${repo.fullName} 核验详情`}
+                              aria-label={t('查看 {name} 核验详情', { name: repo.fullName })}
                             >
-                              <Eye className="h-3.5 w-3.5" /> 详情
+                              <Eye className="h-3.5 w-3.5" /> {t('详情')}
                             </button>
                           </td>
                         </tr>
@@ -343,7 +362,7 @@ export function RepositoriesSection({ status, includeOfficial, onIncludeOfficial
                             GitHub <ArrowUpRight className="h-3 w-3" />
                           </a>
                           <button type="button" onClick={() => setSelectedRepo(repo)} className="btn-secondary min-h-10 px-3 text-xs cursor-pointer">
-                            详情
+                            {t('详情')}
                           </button>
                         </div>
                       </div>
@@ -356,7 +375,7 @@ export function RepositoriesSection({ status, includeOfficial, onIncludeOfficial
             {data && data.total > 0 && (
               <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[var(--line)] px-4 py-3.5 text-xs muted-text sm:px-6">
                 <span className="font-num">
-                  共 {formatNumber(data.total)} 个匹配仓库 · 第 {data.page}/{totalPages} 页
+                  {t('共')} {formatNumber(data.total)} {t('个匹配仓库')} · {t('第')} {data.page}/{totalPages} {t('页')}
                 </span>
                 <div className="flex items-center gap-2">
                   <button
@@ -365,7 +384,7 @@ export function RepositoriesSection({ status, includeOfficial, onIncludeOfficial
                     disabled={page <= 1}
                     className="btn-secondary inline-flex min-h-10 items-center gap-1 px-3 text-xs cursor-pointer"
                   >
-                    <ChevronLeft className="h-3.5 w-3.5" /> 上一页
+                    <ChevronLeft className="h-3.5 w-3.5" /> {t('上一页')}
                   </button>
                   <button
                     type="button"
@@ -373,7 +392,7 @@ export function RepositoriesSection({ status, includeOfficial, onIncludeOfficial
                     disabled={page >= totalPages}
                     className="btn-secondary inline-flex min-h-10 items-center gap-1 px-3 text-xs cursor-pointer"
                   >
-                    下一页 <ChevronRight className="h-3.5 w-3.5" />
+                    {t('下一页')} <ChevronRight className="h-3.5 w-3.5" />
                   </button>
                 </div>
               </div>
@@ -388,8 +407,8 @@ export function RepositoriesSection({ status, includeOfficial, onIncludeOfficial
                   type="search"
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
-                  placeholder="搜索撤换记录中的仓库名…"
-                  aria-label="搜索撤换记录"
+                  placeholder={t('搜索撤换记录中的仓库名…')}
+                  aria-label={t('搜索撤换记录')}
                   className="input-shell min-h-11 w-full pl-10 pr-3 text-sm"
                 />
               </div>
@@ -397,7 +416,7 @@ export function RepositoriesSection({ status, includeOfficial, onIncludeOfficial
             {filteredRemovals.length === 0 ? (
               <div className="flex h-48 flex-col items-center justify-center px-6 text-center text-sm muted-text">
                 <Trash2 className="mb-2 h-6 w-6 text-[var(--subtle)]" />
-                {status.removals.length ? '没有符合搜索条件的撤换记录' : '暂未观察到已核验仓库移除 MITNC 许可证'}
+                {status.removals.length ? t('没有符合搜索条件的撤换记录') : t('暂未观察到已核验仓库移除 MITNC 许可证')}
               </div>
             ) : (
               <ul className="divide-y divide-[var(--line)]">
@@ -407,9 +426,9 @@ export function RepositoriesSection({ status, includeOfficial, onIncludeOfficial
                       <a href={r.htmlUrl} target="_blank" rel="noreferrer" className="font-mono-code inline-flex items-center gap-1 text-sm font-medium hover:underline">
                         {r.fullName} <ArrowUpRight className="h-3.5 w-3.5" />
                       </a>
-                      <p className="mt-1 text-xs muted-text">{r.reason}（原文件：{r.previousPath || '—'}）</p>
+                      <p className="mt-1 text-xs muted-text">{t(r.reason)}{t('（原文件：{path}）', { path: r.previousPath || '—' })}</p>
                     </div>
-                    <span className="font-num text-xs muted-text">{formatDateTime(r.checkedAt, true)}</span>
+                    <span className="font-num text-xs muted-text">{formatDateTime(r.checkedAt, true, lang)}</span>
                   </li>
                 ))}
               </ul>

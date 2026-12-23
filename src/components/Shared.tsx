@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { useI18n } from '@/i18n/useI18n'
 
 export function RadarMark({ size = 36, dark = false }: { size?: number; dark?: boolean }) {
   return (
@@ -62,11 +63,12 @@ const LANGUAGE_COLORS: Record<string, string> = {
 }
 
 export function LanguageDot({ language }: { language: string | null }) {
+  const { t } = useI18n()
   const color = (language && LANGUAGE_COLORS[language]) || '#7d8d86'
   return (
     <span className="inline-flex items-center gap-2 text-sm text-[var(--ink)]">
       <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: color }} aria-hidden="true" />
-      {language || '未标注'}
+      {language || t('未标注')}
     </span>
   )
 }
