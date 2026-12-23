@@ -10,7 +10,6 @@ import {
 } from '@/components/ui/dialog'
 import { Switch } from '@/components/ui/switch'
 import { formatDateTime, formatNumber } from '@/lib/format'
-import { GITHUB_WORKFLOW_URL } from '@/lib/mode'
 import { useI18n } from '@/i18n/useI18n'
 
 interface Props {
@@ -20,39 +19,9 @@ interface Props {
   busy: boolean
   onSave: (payload: Record<string, unknown>) => Promise<boolean>
   onNotify: (text: string, tone?: 'ok' | 'warn') => void
-  staticMode?: boolean
 }
 
-export function SettingsDialog({ open, onOpenChange, status, busy, onSave, onNotify, staticMode = false }: Props) {
-  if (staticMode) {
-    return (
-      <Dialog open={open} onOpenChange={onOpenChange}>
-        <DialogContent className="border-[var(--line)] bg-[var(--surface)] p-6 sm:max-w-lg">
-          <DialogHeader>
-            <DialogTitle className="text-lg font-semibold text-[var(--ink)]">公网版运行说明</DialogTitle>
-            <DialogDescription className="text-sm muted-text">
-              本站托管在 Cloudflare Pages，由 GitHub Actions 定时扫描并自动发布。
-            </DialogDescription>
-          </DialogHeader>
-          <div className="mt-3 space-y-3 text-xs leading-relaxed muted-text">
-            <div className="rounded-xl bg-[var(--surface-soft)] p-4 text-[var(--ink)]">
-              <div className="text-sm font-semibold">每小时自动运行（云端）</div>
-              <p className="mt-1 muted-text">GitHub Actions 定时表达式 <code className="font-mono-code">7 * * * *</code>，每小时第 7 分钟执行；与访问者电脑是否开机无关。</p>
-            </div>
-            <div className="space-y-1.5">
-              <p>最近完成的数据快照：{formatDateTime(status.summary.lastCompletedAt, true)}</p>
-              <p>当前已核验仓库：{formatNumber(status.summary.verifiedCount)} 个（含 {formatNumber(status.summary.snapshotCount)} 份真实历史快照）</p>
-              <p>下次预计云端运行：{formatDateTime(status.schedule.nextRunAt, true)}（GitHub 公共任务可能有数分钟排队延迟）</p>
-            </div>
-            <p>云端扫描使用 GitHub Actions 内置令牌与 GitHub Secrets 中的 Cloudflare Pages 部署凭据，网页本身不保存任何密钥。</p>
-            <a href={GITHUB_WORKFLOW_URL} target="_blank" rel="noreferrer" className="btn-primary mt-2 flex min-h-11 items-center justify-center gap-2 px-4 text-xs">
-              前往 GitHub 工作流页（登录后可手动 Run workflow） ↗
-            </a>
-          </div>
-        </DialogContent>
-      </Dialog>
-    )
-  }
+export function SettingsDialog({ open, onOpenChange, status, busy, onSave, onNotify }: Props) {
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="max-h-[90dvh] overflow-y-auto border-[var(--line)] bg-[var(--surface)] p-6 sm:max-w-xl">

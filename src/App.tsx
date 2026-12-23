@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import { ArrowUpRight, Globe, Loader2, Menu, Settings2, X } from 'lucide-react'
+import { ArrowUpRight, Globe, Loader2, Menu, Settings2, Share2, X } from 'lucide-react'
+import { ShareDialog } from '@/components/ShareDialog'
 import { useI18n } from '@/i18n/useI18n'
 import { useMonitor } from '@/hooks/useMonitor'
 import { IS_STATIC } from '@/lib/mode'
@@ -31,6 +32,7 @@ export default function App() {
     notify,
   } = useMonitor()
   const [settingsOpen, setSettingsOpen] = useState(false)
+  const [shareOpen, setShareOpen] = useState(false)
   const [includeOfficial, setIncludeOfficial] = useState(true)
   const [mobileNavOpen, setMobileNavOpen] = useState(false)
 
@@ -70,6 +72,15 @@ export default function App() {
                 {IS_STATIC ? t('每小时自动更新') : status?.run.running ? t('正在采集 GitHub') : status ? t('监测服务在线') : t('正在连接')}
               </span>
             </div>
+            <button
+              type="button"
+              onClick={() => setShareOpen(true)}
+              className="btn-secondary inline-flex min-h-11 items-center gap-1.5 px-3 text-xs cursor-pointer"
+              aria-label={t('分享本站')}
+            >
+              <Share2 className="h-4 w-4" />
+              <span className="hidden sm:inline">{t('分享本站')}</span>
+            </button>
             <button
               type="button"
               onClick={() => setLang(lang === 'zh' ? 'en' : 'zh')}
@@ -145,7 +156,7 @@ export default function App() {
         {connectionError && status && (
           <div className="mb-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[oklch(0.84_0.06_80)] bg-[var(--amber-soft)] px-4 py-3 text-xs">
             <span>{lang === 'zh' ? `与本地采集服务的连接暂时中断（${connectionError}），页面保留最后一次数据并持续重连。` : `Connection to local service interrupted (${connectionError}). Retrying automatically.`}</span>
-            <button type="button" onClick={() => void fetchStatus()} className="font-medium underline underline-offset-4 cursor-pointer">立即重连</button>
+            <button type="button" onClick={() => void fetchStatus()} className="font-medium underline underline-offset-4 cursor-pointer">{t('立即重连')}</button>
           </div>
         )}
 
@@ -156,7 +167,7 @@ export default function App() {
           </div>
         ) : !status ? (
           <div className="panel flex h-80 flex-col items-center justify-center gap-4 px-6 text-center">
-            <p className="text-base font-semibold">无法连接本地采集接口</p>
+            <p className="text-base font-semibold">{t('无法连接本地采集接口')}</p>
             <p className="max-w-md text-sm muted-text">{connectionError || '请确认使用 npm run dev 或 npm start 启动服务。'}</p>
             <button type="button" onClick={() => void fetchStatus()} className="btn-primary min-h-11 px-5 text-sm cursor-pointer">
               重新连接
@@ -205,9 +216,10 @@ export default function App() {
           busy={busyAction === 'settings'}
           onSave={saveSettings}
           onNotify={notify}
-          staticMode={IS_STATIC}
         />
       )}
+
+      <ShareDialog open={shareOpen} onOpenChange={setShareOpen} />
 
       {notice && (
         <div

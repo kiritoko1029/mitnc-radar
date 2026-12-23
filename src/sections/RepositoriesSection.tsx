@@ -193,7 +193,7 @@ export function RepositoriesSection({ status, includeOfficial, onIncludeOfficial
 
           {tab === 'current' ? (
             <label className="flex min-h-11 cursor-pointer items-center gap-2.5 text-xs muted-text">
-              <Switch checked={includeOfficial} onCheckedChange={onIncludeOfficialChange} aria-label="在名录中包含发起仓库" />
+              <Switch checked={includeOfficial} onCheckedChange={onIncludeOfficialChange} aria-label={t('在名录中包含发起仓库')} />
               {t('显示发起仓库')}
             </label>
           ) : tab === 'changes' ? (

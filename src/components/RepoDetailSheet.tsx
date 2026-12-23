@@ -38,16 +38,16 @@ export function RepoDetailSheet({ repo, onClose }: { repo: VerifiedRepo | null; 
               <div className="flex flex-wrap items-center gap-2 pr-8">
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--mint-soft)] px-2.5 py-1 text-xs font-medium text-[var(--mint)]">
                   <FileCheck2 className="h-3.5 w-3.5" />
-                  t('原文核验通过')
+                  {t('原文核验通过')}
                 </span>
                 {repo.isOfficial && (
                   <span className="rounded-full bg-[var(--signal-soft)] px-2.5 py-1 text-xs font-medium text-[var(--signal)]">
-                    t('MITNC 发起仓库')
+                    {t('MITNC 发起仓库')}
                   </span>
                 )}
                 {repo.stale && (
                   <span className="rounded-full bg-[var(--amber-soft)] px-2.5 py-1 text-xs font-medium text-[oklch(0.48_0.11_65)]">
-                    t('本轮超时 · 保留上次状态')
+                    {t('本轮超时 · 保留上次状态')}
                   </span>
                 )}
               </div>
@@ -123,7 +123,7 @@ export function RepoDetailSheet({ repo, onClose }: { repo: VerifiedRepo | null; 
               <div className="mt-2 flex flex-wrap gap-1.5">
                 {repo.sources.map((s) => (
                   <span key={s} className="rounded-md border border-[var(--line)] px-2 py-0.5 text-[11px] muted-text">
-                    {SOURCE_LABELS[s] || s}
+                    {t(SOURCE_LABELS[s]) || s}
                   </span>
                 ))}
               </div>

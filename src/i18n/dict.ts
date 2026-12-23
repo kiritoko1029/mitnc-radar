@@ -291,4 +291,21 @@ export const EN: Record<string, string> = {
 
   "扫描正在进行中": "A scan is already in progress",
   "网络连接失败": "Network connection failed",
+
+  "README SPDX 检索": "README SPDX search",
+  "高星 README 检索": "Top-starred README search",
+  "名称/简介检索": "Name / description search",
+  "代码检索": "Code search",
+  "分享本站": "Share site",
+  "分享 MITNC Radar": "Share MITNC Radar",
+  "把实时核验结果分享给朋友": "Share the live MITNC verification with others",
+  "分享链接": "Share link",
+  "复制链接": "Copy link",
+  "已复制链接": "Link copied",
+  "下载分享卡片": "Download card",
+  "系统分享": "Share via system",
+  "预览卡片": "Preview card",
+  "粘贴链接到 X、Telegram、Slack 等应用时会显示这张实时卡片；图片每小时自动更新。": "Paste the link into X, Telegram, Slack, or similar apps to show this card. The card updates hourly.",
+
+  "分享到 X": "Share on X",
 }
