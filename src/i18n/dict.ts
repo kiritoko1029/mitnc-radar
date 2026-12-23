@@ -308,4 +308,13 @@ export const EN: Record<string, string> = {
   "粘贴链接到 X、Telegram、Slack 等应用时会显示这张实时卡片；图片每小时自动更新。": "Paste the link into X, Telegram, Slack, or similar apps to show this card. The card updates hourly.",
 
   "分享到 X": "Share on X",
+  "中文卡片": "Chinese card",
+  "英文卡片": "English card",
+  "复制中…": "Copying…",
+  "已复制图片": "Image copied",
+  "复制图片到剪贴板": "Copy image to clipboard",
+  "图片已复制，可直接粘贴到聊天或社交平台": "Image copied — paste directly into chats or social posts",
+  "当前浏览器未允许直接复制图片，已改为复制图片链接（也可点下载后粘贴）": "Browser blocked direct image copy. Image link copied instead (or download and paste).",
+  "复制失败，请下载图片或复制链接分享": "Copy failed — download the image or share via link instead",
+  "粘贴链接可显示每小时自动更新的卡片；直接粘贴图片则为当前静态快照。": "Pasting the link embeds a card that updates hourly; pasting the copied image inserts a static snapshot."
 }

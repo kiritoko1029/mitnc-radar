@@ -9,6 +9,7 @@ function initialLang(): Lang {
   } catch {
     // Ignore storage errors.
   }
+  if (typeof window !== 'undefined' && (window.location.pathname === '/zh' || window.location.pathname === '/zh/' || window.location.pathname.endsWith('/zh.html'))) return 'zh'
   return typeof navigator !== 'undefined' && navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en'
 }
 

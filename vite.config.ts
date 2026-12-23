@@ -40,8 +40,9 @@ function ogMetaPlugin(): Plugin {
     name: "mitnc-og-meta",
     transformIndexHtml: {
       order: "post",
-      handler(html) {
-        const metaFile = path.resolve(__dirname, "public/og-meta.json")
+      handler(html, ctx) {
+        const isZh = (ctx.filename || ctx.path || "").includes("zh.html")
+        const metaFile = path.resolve(__dirname, isZh ? "public/og-meta-zh.json" : "public/og-meta.json")
         if (!fs.existsSync(metaFile)) return html
         try {
           const meta = JSON.parse(fs.readFileSync(metaFile, "utf8")) as {
@@ -80,7 +81,15 @@ function ogMetaPlugin(): Plugin {
 }
 
 export default defineConfig({
-  base: "./",
+  base: "/",
+  build: {
+    rollupOptions: {
+      input: {
+        main: path.resolve(__dirname, "index.html"),
+        zh: path.resolve(__dirname, "zh.html"),
+      },
+    },
+  },
   plugins: [ogMetaPlugin(), monitorApiPlugin(), inspectAttr(), react()],
   server: {
     port: 3000,
