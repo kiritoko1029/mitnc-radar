@@ -37,26 +37,30 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 08:54 UTC** · 当前已核验采用仓库：**1370** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 09:08 UTC** · 当前已核验采用仓库：**1374** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 08:52 UTC → 2026-12-23 08:54 UTC）
+### 最近一轮变更（2026-12-23 08:54 UTC → 2026-12-23 09:08 UTC）
 
-- **新增采用：** +1 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +0 个
+- **新增采用：** +4 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +4 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`aeligeti/usage-dashboard`](https://github.com/aeligeti/usage-dashboard)（★ 0）
+- [`luciaordonezvilanova/React-Vite-PropTypes-React-Router-Tailwind-Starter`](https://github.com/luciaordonezvilanova/React-Vite-PropTypes-React-Router-Tailwind-Starter)（★ 1）
+- [`charlzyx/tokbar`](https://github.com/charlzyx/tokbar)（★ 0）
+- [`DengNaichen/artifact-board`](https://github.com/DengNaichen/artifact-board)（★ 0）
+- [`Asmoday-lab/asmoday`](https://github.com/Asmoday-lab/asmoday)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`badblood141/spark-inference-engine`](https://github.com/badblood141/spark-inference-engine)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 09:08 UTC | 整点自动 | +4 | -0 | +4 | 1374 |
 | 2026-12-23 08:54 UTC | 整点自动 | +1 | -1 | +0 | 1370 |
 | 2026-12-23 08:52 UTC | 整点自动 | +82 | -0 | +82 | 1370 |
 | 2026-12-23 06:27 UTC | 整点自动 | +0 | -0 | +0 | 1288 |
@@ -66,7 +70,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 05:46 UTC | 整点自动 | +6 | -0 | +6 | 1281 |
 | 2026-12-23 05:17 UTC | 整点自动 | +1 | -0 | +1 | 1275 |
 | 2026-12-23 05:14 UTC | 整点自动 | +3 | -0 | +3 | 1274 |
-| 2026-12-23 05:02 UTC | 整点自动 | +6 | -1 | +5 | 1271 |
 <!-- MITNC-CHANGES:END -->
 
 ---
