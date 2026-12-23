@@ -37,36 +37,28 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 19:08 UTC** · 当前已核验采用仓库：**1574** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 19:34 UTC** · 当前已核验采用仓库：**1576** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 18:08 UTC → 2026-12-23 19:08 UTC）
+### 最近一轮变更（2026-12-23 19:08 UTC → 2026-12-23 19:34 UTC）
 
-- **新增采用：** +10 个
-- **撤换 / 移除：** -2 个
-- **净变化：** +8 个
+- **新增采用：** +2 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +2 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`hanfengzhai/scientific-videos`](https://github.com/hanfengzhai/scientific-videos)（★ 1）
-- [`MohaMehrzad/ExUI`](https://github.com/MohaMehrzad/ExUI)（★ 0）
-- [`fanshu-520/oci-a1-hunter`](https://github.com/fanshu-520/oci-a1-hunter)（★ 0）
-- [`henry16574/MorionGraphics`](https://github.com/henry16574/MorionGraphics)（★ 0）
-- [`Tianshang301/gewu-shijie`](https://github.com/Tianshang301/gewu-shijie)（★ 0）
-- [`zhou289542272/chromatic-jianpu`](https://github.com/zhou289542272/chromatic-jianpu)（★ 0）
-- [`LuoRogers/BiliSponsorCut`](https://github.com/LuoRogers/BiliSponsorCut)（★ 0）
-- [`wzp100/OpenSG99`](https://github.com/wzp100/OpenSG99)（★ 0）
-- [`MrCashmere/Y700-Gen4-Native-Metal`](https://github.com/MrCashmere/Y700-Gen4-Native-Metal)（★ 0）
-- [`Yanqiu-01/Image-quality-advancing`](https://github.com/Yanqiu-01/Image-quality-advancing)（★ 0）
+- [`PerfectFriend/MirMir-NeXXuS`](https://github.com/PerfectFriend/MirMir-NeXXuS)（★ 0）
+- [`Second-Axis/loxomi`](https://github.com/Second-Axis/loxomi)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`weiyangzen/openfastmd`](https://github.com/weiyangzen/openfastmd)（★ 8） — 原文件 `LICENSE`
-- [`suchangv/pi-go`](https://github.com/suchangv/pi-go)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 19:34 UTC | 整点自动 | +2 | -0 | +2 | 1576 |
 | 2026-12-23 19:08 UTC | 整点自动 | +10 | -2 | +8 | 1574 |
 | 2026-12-23 18:08 UTC | 整点自动 | +9 | -0 | +9 | 1566 |
 | 2026-12-23 17:08 UTC | 整点自动 | +23 | -1 | +22 | 1557 |
@@ -76,7 +68,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 13:08 UTC | 整点自动 | +7 | -0 | +7 | 1479 |
 | 2026-12-23 12:15 UTC | 整点自动 | +12 | -0 | +12 | 1472 |
 | 2026-12-23 12:08 UTC | 整点自动 | +21 | -0 | +21 | 1460 |
-| 2026-12-23 11:08 UTC | 整点自动 | +34 | -1 | +33 | 1439 |
 <!-- MITNC-CHANGES:END -->
 
 ---
