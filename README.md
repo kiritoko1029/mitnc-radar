@@ -37,28 +37,23 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 12:15 UTC** · 当前已核验采用仓库：**1472** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 13:08 UTC** · 当前已核验采用仓库：**1479** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 12:08 UTC → 2026-12-23 12:15 UTC）
+### 最近一轮变更（2026-12-23 12:15 UTC → 2026-12-23 13:08 UTC）
 
-- **新增采用：** +12 个
+- **新增采用：** +7 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +12 个
+- **净变化：** +7 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Fishquito7/dsh-skill-mcp-panel`](https://github.com/Fishquito7/dsh-skill-mcp-panel)（★ 306）
-- [`Fishquito7/SHNU-campus-run`](https://github.com/Fishquito7/SHNU-campus-run)（★ 4）
-- [`Fishquito7/dsh-gitbash`](https://github.com/Fishquito7/dsh-gitbash)（★ 3）
-- [`Fishquito7/dsh-archived-sessions`](https://github.com/Fishquito7/dsh-archived-sessions)（★ 2）
-- [`Fishquito7/dsh-shortcuts`](https://github.com/Fishquito7/dsh-shortcuts)（★ 1）
-- [`keellang/keel-benchmarks`](https://github.com/keellang/keel-benchmarks)（★ 0）
-- [`keellang/keel-vscode`](https://github.com/keellang/keel-vscode)（★ 0）
-- [`keellang/keel-ssg`](https://github.com/keellang/keel-ssg)（★ 0）
-- [`keellang/keel-contract`](https://github.com/keellang/keel-contract)（★ 0）
-- [`keellang/keel-web`](https://github.com/keellang/keel-web)（★ 0）
-- [`keellang/keellang.github.io`](https://github.com/keellang/keellang.github.io)（★ 0）
-- [`Aeolian-Labs/agentsave`](https://github.com/Aeolian-Labs/agentsave)（★ 0）
+- [`tiantianov-dot/pip-novel`](https://github.com/tiantianov-dot/pip-novel)（★ 1）
+- [`tiantianov-dot/slide-deck-pipeline`](https://github.com/tiantianov-dot/slide-deck-pipeline)（★ 1）
+- [`Bang2hen1iu/Proxyboros_ICLR2027`](https://github.com/Bang2hen1iu/Proxyboros_ICLR2027)（★ 0）
+- [`Vulkan2027/Gemini-Dancing-lolly`](https://github.com/Vulkan2027/Gemini-Dancing-lolly)（★ 0）
+- [`yoggsaron010-lang/SieveFP`](https://github.com/yoggsaron010-lang/SieveFP)（★ 0）
+- [`KrishCodesw/agent-f`](https://github.com/KrishCodesw/agent-f)（★ 0）
+- [`hrqz007/Holmes-Research-MCP`](https://github.com/hrqz007/Holmes-Research-MCP)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -68,6 +63,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 13:08 UTC | 整点自动 | +7 | -0 | +7 | 1479 |
 | 2026-12-23 12:15 UTC | 整点自动 | +12 | -0 | +12 | 1472 |
 | 2026-12-23 12:08 UTC | 整点自动 | +21 | -0 | +21 | 1460 |
 | 2026-12-23 11:08 UTC | 整点自动 | +34 | -1 | +33 | 1439 |
@@ -77,7 +73,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 08:52 UTC | 整点自动 | +82 | -0 | +82 | 1370 |
 | 2026-12-23 06:27 UTC | 整点自动 | +0 | -0 | +0 | 1288 |
 | 2026-12-23 06:23 UTC | 整点自动 | +5 | -0 | +5 | 1288 |
-| 2026-12-23 06:00 UTC | 整点自动 | +2 | -0 | +2 | 1283 |
 <!-- MITNC-CHANGES:END -->
 
 ---
