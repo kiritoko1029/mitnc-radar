@@ -41,7 +41,7 @@ function ogMetaPlugin(): Plugin {
     transformIndexHtml: {
       order: "post",
       handler(html, ctx) {
-        const isZh = (ctx.filename || ctx.path || "").includes("zh.html")
+        const isZh = (ctx.filename || ctx.path || "").includes("zh/index.html")
         const metaFile = path.resolve(__dirname, isZh ? "public/og-meta-zh.json" : "public/og-meta.json")
         if (!fs.existsSync(metaFile)) return html
         try {
@@ -86,7 +86,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: path.resolve(__dirname, "index.html"),
-        zh: path.resolve(__dirname, "zh.html"),
+        zh: path.resolve(__dirname, "zh/index.html"),
       },
     },
   },
