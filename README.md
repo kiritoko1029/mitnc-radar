@@ -37,34 +37,37 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 18:08 UTC** · 当前已核验采用仓库：**1566** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 19:08 UTC** · 当前已核验采用仓库：**1574** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 17:08 UTC → 2026-12-23 18:08 UTC）
+### 最近一轮变更（2026-12-23 18:08 UTC → 2026-12-23 19:08 UTC）
 
-- **新增采用：** +9 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +9 个
+- **新增采用：** +10 个
+- **撤换 / 移除：** -2 个
+- **净变化：** +8 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`DiamondGo/HttpBroker`](https://github.com/DiamondGo/HttpBroker)（★ 2）
-- [`square-order-planes/cyclic-planes-square-orders`](https://github.com/square-order-planes/cyclic-planes-square-orders)（★ 0）
-- [`4fuu/style-ref-tactile-controls`](https://github.com/4fuu/style-ref-tactile-controls)（★ 0）
-- [`Boarn3d/Fossils`](https://github.com/Boarn3d/Fossils)（★ 0）
-- [`irinsann/ledger`](https://github.com/irinsann/ledger)（★ 0）
-- [`ALandm1ne/BIT_Web_Auto_Login`](https://github.com/ALandm1ne/BIT_Web_Auto_Login)（★ 0）
-- [`yyf-424/dsh-architecture-map`](https://github.com/yyf-424/dsh-architecture-map)（★ 0）
-- [`DiamondGo/HttpHop`](https://github.com/DiamondGo/HttpHop)（★ 0）
-- [`DiamondGo/pollmux`](https://github.com/DiamondGo/pollmux)（★ 0）
+- [`hanfengzhai/scientific-videos`](https://github.com/hanfengzhai/scientific-videos)（★ 1）
+- [`MohaMehrzad/ExUI`](https://github.com/MohaMehrzad/ExUI)（★ 0）
+- [`fanshu-520/oci-a1-hunter`](https://github.com/fanshu-520/oci-a1-hunter)（★ 0）
+- [`henry16574/MorionGraphics`](https://github.com/henry16574/MorionGraphics)（★ 0）
+- [`Tianshang301/gewu-shijie`](https://github.com/Tianshang301/gewu-shijie)（★ 0）
+- [`zhou289542272/chromatic-jianpu`](https://github.com/zhou289542272/chromatic-jianpu)（★ 0）
+- [`LuoRogers/BiliSponsorCut`](https://github.com/LuoRogers/BiliSponsorCut)（★ 0）
+- [`wzp100/OpenSG99`](https://github.com/wzp100/OpenSG99)（★ 0）
+- [`MrCashmere/Y700-Gen4-Native-Metal`](https://github.com/MrCashmere/Y700-Gen4-Native-Metal)（★ 0）
+- [`Yanqiu-01/Image-quality-advancing`](https://github.com/Yanqiu-01/Image-quality-advancing)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`weiyangzen/openfastmd`](https://github.com/weiyangzen/openfastmd)（★ 8） — 原文件 `LICENSE`
+- [`suchangv/pi-go`](https://github.com/suchangv/pi-go)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 19:08 UTC | 整点自动 | +10 | -2 | +8 | 1574 |
 | 2026-12-23 18:08 UTC | 整点自动 | +9 | -0 | +9 | 1566 |
 | 2026-12-23 17:08 UTC | 整点自动 | +23 | -1 | +22 | 1557 |
 | 2026-12-23 16:08 UTC | 整点自动 | +12 | -0 | +12 | 1535 |
@@ -74,7 +77,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 12:15 UTC | 整点自动 | +12 | -0 | +12 | 1472 |
 | 2026-12-23 12:08 UTC | 整点自动 | +21 | -0 | +21 | 1460 |
 | 2026-12-23 11:08 UTC | 整点自动 | +34 | -1 | +33 | 1439 |
-| 2026-12-23 10:08 UTC | 整点自动 | +33 | -1 | +32 | 1406 |
 <!-- MITNC-CHANGES:END -->
 
 ---
