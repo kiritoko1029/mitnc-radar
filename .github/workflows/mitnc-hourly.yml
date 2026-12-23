@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: mitnc-hourly-pages
@@ -74,3 +75,20 @@ jobs:
             --branch main \
             --commit-hash "${{ github.sha }}" \
             --commit-message "Hourly MITNC scan ${{ github.sha }}"
+
+      - name: Arm next hourly ticker
+        if: success()
+        run: |
+          for i in 1 2 3; do
+            CODE=$(curl -sS -o /tmp/ticker-resp.txt -w '%{http_code}' -X POST \
+              -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
+              -H "Accept: application/vnd.github+json" \
+              -H "X-GitHub-Api-Version: 2022-11-28" \
+              "https://api.github.com/repos/${{ github.repository }}/actions/workflows/mitnc-ticker.yml/dispatches" \
+              -d '{"ref":"main"}')
+            echo "Ticker arm attempt $i -> HTTP $CODE"
+            if [ "$CODE" = "204" ]; then exit 0; fi
+            cat /tmp/ticker-resp.txt || true
+            sleep 5
+          done
+          exit 1

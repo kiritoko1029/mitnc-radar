@@ -56,6 +56,8 @@ export function OverviewSection({
 
   const displayCount = includeOfficial ? summary.verifiedCount : summary.verifiedExcludingOfficial
   const countdown = formatCountdown(Date.parse(schedule.nextRunAt) - now)
+  const lastCompletedMs = summary.lastCompletedAt ? Date.parse(summary.lastCompletedAt) : 0
+  const updateOverdue = IS_STATIC && lastCompletedMs > 0 && now - lastCompletedMs > 75 * 60_000
   const progressPercent = run.phase === 'discovering'
     ? 8
     : run.toCheck > 0
@@ -152,9 +154,15 @@ export function OverviewSection({
                 </div>
               </div>
               {IS_STATIC ? (
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--mint-soft)] px-2.5 py-1 text-[11px] font-medium text-[var(--mint)]">
-                  <span className="h-1.5 w-1.5 rounded-full bg-[var(--mint)]" /> {t('自动更新中')}
-                </span>
+                updateOverdue ? (
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--amber-soft)] px-2.5 py-1 text-[11px] font-medium text-[var(--amber)]">
+                    <span className="h-1.5 w-1.5 rounded-full bg-[var(--amber)]" /> {t('更新延迟')}
+                  </span>
+                ) : (
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--mint-soft)] px-2.5 py-1 text-[11px] font-medium text-[var(--mint)]">
+                    <span className="h-1.5 w-1.5 rounded-full bg-[var(--mint)]" /> {t('自动更新中')}
+                  </span>
+                )
               ) : (
                 <Switch checked={settings.scheduleEnabled} onCheckedChange={(checked) => void onSaveSettings({ scheduleEnabled: checked })} aria-label={t('开启或暂停每小时自动采集')} />
               )}

@@ -308,6 +308,7 @@ export const EN: Record<string, string> = {
   "粘贴链接到 X、Telegram、Slack 等应用时会显示这张实时卡片；图片每小时自动更新。": "Paste the link into X, Telegram, Slack, or similar apps to show this card. The card updates hourly.",
 
   "分享到 X": "Share on X",
+  "更新延迟": "Update delayed",
   "中文卡片": "Chinese card",
   "英文卡片": "English card",
   "复制中…": "Copying…",
