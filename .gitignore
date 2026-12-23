@@ -28,3 +28,7 @@ data/*.tmp
 public/data/status.json
 public/data/repos.json
 public/data/export.csv
+
+public/og-image.png
+
+public/og-meta.json

@@ -42,6 +42,9 @@ jobs:
       - name: Update README hourly changes
         run: node scripts/update-readme-summary.mjs
 
+      - name: Generate social preview card
+        run: node scripts/generate-og.mjs
+
       - name: Build static site
         env:
           VITE_STATIC_MODE: 'true'

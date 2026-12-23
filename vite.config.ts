@@ -1,3 +1,4 @@
+import fs from "fs"
 import path from "path"
 import react from "@vitejs/plugin-react"
 import { defineConfig, type Plugin } from "vite"
@@ -33,9 +34,54 @@ function monitorApiPlugin(): Plugin {
   }
 }
 
+
+function ogMetaPlugin(): Plugin {
+  return {
+    name: "mitnc-og-meta",
+    transformIndexHtml: {
+      order: "post",
+      handler(html) {
+        const metaFile = path.resolve(__dirname, "public/og-meta.json")
+        if (!fs.existsSync(metaFile)) return html
+        try {
+          const meta = JSON.parse(fs.readFileSync(metaFile, "utf8")) as {
+            title: string
+            description: string
+            imageUrl: string
+            url: string
+          }
+          const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;")
+          const block = [
+            `<!-- OG-META:START -->`,
+            `<link rel="canonical" href="${esc(meta.url)}" />`,
+            `<meta property="og:type" content="website" />`,
+            `<meta property="og:site_name" content="MITNC Radar" />`,
+            `<meta property="og:title" content="${esc(meta.title)}" />`,
+            `<meta property="og:description" content="${esc(meta.description)}" />`,
+            `<meta property="og:url" content="${esc(meta.url)}" />`,
+            `<meta property="og:image" content="${esc(meta.imageUrl)}" />`,
+            `<meta property="og:image:type" content="image/png" />`,
+            `<meta property="og:image:width" content="1200" />`,
+            `<meta property="og:image:height" content="630" />`,
+            `<meta property="og:image:alt" content="${esc(meta.title)}" />`,
+            `<meta name="twitter:card" content="summary_large_image" />`,
+            `<meta name="twitter:title" content="${esc(meta.title)}" />`,
+            `<meta name="twitter:description" content="${esc(meta.description)}" />`,
+            `<meta name="twitter:image" content="${esc(meta.imageUrl)}" />`,
+            `<!-- OG-META:END -->`,
+          ].join("\n    ")
+          return html.replace(/<!-- OG-META:START -->[\s\S]*?<!-- OG-META:END -->/, block)
+        } catch {
+          return html
+        }
+      },
+    },
+  }
+}
+
 export default defineConfig({
   base: "./",
-  plugins: [monitorApiPlugin(), inspectAttr(), react()],
+  plugins: [ogMetaPlugin(), monitorApiPlugin(), inspectAttr(), react()],
   server: {
     port: 3000,
     strictPort: false,
