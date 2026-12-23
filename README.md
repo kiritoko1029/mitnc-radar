@@ -37,37 +37,28 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 12:08 UTC** · 当前已核验采用仓库：**1460** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 12:15 UTC** · 当前已核验采用仓库：**1472** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 11:08 UTC → 2026-12-23 12:08 UTC）
+### 最近一轮变更（2026-12-23 12:08 UTC → 2026-12-23 12:15 UTC）
 
-- **新增采用：** +21 个
+- **新增采用：** +12 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +21 个
+- **净变化：** +12 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`siddhjagani/guise`](https://github.com/siddhjagani/guise)（★ 8）
-- [`siddhjagani/meld`](https://github.com/siddhjagani/meld)（★ 7）
-- [`EliotOK/agy-context-guard`](https://github.com/EliotOK/agy-context-guard)（★ 1）
-- [`GHBQU/Run_On_macOS`](https://github.com/GHBQU/Run_On_macOS)（★ 1）
-- [`GHBQU/macos-run-dialog`](https://github.com/GHBQU/macos-run-dialog)（★ 1）
-- [`jwblove/fastground`](https://github.com/jwblove/fastground)（★ 0）
-- [`chenhaoni/antigravity-theme-starlight-neko-gemini`](https://github.com/chenhaoni/antigravity-theme-starlight-neko-gemini)（★ 0）
-- [`shixi5534/RoleplayAI--1999-`](https://github.com/shixi5534/RoleplayAI--1999-)（★ 0）
-- [`shixi5534/arkrag`](https://github.com/shixi5534/arkrag)（★ 0）
-- [`kelsuita/Starroad`](https://github.com/kelsuita/Starroad)（★ 0）
-- [`arawn-software/agentsave`](https://github.com/arawn-software/agentsave)（★ 0）
-- [`siddhjagani/SquidPanel`](https://github.com/siddhjagani/SquidPanel)（★ 0）
-- [`GHBQU/shanyao-hongshu-shorts`](https://github.com/GHBQU/shanyao-hongshu-shorts)（★ 0）
-- [`GHBQU/run-dialog-linux`](https://github.com/GHBQU/run-dialog-linux)（★ 0）
-- [`GHBQU/MsnWidget`](https://github.com/GHBQU/MsnWidget)（★ 0）
-- [`GHBQU/MetroStart`](https://github.com/GHBQU/MetroStart)（★ 0）
-- [`GHBQU/jiyu-toolbox`](https://github.com/GHBQU/jiyu-toolbox)（★ 0）
-- [`GHBQU/game`](https://github.com/GHBQU/game)（★ 0）
-- [`GHBQU/code-defense`](https://github.com/GHBQU/code-defense)（★ 0）
-- [`XiaMo233M/steam-relay`](https://github.com/XiaMo233M/steam-relay)（★ 0）
-- [`06jiuri/PSStudio`](https://github.com/06jiuri/PSStudio)（★ 0）
+- [`Fishquito7/dsh-skill-mcp-panel`](https://github.com/Fishquito7/dsh-skill-mcp-panel)（★ 306）
+- [`Fishquito7/SHNU-campus-run`](https://github.com/Fishquito7/SHNU-campus-run)（★ 4）
+- [`Fishquito7/dsh-gitbash`](https://github.com/Fishquito7/dsh-gitbash)（★ 3）
+- [`Fishquito7/dsh-archived-sessions`](https://github.com/Fishquito7/dsh-archived-sessions)（★ 2）
+- [`Fishquito7/dsh-shortcuts`](https://github.com/Fishquito7/dsh-shortcuts)（★ 1）
+- [`keellang/keel-benchmarks`](https://github.com/keellang/keel-benchmarks)（★ 0）
+- [`keellang/keel-vscode`](https://github.com/keellang/keel-vscode)（★ 0）
+- [`keellang/keel-ssg`](https://github.com/keellang/keel-ssg)（★ 0）
+- [`keellang/keel-contract`](https://github.com/keellang/keel-contract)（★ 0）
+- [`keellang/keel-web`](https://github.com/keellang/keel-web)（★ 0）
+- [`keellang/keellang.github.io`](https://github.com/keellang/keellang.github.io)（★ 0）
+- [`Aeolian-Labs/agentsave`](https://github.com/Aeolian-Labs/agentsave)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -77,6 +68,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 12:15 UTC | 整点自动 | +12 | -0 | +12 | 1472 |
 | 2026-12-23 12:08 UTC | 整点自动 | +21 | -0 | +21 | 1460 |
 | 2026-12-23 11:08 UTC | 整点自动 | +34 | -1 | +33 | 1439 |
 | 2026-12-23 10:08 UTC | 整点自动 | +33 | -1 | +32 | 1406 |
@@ -86,7 +78,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 06:27 UTC | 整点自动 | +0 | -0 | +0 | 1288 |
 | 2026-12-23 06:23 UTC | 整点自动 | +5 | -0 | +5 | 1288 |
 | 2026-12-23 06:00 UTC | 整点自动 | +2 | -0 | +2 | 1283 |
-| 2026-12-23 05:52 UTC | 整点自动 | +0 | -0 | +0 | 1281 |
 <!-- MITNC-CHANGES:END -->
 
 ---
