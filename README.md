@@ -37,29 +37,51 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 09:08 UTC** · 当前已核验采用仓库：**1374** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 10:08 UTC** · 当前已核验采用仓库：**1406** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 08:54 UTC → 2026-12-23 09:08 UTC）
+### 最近一轮变更（2026-12-23 09:08 UTC → 2026-12-23 10:08 UTC）
 
-- **新增采用：** +4 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +4 个
+- **新增采用：** +33 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +32 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`luciaordonezvilanova/React-Vite-PropTypes-React-Router-Tailwind-Starter`](https://github.com/luciaordonezvilanova/React-Vite-PropTypes-React-Router-Tailwind-Starter)（★ 1）
-- [`charlzyx/tokbar`](https://github.com/charlzyx/tokbar)（★ 0）
-- [`DengNaichen/artifact-board`](https://github.com/DengNaichen/artifact-board)（★ 0）
-- [`Asmoday-lab/asmoday`](https://github.com/Asmoday-lab/asmoday)（★ 0）
+- [`chancetop-com/core-ai`](https://github.com/chancetop-com/core-ai)（★ 19）
+- [`LiJiangMingddd/trae-magpie-bridge`](https://github.com/LiJiangMingddd/trae-magpie-bridge)（★ 2）
+- [`Proton1917/open-agent-harness`](https://github.com/Proton1917/open-agent-harness)（★ 1）
+- [`Drwho9726/opencode-local-addons`](https://github.com/Drwho9726/opencode-local-addons)（★ 1）
+- [`yehoshu1/environ`](https://github.com/yehoshu1/environ)（★ 0）
+- [`RareVoyager/codex-routing-detector`](https://github.com/RareVoyager/codex-routing-detector)（★ 0）
+- [`NPRMB/geely-galaxy-l6-dash`](https://github.com/NPRMB/geely-galaxy-l6-dash)（★ 0）
+- [`yuunnn-w/opi5max-memperf`](https://github.com/yuunnn-w/opi5max-memperf)（★ 0）
+- [`yuunnn-w/deepseek-harness-win7`](https://github.com/yuunnn-w/deepseek-harness-win7)（★ 0）
+- [`KidIkaros/vallum-protocol`](https://github.com/KidIkaros/vallum-protocol)（★ 0）
+- [`Proton1917/Router`](https://github.com/Proton1917/Router)（★ 0）
+- [`Proton1917/video-format-converter`](https://github.com/Proton1917/video-format-converter)（★ 0）
+- [`Proton1917/Pro-API`](https://github.com/Proton1917/Pro-API)（★ 0）
+- [`Proton1917/gomoku-alphazero-ai`](https://github.com/Proton1917/gomoku-alphazero-ai)（★ 0）
+- [`1wu-davy-2/folk-customs`](https://github.com/1wu-davy-2/folk-customs)（★ 0）
+- [`hewenyu/lighthop`](https://github.com/hewenyu/lighthop)（★ 0）
+- [`JimLuan/Sona`](https://github.com/JimLuan/Sona)（★ 0）
+- [`Shangshui0302/nixos-openstick-msm8916-jz02v10`](https://github.com/Shangshui0302/nixos-openstick-msm8916-jz02v10)（★ 0）
+- [`uaeiii/DayN1b`](https://github.com/uaeiii/DayN1b)（★ 0）
+- [`alexpospekhov/muse-glimmer-apple-silicon`](https://github.com/alexpospekhov/muse-glimmer-apple-silicon)（★ 0）
+- [`ccncana/dsh-effort-gpt-skin`](https://github.com/ccncana/dsh-effort-gpt-skin)（★ 0）
+- [`xirhxq/una`](https://github.com/xirhxq/una)（★ 0）
+- [`KidIkaros/OriginSDK`](https://github.com/KidIkaros/OriginSDK)（★ 0）
+- [`jianbingguozx/Lumina-Todo`](https://github.com/jianbingguozx/Lumina-Todo)（★ 0）
+- [`Evefliver/CageUGC`](https://github.com/Evefliver/CageUGC)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`GPLaider/libusboid`](https://github.com/GPLaider/libusboid)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 10:08 UTC | 整点自动 | +33 | -1 | +32 | 1406 |
 | 2026-12-23 09:08 UTC | 整点自动 | +4 | -0 | +4 | 1374 |
 | 2026-12-23 08:54 UTC | 整点自动 | +1 | -1 | +0 | 1370 |
 | 2026-12-23 08:52 UTC | 整点自动 | +82 | -0 | +82 | 1370 |
@@ -69,7 +91,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 05:52 UTC | 整点自动 | +0 | -0 | +0 | 1281 |
 | 2026-12-23 05:46 UTC | 整点自动 | +6 | -0 | +6 | 1281 |
 | 2026-12-23 05:17 UTC | 整点自动 | +1 | -0 | +1 | 1275 |
-| 2026-12-23 05:14 UTC | 整点自动 | +3 | -0 | +3 | 1274 |
 <!-- MITNC-CHANGES:END -->
 
 ---
