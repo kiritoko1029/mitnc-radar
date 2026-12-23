@@ -37,17 +37,18 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 05:52 UTC** · 当前已核验采用仓库：**1281** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 06:00 UTC** · 当前已核验采用仓库：**1283** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 05:46 UTC → 2026-12-23 05:52 UTC）
+### 最近一轮变更（2026-12-23 05:52 UTC → 2026-12-23 06:00 UTC）
 
-- **新增采用：** +0 个
+- **新增采用：** +2 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +0 个
+- **净变化：** +2 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`XWIDE/dsh-xwide-handoff`](https://github.com/XWIDE/dsh-xwide-handoff)（★ 3）
+- [`mxr612/blog-studio`](https://github.com/mxr612/blog-studio)（★ 1）
 
 #### 撤换 / 移除名单
 
@@ -57,6 +58,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 06:00 UTC | 整点自动 | +2 | -0 | +2 | 1283 |
 | 2026-12-23 05:52 UTC | 整点自动 | +0 | -0 | +0 | 1281 |
 | 2026-12-23 05:46 UTC | 整点自动 | +6 | -0 | +6 | 1281 |
 | 2026-12-23 05:17 UTC | 整点自动 | +1 | -0 | +1 | 1275 |
