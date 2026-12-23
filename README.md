@@ -37,50 +37,27 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 08:52 UTC** · 当前已核验采用仓库：**1370** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 08:54 UTC** · 当前已核验采用仓库：**1370** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 06:27 UTC → 2026-12-23 08:52 UTC）
+### 最近一轮变更（2026-12-23 08:52 UTC → 2026-12-23 08:54 UTC）
 
-- **新增采用：** +82 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +82 个
+- **新增采用：** +1 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +0 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`kbkkb/Sketch2Asset`](https://github.com/kbkkb/Sketch2Asset)（★ 35）
-- [`zclllyybb/jumper-vpn`](https://github.com/zclllyybb/jumper-vpn)（★ 18）
-- [`kbkkb/APISwitch`](https://github.com/kbkkb/APISwitch)（★ 13）
-- [`liansishen/TomsStorageNH`](https://github.com/liansishen/TomsStorageNH)（★ 7）
-- [`liuyejinghong/quant-field-notes`](https://github.com/liuyejinghong/quant-field-notes)（★ 7）
-- [`liansishen/BetterFurnaceNH`](https://github.com/liansishen/BetterFurnaceNH)（★ 5）
-- [`liansishen/oh-my-agy`](https://github.com/liansishen/oh-my-agy)（★ 5）
-- [`tiderzheng/vivid`](https://github.com/tiderzheng/vivid)（★ 4）
-- [`wang0h0j/Gryomesh`](https://github.com/wang0h0j/Gryomesh)（★ 4）
-- [`liansishen/BackpackEnhance`](https://github.com/liansishen/BackpackEnhance)（★ 4）
-- [`GaoMengGu/PlugHub`](https://github.com/GaoMengGu/PlugHub)（★ 3）
-- [`liansishen/Miaopu-ios`](https://github.com/liansishen/Miaopu-ios)（★ 2）
-- [`hbggjjj/DigitalLife-core`](https://github.com/hbggjjj/DigitalLife-core)（★ 2）
-- [`ecolatte/StartNoow`](https://github.com/ecolatte/StartNoow)（★ 1）
-- [`flynnluo/Agy-Nudge`](https://github.com/flynnluo/Agy-Nudge)（★ 1）
-- [`tiderzheng/eyes`](https://github.com/tiderzheng/eyes)（★ 1）
-- [`tiderzheng/codex-compact-proxy`](https://github.com/tiderzheng/codex-compact-proxy)（★ 1）
-- [`DDSSY/flashpin`](https://github.com/DDSSY/flashpin)（★ 1）
-- [`Landau1994/landau1994.github.io`](https://github.com/Landau1994/landau1994.github.io)（★ 1）
-- [`fnyfree/qiyuan`](https://github.com/fnyfree/qiyuan)（★ 1）
-- [`liansishen/ClipboardAnywhere`](https://github.com/liansishen/ClipboardAnywhere)（★ 1）
-- [`Zhyuan0001/liditor`](https://github.com/Zhyuan0001/liditor)（★ 1）
-- [`aconeshana/mock-llm`](https://github.com/aconeshana/mock-llm)（★ 1）
-- [`flynnluo/Agent-Pulse`](https://github.com/flynnluo/Agent-Pulse)（★ 1）
-- [`HSqure/metric-atlas-skill`](https://github.com/HSqure/metric-atlas-skill)（★ 1）
+- [`aeligeti/usage-dashboard`](https://github.com/aeligeti/usage-dashboard)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`badblood141/spark-inference-engine`](https://github.com/badblood141/spark-inference-engine)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 08:54 UTC | 整点自动 | +1 | -1 | +0 | 1370 |
 | 2026-12-23 08:52 UTC | 整点自动 | +82 | -0 | +82 | 1370 |
 | 2026-12-23 06:27 UTC | 整点自动 | +0 | -0 | +0 | 1288 |
 | 2026-12-23 06:23 UTC | 整点自动 | +5 | -0 | +5 | 1288 |
@@ -90,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 05:17 UTC | 整点自动 | +1 | -0 | +1 | 1275 |
 | 2026-12-23 05:14 UTC | 整点自动 | +3 | -0 | +3 | 1274 |
 | 2026-12-23 05:02 UTC | 整点自动 | +6 | -1 | +5 | 1271 |
-| 2026-12-23 04:33 UTC | 手动扫描 | +132 | -0 | +132 | 1266 |
 <!-- MITNC-CHANGES:END -->
 
 ---
