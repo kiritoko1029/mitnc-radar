@@ -329,9 +329,9 @@ export function OverviewSection({
             {status.queries.codeSpdx}
           </div>
           <p className="mt-2 text-xs leading-relaxed muted-text">
-            {tokenWorking
-              ? '同一仓库可能在 LICENSE、源码、NOTICE 多处命中，因此统计文件而非仓库。'
-              : '代码搜索需要认证令牌；配置 gh 或 GITHUB_TOKEN 后显示该指标。'}
+            {summary.codeSpdxFileCount == null
+              ? (status.codeNote || '本轮未获取到代码文件计数（不影响已核验仓库主指标）。')
+              : '同一仓库可能在 LICENSE、源码、NOTICE 多处命中，因此统计文件而非仓库。'}
           </p>
         </div>
 

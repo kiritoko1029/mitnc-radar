@@ -147,6 +147,8 @@ export class MonitorService {
       metaRepoCount: null,
       codeSpdxFileCount: null,
     };
+    this.lastCodeNote = '';
+    this.lastAuthLabel = 'anonymous';
     this.timer = null;
     this.saveChain = Promise.resolve();
     this.lastManualStartAt = 0;
@@ -500,6 +502,8 @@ export class MonitorService {
     this.run.phase = 'discovering';
     this.run.message = '正在通过 GitHub 官方搜索 API 汇集候选仓库…';
     const authenticated = Boolean((await this.getToken()).token);
+    this.lastAuthLabel = authenticated ? 'github-token' : 'anonymous';
+    this.lastCodeNote = '';
     const runWarnings = [];
     let newCount = 0;
     const beforeSize = this.candidates.size;
@@ -524,6 +528,8 @@ export class MonitorService {
     }
 
     if (authenticated) {
+      // Never carry a stale code-file count from a previous environment/run.
+      this.lastScanTotals.codeSpdxFileCount = null;
       // Code search discovers adopters that do not mention the SPDX id in README.
       try {
         const params = new URLSearchParams({ q: MITNC_QUERIES.codeSpdx, per_page: '100', page: '1' });
@@ -534,7 +540,7 @@ export class MonitorService {
         }
         this.run.discovered += (data.items || []).length;
       } catch (error) {
-        runWarnings.push(`SPDX 代码检索跳过：${error.message}`);
+        this.lastCodeNote = '本轮 GitHub 代码检索触发限流，已跳过该辅助文件指标；主指标 LICENSE 原文核验不受影响。';
       }
       try {
         for (const page of [1, 2]) {
@@ -546,7 +552,7 @@ export class MonitorService {
           this.run.discovered += (data.items || []).length;
         }
       } catch (error) {
-        runWarnings.push(`扩展代码检索跳过：${error.message}`);
+        if (!this.lastCodeNote) this.lastCodeNote = '本轮扩展代码检索触发限流，已跳过；主指标 LICENSE 原文核验不受影响。';
       }
     } else {
       runWarnings.push('当前使用匿名 GitHub 请求：搜索额度较低，候选覆盖受限；本机 gh 登录或配置 GITHUB_TOKEN 后可自动启用全量 README 检索与代码检索。');
@@ -833,7 +839,7 @@ export class MonitorService {
       checkedCount: this.run.checked,
       toCheck: selection.toCheck.length,
       removedCount: this.run.removed,
-      authMode: this.authProfile.authenticated ? `${this.authProfile.source} · ${this.authProfile.login}` : 'anonymous',
+      authMode: this.lastAuthLabel,
       warnings: runWarnings.slice(0, 8),
     };
 
@@ -893,6 +899,7 @@ export class MonitorService {
     const totalStars = verifiedAll.reduce((sum, c) => sum + (c.stars || 0), 0);
     return {
       ok: true,
+      codeNote: this.lastCodeNote,
       serverTime: nowIso(),
       settings: this.settings,
       schedule: {

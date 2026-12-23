@@ -63,6 +63,7 @@ export interface RemovalRecord {
 
 export interface MonitorStatus {
   ok: boolean
+  codeNote?: string
   serverTime: string
   settings: MonitorSettings
   schedule: {
