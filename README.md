@@ -37,18 +37,17 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 22:08 UTC** · 当前已核验采用仓库：**1591** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 23:08 UTC** · 当前已核验采用仓库：**1592** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 21:08 UTC → 2026-12-23 22:08 UTC）
+### 最近一轮变更（2026-12-23 22:08 UTC → 2026-12-23 23:08 UTC）
 
-- **新增采用：** +2 个
+- **新增采用：** +1 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +2 个
+- **净变化：** +1 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`k1gs/shellF`](https://github.com/k1gs/shellF)（★ 1）
-- [`RasakiSSS/flux-mind`](https://github.com/RasakiSSS/flux-mind)（★ 0）
+- [`steimerbyte/obsidian-canvas-autolayout`](https://github.com/steimerbyte/obsidian-canvas-autolayout)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -58,6 +57,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 23:08 UTC | 整点自动 | +1 | -0 | +1 | 1592 |
 | 2026-12-23 22:08 UTC | 整点自动 | +2 | -0 | +2 | 1591 |
 | 2026-12-23 21:08 UTC | 整点自动 | +14 | -0 | +14 | 1589 |
 | 2026-12-23 20:08 UTC | 整点自动 | +0 | -1 | -1 | 1575 |
@@ -67,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 17:08 UTC | 整点自动 | +23 | -1 | +22 | 1557 |
 | 2026-12-23 16:08 UTC | 整点自动 | +12 | -0 | +12 | 1535 |
 | 2026-12-23 15:08 UTC | 整点自动 | +26 | -1 | +25 | 1523 |
-| 2026-12-23 14:08 UTC | 整点自动 | +21 | -2 | +19 | 1498 |
 <!-- MITNC-CHANGES:END -->
 
 ---
