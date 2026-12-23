@@ -37,47 +37,51 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 14:08 UTC** · 当前已核验采用仓库：**1498** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-23 15:08 UTC** · 当前已核验采用仓库：**1523** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 13:08 UTC → 2026-12-23 14:08 UTC）
+### 最近一轮变更（2026-12-23 14:08 UTC → 2026-12-23 15:08 UTC）
 
-- **新增采用：** +21 个
-- **撤换 / 移除：** -2 个
-- **净变化：** +19 个
+- **新增采用：** +26 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +25 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`janmk1453/Api-Usage`](https://github.com/janmk1453/Api-Usage)（★ 2）
-- [`keellang/keel`](https://github.com/keellang/keel)（★ 1）
-- [`nomadrick01/plugin-shelf`](https://github.com/nomadrick01/plugin-shelf)（★ 0）
-- [`tiny-playworks/load-and-roll`](https://github.com/tiny-playworks/load-and-roll)（★ 0）
-- [`qq2406768082-gif/ChemStudio-MD3`](https://github.com/qq2406768082-gif/ChemStudio-MD3)（★ 0）
-- [`jaxonister/artemis_web`](https://github.com/jaxonister/artemis_web)（★ 0）
-- [`darshan-gowdaa/SplitStay`](https://github.com/darshan-gowdaa/SplitStay)（★ 0）
-- [`smartqrc/GoldMenuBar`](https://github.com/smartqrc/GoldMenuBar)（★ 0）
-- [`wjyugutou/apm-rust`](https://github.com/wjyugutou/apm-rust)（★ 0）
-- [`kino-koki/simplcore-official-site`](https://github.com/kino-koki/simplcore-official-site)（★ 0）
-- [`kino-koki/qinai-knowledge-2026`](https://github.com/kino-koki/qinai-knowledge-2026)（★ 0）
-- [`kino-koki/MiniCPM5-1B-TS2SC`](https://github.com/kino-koki/MiniCPM5-1B-TS2SC)（★ 0）
-- [`kino-koki/ActivaMoE`](https://github.com/kino-koki/ActivaMoE)（★ 0）
-- [`ha0YanG/DropForge`](https://github.com/ha0YanG/DropForge)（★ 0）
-- [`Schweik7/bannerlord-tavern-games-ai`](https://github.com/Schweik7/bannerlord-tavern-games-ai)（★ 0）
-- [`Fujimototree/AirTOp-MCP`](https://github.com/Fujimototree/AirTOp-MCP)（★ 0）
-- [`ssb325073/rgb-filter-active-learning`](https://github.com/ssb325073/rgb-filter-active-learning)（★ 0）
-- [`dickens7/freesync`](https://github.com/dickens7/freesync)（★ 0）
-- [`Ronak-jain-afk/nadi`](https://github.com/Ronak-jain-afk/nadi)（★ 0）
-- [`AnfieldCorsair/BookAnalyzer`](https://github.com/AnfieldCorsair/BookAnalyzer)（★ 0）
-- [`ChuGe1206/Cuter`](https://github.com/ChuGe1206/Cuter)（★ 0）
+- [`NemoAir/AutoLayoutFlowDemo`](https://github.com/NemoAir/AutoLayoutFlowDemo)（★ 23）
+- [`NemoAir/CustomizeAlertView`](https://github.com/NemoAir/CustomizeAlertView)（★ 12）
+- [`NemoAir/CoreAnimationLearn`](https://github.com/NemoAir/CoreAnimationLearn)（★ 5）
+- [`NemoAir/NemoStatusPrompt`](https://github.com/NemoAir/NemoStatusPrompt)（★ 4）
+- [`NemoAir/palantir-demo`](https://github.com/NemoAir/palantir-demo)（★ 2）
+- [`ChanticosFire/codol-airedux-319`](https://github.com/ChanticosFire/codol-airedux-319)（★ 1）
+- [`misanthropic-labs/noclaude`](https://github.com/misanthropic-labs/noclaude)（★ 0）
+- [`Shrimpl-Language/lsp-shrimpl-lang`](https://github.com/Shrimpl-Language/lsp-shrimpl-lang)（★ 0）
+- [`Shrimpl-Language/shrimpl-2.0`](https://github.com/Shrimpl-Language/shrimpl-2.0)（★ 0）
+- [`yumiru11/neiro`](https://github.com/yumiru11/neiro)（★ 0）
+- [`LXinH3RT/PAVL`](https://github.com/LXinH3RT/PAVL)（★ 0）
+- [`MagicianEW/netsentry`](https://github.com/MagicianEW/netsentry)（★ 0）
+- [`sabo-li/phicomm-scale-gateway`](https://github.com/sabo-li/phicomm-scale-gateway)（★ 0）
+- [`Dakara-Official/EvoMatter`](https://github.com/Dakara-Official/EvoMatter)（★ 0）
+- [`shuryak/changelist-behavior-plugin`](https://github.com/shuryak/changelist-behavior-plugin)（★ 0）
+- [`ChanticosFire/ham-log-generator-template`](https://github.com/ChanticosFire/ham-log-generator-template)（★ 0）
+- [`ChanticosFire/ChanticosFire.github.io`](https://github.com/ChanticosFire/ChanticosFire.github.io)（★ 0）
+- [`YukiKaguraA/dsh-esjzone`](https://github.com/YukiKaguraA/dsh-esjzone)（★ 0）
+- [`roselle-luo/qq-thesis-bot`](https://github.com/roselle-luo/qq-thesis-bot)（★ 0）
+- [`wkcs/ZeroView`](https://github.com/wkcs/ZeroView)（★ 0）
+- [`rtxryr/PairOffice`](https://github.com/rtxryr/PairOffice)（★ 0）
+- [`xiaojinwen/byd-double-row-btn`](https://github.com/xiaojinwen/byd-double-row-btn)（★ 0）
+- [`3490421788-droid/spec-gate`](https://github.com/3490421788-droid/spec-gate)（★ 0）
+- [`3490421788-droid/doc-batch`](https://github.com/3490421788-droid/doc-batch)（★ 0）
+- [`johnciavarella/photo-timestamp-extractor`](https://github.com/johnciavarella/photo-timestamp-extractor)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`lazymememe/harbor-im`](https://github.com/lazymememe/harbor-im)（★ 1） — 原文件 `LICENSE`
-- [`coder-murphy/Mph.StarCraft1.AIProject`](https://github.com/coder-murphy/Mph.StarCraft1.AIProject)（★ 0） — 原文件 `LICENSE`
+- [`Anestis271/Apogee`](https://github.com/Anestis271/Apogee)（★ 1） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 15:08 UTC | 整点自动 | +26 | -1 | +25 | 1523 |
 | 2026-12-23 14:08 UTC | 整点自动 | +21 | -2 | +19 | 1498 |
 | 2026-12-23 13:08 UTC | 整点自动 | +7 | -0 | +7 | 1479 |
 | 2026-12-23 12:15 UTC | 整点自动 | +12 | -0 | +12 | 1472 |
@@ -87,7 +91,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 09:08 UTC | 整点自动 | +4 | -0 | +4 | 1374 |
 | 2026-12-23 08:54 UTC | 整点自动 | +1 | -1 | +0 | 1370 |
 | 2026-12-23 08:52 UTC | 整点自动 | +82 | -0 | +82 | 1370 |
-| 2026-12-23 06:27 UTC | 整点自动 | +0 | -0 | +0 | 1288 |
 <!-- MITNC-CHANGES:END -->
 
 ---
