@@ -37,31 +37,42 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 07:21 UTC** · 当前已核验采用仓库：**1730** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 08:08 UTC** · 当前已核验采用仓库：**1745** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-24 07:08 UTC → 2026-12-24 07:21 UTC）
+### 最近一轮变更（2026-12-24 07:21 UTC → 2026-12-24 08:08 UTC）
 
-- **新增采用：** +6 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +6 个
+- **新增采用：** +16 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +15 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`A-m-o-r-F-a-t-i/codex-windows-fast-ultrafast-unlock`](https://github.com/A-m-o-r-F-a-t-i/codex-windows-fast-ultrafast-unlock)（★ 3）
-- [`SnowWarri0r/topos`](https://github.com/SnowWarri0r/topos)（★ 2）
-- [`InQing/Mewse`](https://github.com/InQing/Mewse)（★ 1）
-- [`zoiyrxif/Power-Device-Application-Knowledge-Database`](https://github.com/zoiyrxif/Power-Device-Application-Knowledge-Database)（★ 0）
-- [`Karuha-4B6172/karintea`](https://github.com/Karuha-4B6172/karintea)（★ 0）
-- [`lbg2002/LensFlow-Public`](https://github.com/lbg2002/LensFlow-Public)（★ 0）
+- [`SELER33/LocalGameTranslator`](https://github.com/SELER33/LocalGameTranslator)（★ 2）
+- [`mazhiyuan618-boop/claude-guard`](https://github.com/mazhiyuan618-boop/claude-guard)（★ 2）
+- [`SELER33/33Turbo`](https://github.com/SELER33/33Turbo)（★ 1）
+- [`aeligeti/vulnwatch`](https://github.com/aeligeti/vulnwatch)（★ 0）
+- [`SELER33/soundlock-rs`](https://github.com/SELER33/soundlock-rs)（★ 0）
+- [`vorvyn/MDZ-Edit`](https://github.com/vorvyn/MDZ-Edit)（★ 0）
+- [`ramoverflow/AppImageManage`](https://github.com/ramoverflow/AppImageManage)（★ 0）
+- [`liujunGH/orca-project-memory`](https://github.com/liujunGH/orca-project-memory)（★ 0）
+- [`Stroke-H/WatchAndRead`](https://github.com/Stroke-H/WatchAndRead)（★ 0）
+- [`hankdab/dedge`](https://github.com/hankdab/dedge)（★ 0）
+- [`wyourname/droidemu-cpu`](https://github.com/wyourname/droidemu-cpu)（★ 0）
+- [`chillicez/FutoGeo`](https://github.com/chillicez/FutoGeo)（★ 0）
+- [`Asayarr/exam-prep-workbench`](https://github.com/Asayarr/exam-prep-workbench)（★ 0）
+- [`dungeondicer1-boop/GoStreamControl-For-Android`](https://github.com/dungeondicer1-boop/GoStreamControl-For-Android)（★ 0）
+- [`xuanleil28-web/TraceView`](https://github.com/xuanleil28-web/TraceView)（★ 0）
+- [`dspo/thinking`](https://github.com/dspo/thinking)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`Karuha-4B6172/karintea`](https://github.com/Karuha-4B6172/karintea)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-24 08:08 UTC | 整点自动 | +16 | -1 | +15 | 1745 |
 | 2026-12-24 07:21 UTC | 整点自动 | +6 | -0 | +6 | 1730 |
 | 2026-12-24 07:08 UTC | 整点自动 | +12 | -3 | +9 | 1724 |
 | 2026-12-24 06:08 UTC | 整点自动 | +10 | -0 | +10 | 1715 |
@@ -71,7 +82,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-24 02:08 UTC | 整点自动 | +19 | -1 | +18 | 1659 |
 | 2026-12-24 01:08 UTC | 整点自动 | +4 | -0 | +4 | 1641 |
 | 2026-12-24 00:12 UTC | 整点自动 | +2 | -0 | +2 | 1637 |
-| 2026-12-24 00:08 UTC | 整点自动 | +43 | -0 | +43 | 1635 |
 <!-- MITNC-CHANGES:END -->
 
 ---
