@@ -37,9 +37,9 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 18:08 UTC** · 当前已核验采用仓库：**1863** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 19:08 UTC** · 当前已核验采用仓库：**1866** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-24 17:08 UTC → 2026-12-24 18:08 UTC）
+### 最近一轮变更（2026-12-24 18:08 UTC → 2026-12-24 19:08 UTC）
 
 - **新增采用：** +3 个
 - **撤换 / 移除：** -0 个
@@ -47,9 +47,9 @@ This site is a measurement project, not legal advice. Official license repositor
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Kaiser-DMr/Tesla-USB-Root`](https://github.com/Kaiser-DMr/Tesla-USB-Root)（★ 7）
-- [`xiang-fur/can-exam-practice`](https://github.com/xiang-fur/can-exam-practice)（★ 0）
-- [`BingMang521/nutri-cn`](https://github.com/BingMang521/nutri-cn)（★ 0）
+- [`dkoshenkov/nothing-game`](https://github.com/dkoshenkov/nothing-game)（★ 0）
+- [`cosekii/bbll-fire`](https://github.com/cosekii/bbll-fire)（★ 0）
+- [`gkgy/suishou-find`](https://github.com/gkgy/suishou-find)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -59,6 +59,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-24 19:08 UTC | 整点自动 | +3 | -0 | +3 | 1866 |
 | 2026-12-24 18:08 UTC | 整点自动 | +3 | -0 | +3 | 1863 |
 | 2026-12-24 17:08 UTC | 整点自动 | +9 | -1 | +8 | 1860 |
 | 2026-12-24 16:08 UTC | 整点自动 | +3 | -0 | +3 | 1852 |
@@ -68,7 +69,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-24 13:08 UTC | 整点自动 | +13 | -0 | +13 | 1815 |
 | 2026-12-24 12:08 UTC | 整点自动 | +16 | -0 | +16 | 1802 |
 | 2026-12-24 11:08 UTC | 整点自动 | +7 | -0 | +7 | 1786 |
-| 2026-12-24 10:08 UTC | 整点自动 | +23 | -4 | +19 | 1779 |
 <!-- MITNC-CHANGES:END -->
 
 ---
