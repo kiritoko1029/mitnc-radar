@@ -37,20 +37,19 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 15:39 UTC** · 当前已核验采用仓库：**1849** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 16:08 UTC** · 当前已核验采用仓库：**1852** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-24 15:08 UTC → 2026-12-24 15:39 UTC）
+### 最近一轮变更（2026-12-24 15:39 UTC → 2026-12-24 16:08 UTC）
 
-- **新增采用：** +4 个
+- **新增采用：** +3 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +4 个
+- **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`businiaoyo/paperfly-stage`](https://github.com/businiaoyo/paperfly-stage)（★ 512）
-- [`SkyWingDN/dsh-fairy-zzz`](https://github.com/SkyWingDN/dsh-fairy-zzz)（★ 23）
-- [`KonoLLo/MoeBLog`](https://github.com/KonoLLo/MoeBLog)（★ 1）
-- [`26500-R/logo-generator`](https://github.com/26500-R/logo-generator)（★ 0）
+- [`zdbd/ferrumqtt`](https://github.com/zdbd/ferrumqtt)（★ 0）
+- [`AstraWhite42/MaaNotify`](https://github.com/AstraWhite42/MaaNotify)（★ 0）
+- [`jarv1sX/gemini-auto-permit`](https://github.com/jarv1sX/gemini-auto-permit)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -60,6 +59,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-24 16:08 UTC | 整点自动 | +3 | -0 | +3 | 1852 |
 | 2026-12-24 15:39 UTC | 整点自动 | +4 | -0 | +4 | 1849 |
 | 2026-12-24 15:08 UTC | 整点自动 | +15 | -1 | +14 | 1845 |
 | 2026-12-24 14:08 UTC | 整点自动 | +17 | -1 | +16 | 1831 |
@@ -69,7 +69,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-24 10:08 UTC | 整点自动 | +23 | -4 | +19 | 1779 |
 | 2026-12-24 09:08 UTC | 整点自动 | +15 | -0 | +15 | 1760 |
 | 2026-12-24 08:08 UTC | 整点自动 | +16 | -1 | +15 | 1745 |
-| 2026-12-24 07:21 UTC | 整点自动 | +6 | -0 | +6 | 1730 |
 <!-- MITNC-CHANGES:END -->
 
 ---
