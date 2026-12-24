@@ -37,39 +37,32 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 07:08 UTC** · 当前已核验采用仓库：**1724** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 07:21 UTC** · 当前已核验采用仓库：**1730** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-24 06:08 UTC → 2026-12-24 07:08 UTC）
+### 最近一轮变更（2026-12-24 07:08 UTC → 2026-12-24 07:21 UTC）
 
-- **新增采用：** +12 个
-- **撤换 / 移除：** -3 个
-- **净变化：** +9 个
+- **新增采用：** +6 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +6 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`QingH-Yi/njfu-class-schedule`](https://github.com/QingH-Yi/njfu-class-schedule)（★ 4）
-- [`fushui-ui/usst-campus-mcp`](https://github.com/fushui-ui/usst-campus-mcp)（★ 1）
-- [`lingtiao/LTMesh`](https://github.com/lingtiao/LTMesh)（★ 0）
-- [`joybnuuy/nemochonk_sweetspot`](https://github.com/joybnuuy/nemochonk_sweetspot)（★ 0）
-- [`artem-aliev/fireplace`](https://github.com/artem-aliev/fireplace)（★ 0）
-- [`4fuu/style-ref-page-flip`](https://github.com/4fuu/style-ref-page-flip)（★ 0）
-- [`zhuoxuanliu53-svg/astrbot_plugin_together_with_me`](https://github.com/zhuoxuanliu53-svg/astrbot_plugin_together_with_me)（★ 0）
-- [`zhuoxuanliu53-svg/astrbot_plugin_disciplined_finance`](https://github.com/zhuoxuanliu53-svg/astrbot_plugin_disciplined_finance)（★ 0）
-- [`zhuoxuanliu53-svg/QuickOrange`](https://github.com/zhuoxuanliu53-svg/QuickOrange)（★ 0）
-- [`zhuoxuanliu53-svg/zhenbo`](https://github.com/zhuoxuanliu53-svg/zhenbo)（★ 0）
-- [`arcadia-ai/pocketlot`](https://github.com/arcadia-ai/pocketlot)（★ 0）
-- [`wuluhaicn/mitnc-license-kit`](https://github.com/wuluhaicn/mitnc-license-kit)（★ 0）
+- [`A-m-o-r-F-a-t-i/codex-windows-fast-ultrafast-unlock`](https://github.com/A-m-o-r-F-a-t-i/codex-windows-fast-ultrafast-unlock)（★ 3）
+- [`SnowWarri0r/topos`](https://github.com/SnowWarri0r/topos)（★ 2）
+- [`InQing/Mewse`](https://github.com/InQing/Mewse)（★ 1）
+- [`zoiyrxif/Power-Device-Application-Knowledge-Database`](https://github.com/zoiyrxif/Power-Device-Application-Knowledge-Database)（★ 0）
+- [`Karuha-4B6172/karintea`](https://github.com/Karuha-4B6172/karintea)（★ 0）
+- [`lbg2002/LensFlow-Public`](https://github.com/lbg2002/LensFlow-Public)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`wuchan1232/bilinote-studio`](https://github.com/wuchan1232/bilinote-studio)（★ 0） — 原文件 `LICENSE`
-- [`badblood141/spark-inference-engine`](https://github.com/badblood141/spark-inference-engine)（★ 0） — 原文件 `LICENSE`
-- [`ZyphrZero/omniclip`](https://github.com/ZyphrZero/omniclip)（★ 2） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-24 07:21 UTC | 整点自动 | +6 | -0 | +6 | 1730 |
 | 2026-12-24 07:08 UTC | 整点自动 | +12 | -3 | +9 | 1724 |
 | 2026-12-24 06:08 UTC | 整点自动 | +10 | -0 | +10 | 1715 |
 | 2026-12-24 05:08 UTC | 整点自动 | +16 | -6 | +10 | 1705 |
@@ -79,7 +72,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-24 01:08 UTC | 整点自动 | +4 | -0 | +4 | 1641 |
 | 2026-12-24 00:12 UTC | 整点自动 | +2 | -0 | +2 | 1637 |
 | 2026-12-24 00:08 UTC | 整点自动 | +43 | -0 | +43 | 1635 |
-| 2026-12-23 23:08 UTC | 整点自动 | +1 | -0 | +1 | 1592 |
 <!-- MITNC-CHANGES:END -->
 
 ---
