@@ -37,18 +37,20 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 00:12 UTC** · 当前已核验采用仓库：**1637** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 01:08 UTC** · 当前已核验采用仓库：**1641** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-24 00:08 UTC → 2026-12-24 00:12 UTC）
+### 最近一轮变更（2026-12-24 00:12 UTC → 2026-12-24 01:08 UTC）
 
-- **新增采用：** +2 个
+- **新增采用：** +4 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +2 个
+- **净变化：** +4 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Anwar-Mendez/Slides-Cap-7-10`](https://github.com/Anwar-Mendez/Slides-Cap-7-10)（★ 3）
-- [`liy77/mocida`](https://github.com/liy77/mocida)（★ 1）
+- [`ludan0312/AFDS`](https://github.com/ludan0312/AFDS)（★ 0）
+- [`Gerbeewang/codegrid`](https://github.com/Gerbeewang/codegrid)（★ 0）
+- [`ReverseThrottle/panparser`](https://github.com/ReverseThrottle/panparser)（★ 0）
+- [`mhu15314-del/Twin-Tub`](https://github.com/mhu15314-del/Twin-Tub)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -58,6 +60,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-24 01:08 UTC | 整点自动 | +4 | -0 | +4 | 1641 |
 | 2026-12-24 00:12 UTC | 整点自动 | +2 | -0 | +2 | 1637 |
 | 2026-12-24 00:08 UTC | 整点自动 | +43 | -0 | +43 | 1635 |
 | 2026-12-23 23:08 UTC | 整点自动 | +1 | -0 | +1 | 1592 |
@@ -67,7 +70,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 19:34 UTC | 整点自动 | +2 | -0 | +2 | 1576 |
 | 2026-12-23 19:08 UTC | 整点自动 | +10 | -2 | +8 | 1574 |
 | 2026-12-23 18:08 UTC | 整点自动 | +9 | -0 | +9 | 1566 |
-| 2026-12-23 17:08 UTC | 整点自动 | +23 | -1 | +22 | 1557 |
 <!-- MITNC-CHANGES:END -->
 
 ---
