@@ -37,23 +37,32 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 11:08 UTC** · 当前已核验采用仓库：**1786** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 12:08 UTC** · 当前已核验采用仓库：**1802** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-24 10:08 UTC → 2026-12-24 11:08 UTC）
+### 最近一轮变更（2026-12-24 11:08 UTC → 2026-12-24 12:08 UTC）
 
-- **新增采用：** +7 个
+- **新增采用：** +16 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +7 个
+- **净变化：** +16 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Xiao-John/XylophoneOS`](https://github.com/Xiao-John/XylophoneOS)（★ 8）
-- [`liuwenjie74/dsh-codebuddy-cli`](https://github.com/liuwenjie74/dsh-codebuddy-cli)（★ 1）
-- [`fullerben1993/mitnc-license`](https://github.com/fullerben1993/mitnc-license)（★ 1）
-- [`YuleBest/morph`](https://github.com/YuleBest/morph)（★ 0）
-- [`WeiXinTech/Agent_Service_Docs_Spec`](https://github.com/WeiXinTech/Agent_Service_Docs_Spec)（★ 0）
-- [`RaruseReiji/stella-morse`](https://github.com/RaruseReiji/stella-morse)（★ 0）
-- [`plus-m-r/npu_host_monitor`](https://github.com/plus-m-r/npu_host_monitor)（★ 0）
+- [`cuiliangruihai/ddseek-codex-pet`](https://github.com/cuiliangruihai/ddseek-codex-pet)（★ 1）
+- [`mitnc-inc/mitnc-license`](https://github.com/mitnc-inc/mitnc-license)（★ 1）
+- [`gfabrizio/epubitor`](https://github.com/gfabrizio/epubitor)（★ 0）
+- [`steimerbyte/fakelock-overlay`](https://github.com/steimerbyte/fakelock-overlay)（★ 0）
+- [`Old-Pussy/lgtv-auto`](https://github.com/Old-Pussy/lgtv-auto)（★ 0）
+- [`cuiliangruihai/factor-zoo`](https://github.com/cuiliangruihai/factor-zoo)（★ 0）
+- [`HHXXYY123/Sogou-KwikPaste`](https://github.com/HHXXYY123/Sogou-KwikPaste)（★ 0）
+- [`thinkseek/cairn`](https://github.com/thinkseek/cairn)（★ 0）
+- [`Tatsukini/Tatsukini-Neon-Scope-Atlas`](https://github.com/Tatsukini/Tatsukini-Neon-Scope-Atlas)（★ 0）
+- [`henry16574/MorionSqlClient`](https://github.com/henry16574/MorionSqlClient)（★ 0）
+- [`qiandu2006/zigate`](https://github.com/qiandu2006/zigate)（★ 0）
+- [`yin-huamin/yin-huamin.github.io`](https://github.com/yin-huamin/yin-huamin.github.io)（★ 0）
+- [`cngpu/cngpu-data`](https://github.com/cngpu/cngpu-data)（★ 0）
+- [`cngpu/cngpu-kit`](https://github.com/cngpu/cngpu-kit)（★ 0）
+- [`Aloyshaaaa/rda-bench-public`](https://github.com/Aloyshaaaa/rda-bench-public)（★ 0）
+- [`ZCM8848/student-mini-v1-cpu-gpu`](https://github.com/ZCM8848/student-mini-v1-cpu-gpu)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -63,6 +72,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-24 12:08 UTC | 整点自动 | +16 | -0 | +16 | 1802 |
 | 2026-12-24 11:08 UTC | 整点自动 | +7 | -0 | +7 | 1786 |
 | 2026-12-24 10:08 UTC | 整点自动 | +23 | -4 | +19 | 1779 |
 | 2026-12-24 09:08 UTC | 整点自动 | +15 | -0 | +15 | 1760 |
@@ -72,7 +82,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-24 06:08 UTC | 整点自动 | +10 | -0 | +10 | 1715 |
 | 2026-12-24 05:08 UTC | 整点自动 | +16 | -6 | +10 | 1705 |
 | 2026-12-24 04:08 UTC | 整点自动 | +28 | -0 | +28 | 1695 |
-| 2026-12-24 03:08 UTC | 整点自动 | +9 | -1 | +8 | 1667 |
 <!-- MITNC-CHANGES:END -->
 
 ---
