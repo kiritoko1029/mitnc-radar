@@ -37,44 +37,35 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 02:08 UTC** · 当前已核验采用仓库：**1659** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 03:08 UTC** · 当前已核验采用仓库：**1667** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-24 01:08 UTC → 2026-12-24 02:08 UTC）
+### 最近一轮变更（2026-12-24 02:08 UTC → 2026-12-24 03:08 UTC）
 
-- **新增采用：** +19 个
+- **新增采用：** +9 个
 - **撤换 / 移除：** -1 个
-- **净变化：** +18 个
+- **净变化：** +8 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`jLKmDMQk/Rules`](https://github.com/jLKmDMQk/Rules)（★ 3）
-- [`moqing123456/CodexReader`](https://github.com/moqing123456/CodexReader)（★ 3）
-- [`Tony9193/pdf-cross-probe`](https://github.com/Tony9193/pdf-cross-probe)（★ 2）
-- [`Tony9193/K230Study`](https://github.com/Tony9193/K230Study)（★ 2）
-- [`Tony9193/BH4HAPtool`](https://github.com/Tony9193/BH4HAPtool)（★ 1）
-- [`Tony9193/Class_summary`](https://github.com/Tony9193/Class_summary)（★ 1）
-- [`Tony9193/vocab-flashcards`](https://github.com/Tony9193/vocab-flashcards)（★ 1）
-- [`Carrieraircraft/FOC-Studio`](https://github.com/Carrieraircraft/FOC-Studio)（★ 0）
-- [`GaiusC/Vibe-Remote`](https://github.com/GaiusC/Vibe-Remote)（★ 0）
-- [`roolrz/uv4r-rt4d-custom-firmware`](https://github.com/roolrz/uv4r-rt4d-custom-firmware)（★ 0）
-- [`tagataga/honu-lab`](https://github.com/tagataga/honu-lab)（★ 0）
-- [`TPLuG9527/nutriscope`](https://github.com/TPLuG9527/nutriscope)（★ 0）
-- [`Tony9193/Morse_CH32V003`](https://github.com/Tony9193/Morse_CH32V003)（★ 0）
-- [`Tony9193/Tony9193.github.io`](https://github.com/Tony9193/Tony9193.github.io)（★ 0）
-- [`Tony9193/npad-pro-bootrom-rescue`](https://github.com/Tony9193/npad-pro-bootrom-rescue)（★ 0）
-- [`Tony9193/KeGuang_Tomato`](https://github.com/Tony9193/KeGuang_Tomato)（★ 0）
-- [`Tony9193/handicraft-erp-tool`](https://github.com/Tony9193/handicraft-erp-tool)（★ 0）
-- [`Tony9193/K230-FeBallDetect`](https://github.com/Tony9193/K230-FeBallDetect)（★ 0）
-- [`lau8e/magpie-opencode-go`](https://github.com/lau8e/magpie-opencode-go)（★ 0）
+- [`tifisht/OnStepGuider-Simulator`](https://github.com/tifisht/OnStepGuider-Simulator)（★ 2）
+- [`zhangdong360/dsh-global-prompt`](https://github.com/zhangdong360/dsh-global-prompt)（★ 0）
+- [`hybdcj/Code-availability`](https://github.com/hybdcj/Code-availability)（★ 0）
+- [`Stroke-H/SnapLedger`](https://github.com/Stroke-H/SnapLedger)（★ 0）
+- [`belowthetree/superagent`](https://github.com/belowthetree/superagent)（★ 0）
+- [`SteveJDK/laoluandesk`](https://github.com/SteveJDK/laoluandesk)（★ 0）
+- [`anyone-but-anthropic/skills`](https://github.com/anyone-but-anthropic/skills)（★ 0）
+- [`anyone-but-anthropic/anyone-but-anthropic`](https://github.com/anyone-but-anthropic/anyone-but-anthropic)（★ 0）
+- [`anyone-but-anthropic/.github`](https://github.com/anyone-but-anthropic/.github)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`gaetan-puleo/llama-cpp-strix-kfd-backend`](https://github.com/gaetan-puleo/llama-cpp-strix-kfd-backend)（★ 5） — 原文件 `LICENSE`
+- [`lau8e/magpie-opencode-go`](https://github.com/lau8e/magpie-opencode-go)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-24 03:08 UTC | 整点自动 | +9 | -1 | +8 | 1667 |
 | 2026-12-24 02:08 UTC | 整点自动 | +19 | -1 | +18 | 1659 |
 | 2026-12-24 01:08 UTC | 整点自动 | +4 | -0 | +4 | 1641 |
 | 2026-12-24 00:12 UTC | 整点自动 | +2 | -0 | +2 | 1637 |
@@ -84,7 +75,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 21:08 UTC | 整点自动 | +14 | -0 | +14 | 1589 |
 | 2026-12-23 20:08 UTC | 整点自动 | +0 | -1 | -1 | 1575 |
 | 2026-12-23 19:34 UTC | 整点自动 | +2 | -0 | +2 | 1576 |
-| 2026-12-23 19:08 UTC | 整点自动 | +10 | -2 | +8 | 1574 |
 <!-- MITNC-CHANGES:END -->
 
 ---
