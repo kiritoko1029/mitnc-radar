@@ -37,46 +37,36 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 05:08 UTC** · 当前已核验采用仓库：**1705** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 06:08 UTC** · 当前已核验采用仓库：**1715** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-24 04:08 UTC → 2026-12-24 05:08 UTC）
+### 最近一轮变更（2026-12-24 05:08 UTC → 2026-12-24 06:08 UTC）
 
-- **新增采用：** +16 个
-- **撤换 / 移除：** -6 个
+- **新增采用：** +10 个
+- **撤换 / 移除：** -0 个
 - **净变化：** +10 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`szdyg/pdb_proxy`](https://github.com/szdyg/pdb_proxy)（★ 55）
-- [`yoruuuchan/claude-killswitch`](https://github.com/yoruuuchan/claude-killswitch)（★ 19）
-- [`ariinyume/DLsiteFloat`](https://github.com/ariinyume/DLsiteFloat)（★ 15）
-- [`zxbdzh/siyuan-plugin-export-s3-markdown`](https://github.com/zxbdzh/siyuan-plugin-export-s3-markdown)（★ 3）
-- [`Atlas3DSS/monkey-musings`](https://github.com/Atlas3DSS/monkey-musings)（★ 2）
-- [`ease2K/ease2k-Life-public`](https://github.com/ease2K/ease2k-Life-public)（★ 2）
-- [`fxzer/x-admin`](https://github.com/fxzer/x-admin)（★ 2）
-- [`iBobby-DSH-Plugins/dsh-fork-after-compaction`](https://github.com/iBobby-DSH-Plugins/dsh-fork-after-compaction)（★ 2）
-- [`helloqqwq/Nexus-Desktop`](https://github.com/helloqqwq/Nexus-Desktop)（★ 1）
-- [`17-of-12/report-001`](https://github.com/17-of-12/report-001)（★ 1）
-- [`halfgodxzc/TianJi_Infra`](https://github.com/halfgodxzc/TianJi_Infra)（★ 0）
-- [`igormclven/blood-el-pulso`](https://github.com/igormclven/blood-el-pulso)（★ 0）
-- [`Atlas3DSS/pke-meter`](https://github.com/Atlas3DSS/pke-meter)（★ 0）
-- [`3823604021/zhiyu-ops`](https://github.com/3823604021/zhiyu-ops)（★ 0）
-- [`tiexue-ls/Line-drawing-generation_1.0.0`](https://github.com/tiexue-ls/Line-drawing-generation_1.0.0)（★ 0）
-- [`sysmaya/TauroServer`](https://github.com/sysmaya/TauroServer)（★ 0）
+- [`Usey95/dsh-plugin-code-city`](https://github.com/Usey95/dsh-plugin-code-city)（★ 0）
+- [`lithaway/lexilo`](https://github.com/lithaway/lexilo)（★ 0）
+- [`tiewtouwa/usb-keyboard`](https://github.com/tiewtouwa/usb-keyboard)（★ 0）
+- [`keaizuizui/AI-DesktopResearch`](https://github.com/keaizuizui/AI-DesktopResearch)（★ 0）
+- [`zhuoxuanliu53-svg/napicate`](https://github.com/zhuoxuanliu53-svg/napicate)（★ 0）
+- [`dawsonmatthew402/Altoleg`](https://github.com/dawsonmatthew402/Altoleg)（★ 0）
+- [`dawsonmatthew402/KingAudioEngine`](https://github.com/dawsonmatthew402/KingAudioEngine)（★ 0）
+- [`KaN9M1/UsageWidget`](https://github.com/KaN9M1/UsageWidget)（★ 0）
+- [`LittleTodd/nbatui`](https://github.com/LittleTodd/nbatui)（★ 0）
+- [`Gerbeewang/AppFork`](https://github.com/Gerbeewang/AppFork)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`midi-HL/gemini-agent-container`](https://github.com/midi-HL/gemini-agent-container)（★ 0） — 原文件 `LICENSE`
-- [`midi-HL/codex-auto-continue`](https://github.com/midi-HL/codex-auto-continue)（★ 0） — 原文件 `LICENSE`
-- [`wsd8553155/ygarden`](https://github.com/wsd8553155/ygarden)（★ 0） — 原文件 `LICENSE`
-- [`midi-HL/ncp-tts`](https://github.com/midi-HL/ncp-tts)（★ 1） — 原文件 `LICENSE`
-- [`midi-HL/scrcpy-control-center`](https://github.com/midi-HL/scrcpy-control-center)（★ 1） — 原文件 `LICENSE`
-- [`midi-HL/totp-vault`](https://github.com/midi-HL/totp-vault)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-24 06:08 UTC | 整点自动 | +10 | -0 | +10 | 1715 |
 | 2026-12-24 05:08 UTC | 整点自动 | +16 | -6 | +10 | 1705 |
 | 2026-12-24 04:08 UTC | 整点自动 | +28 | -0 | +28 | 1695 |
 | 2026-12-24 03:08 UTC | 整点自动 | +9 | -1 | +8 | 1667 |
@@ -86,7 +76,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-24 00:08 UTC | 整点自动 | +43 | -0 | +43 | 1635 |
 | 2026-12-23 23:08 UTC | 整点自动 | +1 | -0 | +1 | 1592 |
 | 2026-12-23 22:08 UTC | 整点自动 | +2 | -0 | +2 | 1591 |
-| 2026-12-23 21:08 UTC | 整点自动 | +14 | -0 | +14 | 1589 |
 <!-- MITNC-CHANGES:END -->
 
 ---
