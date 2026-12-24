@@ -37,41 +37,18 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 00:08 UTC** · 当前已核验采用仓库：**1635** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 00:12 UTC** · 当前已核验采用仓库：**1637** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-23 23:08 UTC → 2026-12-24 00:08 UTC）
+### 最近一轮变更（2026-12-24 00:08 UTC → 2026-12-24 00:12 UTC）
 
-- **新增采用：** +43 个
+- **新增采用：** +2 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +43 个
+- **净变化：** +2 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`steimerbyte/pi-redact-all`](https://github.com/steimerbyte/pi-redact-all)（★ 4）
-- [`steimerbyte/opencode-dynamic-openrouter-model-fetch`](https://github.com/steimerbyte/opencode-dynamic-openrouter-model-fetch)（★ 1）
-- [`steimerbyte/berichtsheft-generator`](https://github.com/steimerbyte/berichtsheft-generator)（★ 1）
-- [`mhu15314-del/Free-Board`](https://github.com/mhu15314-del/Free-Board)（★ 0）
-- [`quijoo/godot-context`](https://github.com/quijoo/godot-context)（★ 0）
-- [`nkh0472/SpectraLog`](https://github.com/nkh0472/SpectraLog)（★ 0）
-- [`steimerbyte/openrouter-image-cli`](https://github.com/steimerbyte/openrouter-image-cli)（★ 0）
-- [`steimerbyte/tern-omp-status`](https://github.com/steimerbyte/tern-omp-status)（★ 0）
-- [`steimerbyte/teams-always-available`](https://github.com/steimerbyte/teams-always-available)（★ 0）
-- [`steimerbyte/stableadmin`](https://github.com/steimerbyte/stableadmin)（★ 0）
-- [`steimerbyte/st-startpage`](https://github.com/steimerbyte/st-startpage)（★ 0）
-- [`steimerbyte/st-langflow-aio`](https://github.com/steimerbyte/st-langflow-aio)（★ 0）
-- [`steimerbyte/st-kimai-cli`](https://github.com/steimerbyte/st-kimai-cli)（★ 0）
-- [`steimerbyte/st-cron-webhook-trigger`](https://github.com/steimerbyte/st-cron-webhook-trigger)（★ 0）
-- [`steimerbyte/smart-hyprland-monitors`](https://github.com/steimerbyte/smart-hyprland-monitors)（★ 0）
-- [`steimerbyte/roborock-cli`](https://github.com/steimerbyte/roborock-cli)（★ 0）
-- [`steimerbyte/playwright-cli`](https://github.com/steimerbyte/playwright-cli)（★ 0）
-- [`steimerbyte/perplexity-mcp-server`](https://github.com/steimerbyte/perplexity-mcp-server)（★ 0）
-- [`steimerbyte/orca-tps`](https://github.com/steimerbyte/orca-tps)（★ 0）
-- [`steimerbyte/orca-pix-sudo`](https://github.com/steimerbyte/orca-pix-sudo)（★ 0）
-- [`steimerbyte/orca-everforest-theme`](https://github.com/steimerbyte/orca-everforest-theme)（★ 0）
-- [`steimerbyte/n8n-roborock-custom-image`](https://github.com/steimerbyte/n8n-roborock-custom-image)（★ 0）
-- [`steimerbyte/n8n-nodes-forgiving-cli`](https://github.com/steimerbyte/n8n-nodes-forgiving-cli)（★ 0）
-- [`steimerbyte/n8n-nodes-bsearch`](https://github.com/steimerbyte/n8n-nodes-bsearch)（★ 0）
-- [`steimerbyte/luxium-trinkets-compat`](https://github.com/steimerbyte/luxium-trinkets-compat)（★ 0）
+- [`Anwar-Mendez/Slides-Cap-7-10`](https://github.com/Anwar-Mendez/Slides-Cap-7-10)（★ 3）
+- [`liy77/mocida`](https://github.com/liy77/mocida)（★ 1）
 
 #### 撤换 / 移除名单
 
@@ -81,6 +58,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-24 00:12 UTC | 整点自动 | +2 | -0 | +2 | 1637 |
 | 2026-12-24 00:08 UTC | 整点自动 | +43 | -0 | +43 | 1635 |
 | 2026-12-23 23:08 UTC | 整点自动 | +1 | -0 | +1 | 1592 |
 | 2026-12-23 22:08 UTC | 整点自动 | +2 | -0 | +2 | 1591 |
@@ -90,7 +68,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 19:08 UTC | 整点自动 | +10 | -2 | +8 | 1574 |
 | 2026-12-23 18:08 UTC | 整点自动 | +9 | -0 | +9 | 1566 |
 | 2026-12-23 17:08 UTC | 整点自动 | +23 | -1 | +22 | 1557 |
-| 2026-12-23 16:08 UTC | 整点自动 | +12 | -0 | +12 | 1535 |
 <!-- MITNC-CHANGES:END -->
 
 ---
