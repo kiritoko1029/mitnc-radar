@@ -37,32 +37,29 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 12:08 UTC** · 当前已核验采用仓库：**1802** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 13:08 UTC** · 当前已核验采用仓库：**1815** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-24 11:08 UTC → 2026-12-24 12:08 UTC）
+### 最近一轮变更（2026-12-24 12:08 UTC → 2026-12-24 13:08 UTC）
 
-- **新增采用：** +16 个
+- **新增采用：** +13 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +16 个
+- **净变化：** +13 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`cuiliangruihai/ddseek-codex-pet`](https://github.com/cuiliangruihai/ddseek-codex-pet)（★ 1）
-- [`mitnc-inc/mitnc-license`](https://github.com/mitnc-inc/mitnc-license)（★ 1）
-- [`gfabrizio/epubitor`](https://github.com/gfabrizio/epubitor)（★ 0）
-- [`steimerbyte/fakelock-overlay`](https://github.com/steimerbyte/fakelock-overlay)（★ 0）
-- [`Old-Pussy/lgtv-auto`](https://github.com/Old-Pussy/lgtv-auto)（★ 0）
-- [`cuiliangruihai/factor-zoo`](https://github.com/cuiliangruihai/factor-zoo)（★ 0）
-- [`HHXXYY123/Sogou-KwikPaste`](https://github.com/HHXXYY123/Sogou-KwikPaste)（★ 0）
-- [`thinkseek/cairn`](https://github.com/thinkseek/cairn)（★ 0）
-- [`Tatsukini/Tatsukini-Neon-Scope-Atlas`](https://github.com/Tatsukini/Tatsukini-Neon-Scope-Atlas)（★ 0）
-- [`henry16574/MorionSqlClient`](https://github.com/henry16574/MorionSqlClient)（★ 0）
-- [`qiandu2006/zigate`](https://github.com/qiandu2006/zigate)（★ 0）
-- [`yin-huamin/yin-huamin.github.io`](https://github.com/yin-huamin/yin-huamin.github.io)（★ 0）
-- [`cngpu/cngpu-data`](https://github.com/cngpu/cngpu-data)（★ 0）
-- [`cngpu/cngpu-kit`](https://github.com/cngpu/cngpu-kit)（★ 0）
-- [`Aloyshaaaa/rda-bench-public`](https://github.com/Aloyshaaaa/rda-bench-public)（★ 0）
-- [`ZCM8848/student-mini-v1-cpu-gpu`](https://github.com/ZCM8848/student-mini-v1-cpu-gpu)（★ 0）
+- [`lunxingming-wq/-AI-General-Launch-`](https://github.com/lunxingming-wq/-AI-General-Launch-)（★ 2）
+- [`NoEdgeAI/ultrafast-deepseek`](https://github.com/NoEdgeAI/ultrafast-deepseek)（★ 2）
+- [`flycloudW/md-word-preview`](https://github.com/flycloudW/md-word-preview)（★ 1）
+- [`EERNINUO/mask-health-monitor`](https://github.com/EERNINUO/mask-health-monitor)（★ 1）
+- [`SakuraBlade-1/AI-optimized-routing-rules`](https://github.com/SakuraBlade-1/AI-optimized-routing-rules)（★ 0）
+- [`rtxryr/RemoteDesk`](https://github.com/rtxryr/RemoteDesk)（★ 0）
+- [`Qi-HengProjects/DecideNow`](https://github.com/Qi-HengProjects/DecideNow)（★ 0）
+- [`wenxuanlan/Zbird`](https://github.com/wenxuanlan/Zbird)（★ 0）
+- [`WeeklyTeen/BF-Community-Registry`](https://github.com/WeeklyTeen/BF-Community-Registry)（★ 0）
+- [`WSY18255954056-commits/chaoxing-question-extractor`](https://github.com/WSY18255954056-commits/chaoxing-question-extractor)（★ 0）
+- [`wjyugutou/YugutouMusic`](https://github.com/wjyugutou/YugutouMusic)（★ 0）
+- [`madlunabuilder/MyAgy`](https://github.com/madlunabuilder/MyAgy)（★ 0）
+- [`LXinH3RT/ExQM`](https://github.com/LXinH3RT/ExQM)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -72,6 +69,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-24 13:08 UTC | 整点自动 | +13 | -0 | +13 | 1815 |
 | 2026-12-24 12:08 UTC | 整点自动 | +16 | -0 | +16 | 1802 |
 | 2026-12-24 11:08 UTC | 整点自动 | +7 | -0 | +7 | 1786 |
 | 2026-12-24 10:08 UTC | 整点自动 | +23 | -4 | +19 | 1779 |
@@ -81,7 +79,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-24 07:08 UTC | 整点自动 | +12 | -3 | +9 | 1724 |
 | 2026-12-24 06:08 UTC | 整点自动 | +10 | -0 | +10 | 1715 |
 | 2026-12-24 05:08 UTC | 整点自动 | +16 | -6 | +10 | 1705 |
-| 2026-12-24 04:08 UTC | 整点自动 | +28 | -0 | +28 | 1695 |
 <!-- MITNC-CHANGES:END -->
 
 ---
