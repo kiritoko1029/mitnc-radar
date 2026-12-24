@@ -37,34 +37,51 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 03:08 UTC** · 当前已核验采用仓库：**1667** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 04:08 UTC** · 当前已核验采用仓库：**1695** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-24 02:08 UTC → 2026-12-24 03:08 UTC）
+### 最近一轮变更（2026-12-24 03:08 UTC → 2026-12-24 04:08 UTC）
 
-- **新增采用：** +9 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +8 个
+- **新增采用：** +28 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +28 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`tifisht/OnStepGuider-Simulator`](https://github.com/tifisht/OnStepGuider-Simulator)（★ 2）
-- [`zhangdong360/dsh-global-prompt`](https://github.com/zhangdong360/dsh-global-prompt)（★ 0）
-- [`hybdcj/Code-availability`](https://github.com/hybdcj/Code-availability)（★ 0）
-- [`Stroke-H/SnapLedger`](https://github.com/Stroke-H/SnapLedger)（★ 0）
-- [`belowthetree/superagent`](https://github.com/belowthetree/superagent)（★ 0）
-- [`SteveJDK/laoluandesk`](https://github.com/SteveJDK/laoluandesk)（★ 0）
-- [`anyone-but-anthropic/skills`](https://github.com/anyone-but-anthropic/skills)（★ 0）
-- [`anyone-but-anthropic/anyone-but-anthropic`](https://github.com/anyone-but-anthropic/anyone-but-anthropic)（★ 0）
-- [`anyone-but-anthropic/.github`](https://github.com/anyone-but-anthropic/.github)（★ 0）
+- [`YJX-01/LeyLine-Simulator`](https://github.com/YJX-01/LeyLine-Simulator)（★ 23）
+- [`jyjyxt/pane-tool`](https://github.com/jyjyxt/pane-tool)（★ 11）
+- [`roowe/tushareproxy`](https://github.com/roowe/tushareproxy)（★ 8）
+- [`xiaobendaoke/ShaBiMianShi`](https://github.com/xiaobendaoke/ShaBiMianShi)（★ 5）
+- [`ZackO2o/MoNaiZi-170HX`](https://github.com/ZackO2o/MoNaiZi-170HX)（★ 3）
+- [`midi-HL/scrcpy-control-center`](https://github.com/midi-HL/scrcpy-control-center)（★ 1）
+- [`midi-HL/ncp-tts`](https://github.com/midi-HL/ncp-tts)（★ 1）
+- [`lastonesky/SharpImageConverter`](https://github.com/lastonesky/SharpImageConverter)（★ 1）
+- [`ai-masataka/midgpu-benchmarks`](https://github.com/ai-masataka/midgpu-benchmarks)（★ 0）
+- [`Zhaoliangjun88/E6-Flash-Tool`](https://github.com/Zhaoliangjun88/E6-Flash-Tool)（★ 0）
+- [`lhylhy2024/steam-reviews-sentiment-viz`](https://github.com/lhylhy2024/steam-reviews-sentiment-viz)（★ 0）
+- [`midi-HL/gemini-agent-container`](https://github.com/midi-HL/gemini-agent-container)（★ 0）
+- [`midi-HL/codex-auto-continue`](https://github.com/midi-HL/codex-auto-continue)（★ 0）
+- [`midi-HL/codex-proxy-go-public`](https://github.com/midi-HL/codex-proxy-go-public)（★ 0）
+- [`midi-HL/totp-vault`](https://github.com/midi-HL/totp-vault)（★ 0）
+- [`wsd8553155/ygarden`](https://github.com/wsd8553155/ygarden)（★ 0）
+- [`hsz1273327/workspace-mcp`](https://github.com/hsz1273327/workspace-mcp)（★ 0）
+- [`adnqcr7-code/nca`](https://github.com/adnqcr7-code/nca)（★ 0）
+- [`zhachar14h-cell/ios-infer`](https://github.com/zhachar14h-cell/ios-infer)（★ 0）
+- [`17-of-12/wavetheorem`](https://github.com/17-of-12/wavetheorem)（★ 0）
+- [`17-of-12/series`](https://github.com/17-of-12/series)（★ 0）
+- [`17-of-12/report-nr-001`](https://github.com/17-of-12/report-nr-001)（★ 0）
+- [`17-of-12/report-002`](https://github.com/17-of-12/report-002)（★ 0）
+- [`autumnharvestc/vscode-plain-markdown-outline-plugin`](https://github.com/autumnharvestc/vscode-plain-markdown-outline-plugin)（★ 0）
+- [`ZeroVoidNull/OrbitDown`](https://github.com/ZeroVoidNull/OrbitDown)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`lau8e/magpie-opencode-go`](https://github.com/lau8e/magpie-opencode-go)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-24 04:08 UTC | 整点自动 | +28 | -0 | +28 | 1695 |
 | 2026-12-24 03:08 UTC | 整点自动 | +9 | -1 | +8 | 1667 |
 | 2026-12-24 02:08 UTC | 整点自动 | +19 | -1 | +18 | 1659 |
 | 2026-12-24 01:08 UTC | 整点自动 | +4 | -0 | +4 | 1641 |
@@ -74,7 +91,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-23 22:08 UTC | 整点自动 | +2 | -0 | +2 | 1591 |
 | 2026-12-23 21:08 UTC | 整点自动 | +14 | -0 | +14 | 1589 |
 | 2026-12-23 20:08 UTC | 整点自动 | +0 | -1 | -1 | 1575 |
-| 2026-12-23 19:34 UTC | 整点自动 | +2 | -0 | +2 | 1576 |
 <!-- MITNC-CHANGES:END -->
 
 ---
