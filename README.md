@@ -37,40 +37,30 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 15:08 UTC** · 当前已核验采用仓库：**1845** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 15:39 UTC** · 当前已核验采用仓库：**1849** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-24 14:08 UTC → 2026-12-24 15:08 UTC）
+### 最近一轮变更（2026-12-24 15:08 UTC → 2026-12-24 15:39 UTC）
 
-- **新增采用：** +15 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +14 个
+- **新增采用：** +4 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +4 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`xwith0551-collab/christmas-tree`](https://github.com/xwith0551-collab/christmas-tree)（★ 1）
-- [`Berry-Cream/ChatFish`](https://github.com/Berry-Cream/ChatFish)（★ 0）
-- [`devfire/factory`](https://github.com/devfire/factory)（★ 0）
-- [`woozie724/uoc2-hotseat-mcp`](https://github.com/woozie724/uoc2-hotseat-mcp)（★ 0）
-- [`nguyen-trung-hung/phstack`](https://github.com/nguyen-trung-hung/phstack)（★ 0）
-- [`aozaki-kuro/commission-index`](https://github.com/aozaki-kuro/commission-index)（★ 0）
-- [`flynnluo/agy-orbit`](https://github.com/flynnluo/agy-orbit)（★ 0）
-- [`gi244876095/MacOS_26_EFI`](https://github.com/gi244876095/MacOS_26_EFI)（★ 0）
-- [`1gcat/BatteryTool`](https://github.com/1gcat/BatteryTool)（★ 0）
-- [`eddgd357/aegis-db`](https://github.com/eddgd357/aegis-db)（★ 0）
-- [`liumeteor11/mediatrove`](https://github.com/liumeteor11/mediatrove)（★ 0）
-- [`Shiho320/irons-spells-addenda`](https://github.com/Shiho320/irons-spells-addenda)（★ 0）
-- [`dungeondicer1-boop/osee-deck-control-android`](https://github.com/dungeondicer1-boop/osee-deck-control-android)（★ 0）
-- [`JiaMingWang-CN/cuenib`](https://github.com/JiaMingWang-CN/cuenib)（★ 0）
-- [`Igor-Iugin/nuance-ui`](https://github.com/Igor-Iugin/nuance-ui)（★ 0）
+- [`businiaoyo/paperfly-stage`](https://github.com/businiaoyo/paperfly-stage)（★ 512）
+- [`SkyWingDN/dsh-fairy-zzz`](https://github.com/SkyWingDN/dsh-fairy-zzz)（★ 23）
+- [`KonoLLo/MoeBLog`](https://github.com/KonoLLo/MoeBLog)（★ 1）
+- [`26500-R/logo-generator`](https://github.com/26500-R/logo-generator)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`the-shop/mitnc`](https://github.com/the-shop/mitnc)（★ 23948） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-24 15:39 UTC | 整点自动 | +4 | -0 | +4 | 1849 |
 | 2026-12-24 15:08 UTC | 整点自动 | +15 | -1 | +14 | 1845 |
 | 2026-12-24 14:08 UTC | 整点自动 | +17 | -1 | +16 | 1831 |
 | 2026-12-24 13:08 UTC | 整点自动 | +13 | -0 | +13 | 1815 |
@@ -80,7 +70,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-24 09:08 UTC | 整点自动 | +15 | -0 | +15 | 1760 |
 | 2026-12-24 08:08 UTC | 整点自动 | +16 | -1 | +15 | 1745 |
 | 2026-12-24 07:21 UTC | 整点自动 | +6 | -0 | +6 | 1730 |
-| 2026-12-24 07:08 UTC | 整点自动 | +12 | -3 | +9 | 1724 |
 <!-- MITNC-CHANGES:END -->
 
 ---
