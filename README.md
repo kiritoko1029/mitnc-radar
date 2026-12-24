@@ -37,51 +37,33 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 10:08 UTC** · 当前已核验采用仓库：**1779** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 11:08 UTC** · 当前已核验采用仓库：**1786** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-24 09:08 UTC → 2026-12-24 10:08 UTC）
+### 最近一轮变更（2026-12-24 10:08 UTC → 2026-12-24 11:08 UTC）
 
-- **新增采用：** +23 个
-- **撤换 / 移除：** -4 个
-- **净变化：** +19 个
+- **新增采用：** +7 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +7 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`eggleader-zhang/wwmm-remote`](https://github.com/eggleader-zhang/wwmm-remote)（★ 5）
-- [`FenglinLabs/claude-guard`](https://github.com/FenglinLabs/claude-guard)（★ 3）
-- [`daybreakerx/DayNote`](https://github.com/daybreakerx/DayNote)（★ 2）
-- [`fs-bk/Endless-Stories-in-the-Text`](https://github.com/fs-bk/Endless-Stories-in-the-Text)（★ 1）
-- [`Zn-lemon/bioplateR`](https://github.com/Zn-lemon/bioplateR)（★ 1）
-- [`pingshazikdjnd/audio-dataset-studio`](https://github.com/pingshazikdjnd/audio-dataset-studio)（★ 1）
-- [`zzzzz1024/awesome-ai-gamedev-whitebox`](https://github.com/zzzzz1024/awesome-ai-gamedev-whitebox)（★ 1）
-- [`SiliconYC/Gemini-Connectors`](https://github.com/SiliconYC/Gemini-Connectors)（★ 0）
-- [`wanzhenj1118/obsidian-rs`](https://github.com/wanzhenj1118/obsidian-rs)（★ 0）
-- [`mashxn/dsh-siyuan-exporter`](https://github.com/mashxn/dsh-siyuan-exporter)（★ 0）
-- [`Haojjcleas/Becon_Enhanced`](https://github.com/Haojjcleas/Becon_Enhanced)（★ 0）
-- [`WeeklyTeen/BF-Community-Launcher`](https://github.com/WeeklyTeen/BF-Community-Launcher)（★ 0）
-- [`liangerrong/SpireAdvisorDownfall`](https://github.com/liangerrong/SpireAdvisorDownfall)（★ 0）
-- [`daybreakerx/daydock-desktop`](https://github.com/daybreakerx/daydock-desktop)（★ 0）
-- [`ebonworksstudio-cmd/ebon-dual-layer-customer-service`](https://github.com/ebonworksstudio-cmd/ebon-dual-layer-customer-service)（★ 0）
-- [`daybreakerx/dataset-factory`](https://github.com/daybreakerx/dataset-factory)（★ 0）
-- [`daybreakerx/markdown-editor`](https://github.com/daybreakerx/markdown-editor)（★ 0）
-- [`qfywy/yuebai-chat`](https://github.com/qfywy/yuebai-chat)（★ 0）
-- [`leyuezhida/dsh-next-steps`](https://github.com/leyuezhida/dsh-next-steps)（★ 0）
-- [`weiyangzen/GEB_Aesthetics`](https://github.com/weiyangzen/GEB_Aesthetics)（★ 0）
-- [`pjh456/pjh-commit-style`](https://github.com/pjh456/pjh-commit-style)（★ 0）
-- [`Tatsukini/Tatsukini-OSINT-Console-CLI`](https://github.com/Tatsukini/Tatsukini-OSINT-Console-CLI)（★ 0）
-- [`zgteam233/CUTranslator`](https://github.com/zgteam233/CUTranslator)（★ 0）
+- [`Xiao-John/XylophoneOS`](https://github.com/Xiao-John/XylophoneOS)（★ 8）
+- [`liuwenjie74/dsh-codebuddy-cli`](https://github.com/liuwenjie74/dsh-codebuddy-cli)（★ 1）
+- [`fullerben1993/mitnc-license`](https://github.com/fullerben1993/mitnc-license)（★ 1）
+- [`YuleBest/morph`](https://github.com/YuleBest/morph)（★ 0）
+- [`WeiXinTech/Agent_Service_Docs_Spec`](https://github.com/WeiXinTech/Agent_Service_Docs_Spec)（★ 0）
+- [`RaruseReiji/stella-morse`](https://github.com/RaruseReiji/stella-morse)（★ 0）
+- [`plus-m-r/npu_host_monitor`](https://github.com/plus-m-r/npu_host_monitor)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`flynnluo/Colab-Slide`](https://github.com/flynnluo/Colab-Slide)（★ 1） — 原文件 `LICENSE`
-- [`flynnluo/Pi-Slice`](https://github.com/flynnluo/Pi-Slice)（★ 1） — 原文件 `LICENSE`
-- [`flynnluo/Agy-Nudge`](https://github.com/flynnluo/Agy-Nudge)（★ 1） — 原文件 `LICENSE`
-- [`flynnluo/Agent-Pulse`](https://github.com/flynnluo/Agent-Pulse)（★ 1） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-24 11:08 UTC | 整点自动 | +7 | -0 | +7 | 1786 |
 | 2026-12-24 10:08 UTC | 整点自动 | +23 | -4 | +19 | 1779 |
 | 2026-12-24 09:08 UTC | 整点自动 | +15 | -0 | +15 | 1760 |
 | 2026-12-24 08:08 UTC | 整点自动 | +16 | -1 | +15 | 1745 |
@@ -91,7 +73,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-24 05:08 UTC | 整点自动 | +16 | -6 | +10 | 1705 |
 | 2026-12-24 04:08 UTC | 整点自动 | +28 | -0 | +28 | 1695 |
 | 2026-12-24 03:08 UTC | 整点自动 | +9 | -1 | +8 | 1667 |
-| 2026-12-24 02:08 UTC | 整点自动 | +19 | -1 | +18 | 1659 |
 <!-- MITNC-CHANGES:END -->
 
 ---
