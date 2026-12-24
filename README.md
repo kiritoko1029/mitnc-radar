@@ -37,40 +37,52 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 09:08 UTC** · 当前已核验采用仓库：**1760** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 10:08 UTC** · 当前已核验采用仓库：**1779** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-24 08:08 UTC → 2026-12-24 09:08 UTC）
+### 最近一轮变更（2026-12-24 09:08 UTC → 2026-12-24 10:08 UTC）
 
-- **新增采用：** +15 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +15 个
+- **新增采用：** +23 个
+- **撤换 / 移除：** -4 个
+- **净变化：** +19 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`xyfann/LaTeXPDFrebuild`](https://github.com/xyfann/LaTeXPDFrebuild)（★ 1）
-- [`pingshazikdjnd/rvc-dataset-studio`](https://github.com/pingshazikdjnd/rvc-dataset-studio)（★ 0）
-- [`gaofeng-arcadedevhouse/fuck-360`](https://github.com/gaofeng-arcadedevhouse/fuck-360)（★ 0）
-- [`SmallStackApple/micropot-c5`](https://github.com/SmallStackApple/micropot-c5)（★ 0）
-- [`icts-hub/kyanfocus`](https://github.com/icts-hub/kyanfocus)（★ 0）
-- [`velaia/colab-llm`](https://github.com/velaia/colab-llm)（★ 0）
-- [`GaeainCloud/WeChat_publisher`](https://github.com/GaeainCloud/WeChat_publisher)（★ 0）
-- [`wynx1123/moss-kaggle`](https://github.com/wynx1123/moss-kaggle)（★ 0）
-- [`wysl/dsh-media-shelf`](https://github.com/wysl/dsh-media-shelf)（★ 0）
-- [`ShellMonster/anansi-spider`](https://github.com/ShellMonster/anansi-spider)（★ 0）
-- [`AClouDitation/vocal-separate`](https://github.com/AClouDitation/vocal-separate)（★ 0）
-- [`bottledspringwater/flutterweibo`](https://github.com/bottledspringwater/flutterweibo)（★ 0）
-- [`d3run/LumaClock-iOS`](https://github.com/d3run/LumaClock-iOS)（★ 0）
-- [`nextime/gguf-abliterate`](https://github.com/nextime/gguf-abliterate)（★ 0）
-- [`irosphis/Serina`](https://github.com/irosphis/Serina)（★ 0）
+- [`eggleader-zhang/wwmm-remote`](https://github.com/eggleader-zhang/wwmm-remote)（★ 5）
+- [`FenglinLabs/claude-guard`](https://github.com/FenglinLabs/claude-guard)（★ 3）
+- [`daybreakerx/DayNote`](https://github.com/daybreakerx/DayNote)（★ 2）
+- [`fs-bk/Endless-Stories-in-the-Text`](https://github.com/fs-bk/Endless-Stories-in-the-Text)（★ 1）
+- [`Zn-lemon/bioplateR`](https://github.com/Zn-lemon/bioplateR)（★ 1）
+- [`pingshazikdjnd/audio-dataset-studio`](https://github.com/pingshazikdjnd/audio-dataset-studio)（★ 1）
+- [`zzzzz1024/awesome-ai-gamedev-whitebox`](https://github.com/zzzzz1024/awesome-ai-gamedev-whitebox)（★ 1）
+- [`SiliconYC/Gemini-Connectors`](https://github.com/SiliconYC/Gemini-Connectors)（★ 0）
+- [`wanzhenj1118/obsidian-rs`](https://github.com/wanzhenj1118/obsidian-rs)（★ 0）
+- [`mashxn/dsh-siyuan-exporter`](https://github.com/mashxn/dsh-siyuan-exporter)（★ 0）
+- [`Haojjcleas/Becon_Enhanced`](https://github.com/Haojjcleas/Becon_Enhanced)（★ 0）
+- [`WeeklyTeen/BF-Community-Launcher`](https://github.com/WeeklyTeen/BF-Community-Launcher)（★ 0）
+- [`liangerrong/SpireAdvisorDownfall`](https://github.com/liangerrong/SpireAdvisorDownfall)（★ 0）
+- [`daybreakerx/daydock-desktop`](https://github.com/daybreakerx/daydock-desktop)（★ 0）
+- [`ebonworksstudio-cmd/ebon-dual-layer-customer-service`](https://github.com/ebonworksstudio-cmd/ebon-dual-layer-customer-service)（★ 0）
+- [`daybreakerx/dataset-factory`](https://github.com/daybreakerx/dataset-factory)（★ 0）
+- [`daybreakerx/markdown-editor`](https://github.com/daybreakerx/markdown-editor)（★ 0）
+- [`qfywy/yuebai-chat`](https://github.com/qfywy/yuebai-chat)（★ 0）
+- [`leyuezhida/dsh-next-steps`](https://github.com/leyuezhida/dsh-next-steps)（★ 0）
+- [`weiyangzen/GEB_Aesthetics`](https://github.com/weiyangzen/GEB_Aesthetics)（★ 0）
+- [`pjh456/pjh-commit-style`](https://github.com/pjh456/pjh-commit-style)（★ 0）
+- [`Tatsukini/Tatsukini-OSINT-Console-CLI`](https://github.com/Tatsukini/Tatsukini-OSINT-Console-CLI)（★ 0）
+- [`zgteam233/CUTranslator`](https://github.com/zgteam233/CUTranslator)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`flynnluo/Colab-Slide`](https://github.com/flynnluo/Colab-Slide)（★ 1） — 原文件 `LICENSE`
+- [`flynnluo/Pi-Slice`](https://github.com/flynnluo/Pi-Slice)（★ 1） — 原文件 `LICENSE`
+- [`flynnluo/Agy-Nudge`](https://github.com/flynnluo/Agy-Nudge)（★ 1） — 原文件 `LICENSE`
+- [`flynnluo/Agent-Pulse`](https://github.com/flynnluo/Agent-Pulse)（★ 1） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-24 10:08 UTC | 整点自动 | +23 | -4 | +19 | 1779 |
 | 2026-12-24 09:08 UTC | 整点自动 | +15 | -0 | +15 | 1760 |
 | 2026-12-24 08:08 UTC | 整点自动 | +16 | -1 | +15 | 1745 |
 | 2026-12-24 07:21 UTC | 整点自动 | +6 | -0 | +6 | 1730 |
@@ -80,7 +92,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-24 04:08 UTC | 整点自动 | +28 | -0 | +28 | 1695 |
 | 2026-12-24 03:08 UTC | 整点自动 | +9 | -1 | +8 | 1667 |
 | 2026-12-24 02:08 UTC | 整点自动 | +19 | -1 | +18 | 1659 |
-| 2026-12-24 01:08 UTC | 整点自动 | +4 | -0 | +4 | 1641 |
 <!-- MITNC-CHANGES:END -->
 
 ---
