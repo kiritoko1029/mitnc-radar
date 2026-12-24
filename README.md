@@ -37,28 +37,27 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 21:16 UTC** · 当前已核验采用仓库：**1871** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 22:08 UTC** · 当前已核验采用仓库：**1871** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-24 21:09 UTC → 2026-12-24 21:16 UTC）
+### 最近一轮变更（2026-12-24 21:16 UTC → 2026-12-24 22:08 UTC）
 
-- **新增采用：** +2 个
-- **撤换 / 移除：** -2 个
+- **新增采用：** +1 个
+- **撤换 / 移除：** -1 个
 - **净变化：** +0 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`adelvillar1/curfew`](https://github.com/adelvillar1/curfew)（★ 0）
-- [`qinghecyn/vgn-n75-linux`](https://github.com/qinghecyn/vgn-n75-linux)（★ 0）
+- [`steimerbyte/agent-lock`](https://github.com/steimerbyte/agent-lock)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`pedroantonnio/Universal-Terminal-Bridge`](https://github.com/pedroantonnio/Universal-Terminal-Bridge)（★ 0） — 原文件 `LICENSE`
-- [`panqiao/no-claude-academic`](https://github.com/panqiao/no-claude-academic)（★ 0） — 原文件 `LICENSE`
+- [`steimerbyte/FakeLock`](https://github.com/steimerbyte/FakeLock)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-24 22:08 UTC | 整点自动 | +1 | -1 | +0 | 1871 |
 | 2026-12-24 21:16 UTC | 整点自动 | +2 | -2 | +0 | 1871 |
 | 2026-12-24 21:09 UTC | 整点自动 | +2 | -0 | +2 | 1871 |
 | 2026-12-24 20:08 UTC | 整点自动 | +3 | -0 | +3 | 1869 |
@@ -68,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-24 16:08 UTC | 整点自动 | +3 | -0 | +3 | 1852 |
 | 2026-12-24 15:39 UTC | 整点自动 | +4 | -0 | +4 | 1849 |
 | 2026-12-24 15:08 UTC | 整点自动 | +15 | -1 | +14 | 1845 |
-| 2026-12-24 14:08 UTC | 整点自动 | +17 | -1 | +16 | 1831 |
 <!-- MITNC-CHANGES:END -->
 
 ---
