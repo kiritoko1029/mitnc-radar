@@ -37,33 +37,37 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 07:08 UTC** · 当前已核验采用仓库：**1924** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 08:08 UTC** · 当前已核验采用仓库：**1930** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 06:08 UTC → 2026-12-25 07:08 UTC）
+### 最近一轮变更（2026-12-25 07:08 UTC → 2026-12-25 08:08 UTC）
 
-- **新增采用：** +8 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +8 个
+- **新增采用：** +9 个
+- **撤换 / 移除：** -3 个
+- **净变化：** +6 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`hehesiyu123456-cyber/GPURouter`](https://github.com/hehesiyu123456-cyber/GPURouter)（★ 0）
-- [`YiiWHU/NotchTempo`](https://github.com/YiiWHU/NotchTempo)（★ 0）
-- [`congcn666-ux/DataRepro`](https://github.com/congcn666-ux/DataRepro)（★ 0）
-- [`AllenLensu/abstract-skill`](https://github.com/AllenLensu/abstract-skill)（★ 0）
-- [`Luzi0390/Stellaweft`](https://github.com/Luzi0390/Stellaweft)（★ 0）
-- [`lldxflwb/LinkContext`](https://github.com/lldxflwb/LinkContext)（★ 0）
-- [`HarcicYang/miwatch-baiji-rescue`](https://github.com/HarcicYang/miwatch-baiji-rescue)（★ 0）
-- [`faertong123/ic-physics-lab`](https://github.com/faertong123/ic-physics-lab)（★ 0）
+- [`SSRYLJRSS/rstar-jizhang`](https://github.com/SSRYLJRSS/rstar-jizhang)（★ 21）
+- [`Luca4Don3/dsh-web-search`](https://github.com/Luca4Don3/dsh-web-search)（★ 1）
+- [`Clifford-Swartz/platos-key`](https://github.com/Clifford-Swartz/platos-key)（★ 1）
+- [`KiRenk0/old-player`](https://github.com/KiRenk0/old-player)（★ 0）
+- [`lock-loyal/amode`](https://github.com/lock-loyal/amode)（★ 0）
+- [`LeoTrump1024/Xborad`](https://github.com/LeoTrump1024/Xborad)（★ 0）
+- [`chen-gz/cairn`](https://github.com/chen-gz/cairn)（★ 0）
+- [`neatLines/dsh-zh-bundle`](https://github.com/neatLines/dsh-zh-bundle)（★ 0）
+- [`7panni/zen-flow-anicca`](https://github.com/7panni/zen-flow-anicca)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`superuninao/2026-diansai-H`](https://github.com/superuninao/2026-diansai-H)（★ 8） — 原文件 `LICENSE`
+- [`1gcat/mcp-manager`](https://github.com/1gcat/mcp-manager)（★ 0） — 原文件 `LICENSE`
+- [`1gcat/BatteryTool`](https://github.com/1gcat/BatteryTool)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 08:08 UTC | 整点自动 | +9 | -3 | +6 | 1930 |
 | 2026-12-25 07:08 UTC | 整点自动 | +8 | -0 | +8 | 1924 |
 | 2026-12-25 06:08 UTC | 整点自动 | +9 | -0 | +9 | 1916 |
 | 2026-12-25 05:08 UTC | 整点自动 | +10 | -1 | +9 | 1907 |
@@ -73,7 +77,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 02:08 UTC | 整点自动 | +5 | -0 | +5 | 1883 |
 | 2026-12-25 01:08 UTC | 整点自动 | +4 | -0 | +4 | 1878 |
 | 2026-12-25 00:08 UTC | 整点自动 | +4 | -0 | +4 | 1874 |
-| 2026-12-24 23:08 UTC | 整点自动 | +0 | -1 | -1 | 1870 |
 <!-- MITNC-CHANGES:END -->
 
 ---
