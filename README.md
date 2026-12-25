@@ -37,17 +37,18 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 22:08 UTC** · 当前已核验采用仓库：**2071** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 22:46 UTC** · 当前已核验采用仓库：**2073** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 21:08 UTC → 2026-12-25 22:08 UTC）
+### 最近一轮变更（2026-12-25 22:08 UTC → 2026-12-25 22:46 UTC）
 
-- **新增采用：** +0 个
+- **新增采用：** +2 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +0 个
+- **净变化：** +2 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`Eurekaimer/yuri_scraper`](https://github.com/Eurekaimer/yuri_scraper)（★ 2）
+- [`Asif2902/wallet-gen`](https://github.com/Asif2902/wallet-gen)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -57,6 +58,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 22:46 UTC | 整点自动 | +2 | -0 | +2 | 2073 |
 | 2026-12-25 22:08 UTC | 整点自动 | +0 | -0 | +0 | 2071 |
 | 2026-12-25 21:08 UTC | 整点自动 | +3 | -0 | +3 | 2071 |
 | 2026-12-25 20:08 UTC | 整点自动 | +6 | -3 | +3 | 2068 |
@@ -66,7 +68,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 17:08 UTC | 整点自动 | +5 | -4 | +1 | 2047 |
 | 2026-12-25 16:08 UTC | 整点自动 | +20 | -5 | +15 | 2046 |
 | 2026-12-25 15:08 UTC | 整点自动 | +21 | -2 | +19 | 2031 |
-| 2026-12-25 14:08 UTC | 整点自动 | +22 | -0 | +22 | 2012 |
 <!-- MITNC-CHANGES:END -->
 
 ---
