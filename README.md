@@ -37,36 +37,38 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 08:08 UTC** · 当前已核验采用仓库：**1930** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 09:08 UTC** · 当前已核验采用仓库：**1937** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 07:08 UTC → 2026-12-25 08:08 UTC）
+### 最近一轮变更（2026-12-25 08:08 UTC → 2026-12-25 09:08 UTC）
 
-- **新增采用：** +9 个
+- **新增采用：** +10 个
 - **撤换 / 移除：** -3 个
-- **净变化：** +6 个
+- **净变化：** +7 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`SSRYLJRSS/rstar-jizhang`](https://github.com/SSRYLJRSS/rstar-jizhang)（★ 21）
-- [`Luca4Don3/dsh-web-search`](https://github.com/Luca4Don3/dsh-web-search)（★ 1）
-- [`Clifford-Swartz/platos-key`](https://github.com/Clifford-Swartz/platos-key)（★ 1）
-- [`KiRenk0/old-player`](https://github.com/KiRenk0/old-player)（★ 0）
-- [`lock-loyal/amode`](https://github.com/lock-loyal/amode)（★ 0）
-- [`LeoTrump1024/Xborad`](https://github.com/LeoTrump1024/Xborad)（★ 0）
-- [`chen-gz/cairn`](https://github.com/chen-gz/cairn)（★ 0）
-- [`neatLines/dsh-zh-bundle`](https://github.com/neatLines/dsh-zh-bundle)（★ 0）
-- [`7panni/zen-flow-anicca`](https://github.com/7panni/zen-flow-anicca)（★ 0）
+- [`JayZhu02/officespin`](https://github.com/JayZhu02/officespin)（★ 1）
+- [`Rakers1024/mac-floating-monitor`](https://github.com/Rakers1024/mac-floating-monitor)（★ 0）
+- [`LiWeny16/onion-skills`](https://github.com/LiWeny16/onion-skills)（★ 0）
+- [`NightVoyagerA3A0/Sofia-Drop`](https://github.com/NightVoyagerA3A0/Sofia-Drop)（★ 0）
+- [`zxdclyz/pixmint`](https://github.com/zxdclyz/pixmint)（★ 0）
+- [`zhengAnBin/peach-gradient`](https://github.com/zhengAnBin/peach-gradient)（★ 0）
+- [`vixus-dev/Black-Hole-IDE`](https://github.com/vixus-dev/Black-Hole-IDE)（★ 0）
+- [`cskeleton/OpenClawUsage`](https://github.com/cskeleton/OpenClawUsage)（★ 0）
+- [`Fries-Cat/How-to-Build-an-LLM`](https://github.com/Fries-Cat/How-to-Build-an-LLM)（★ 0）
+- [`KAWAKO-in-GAYHUB/KedaDo`](https://github.com/KAWAKO-in-GAYHUB/KedaDo)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`superuninao/2026-diansai-H`](https://github.com/superuninao/2026-diansai-H)（★ 8） — 原文件 `LICENSE`
-- [`1gcat/mcp-manager`](https://github.com/1gcat/mcp-manager)（★ 0） — 原文件 `LICENSE`
-- [`1gcat/BatteryTool`](https://github.com/1gcat/BatteryTool)（★ 0） — 原文件 `LICENSE`
+- [`jfreemansh/Anonproxy`](https://github.com/jfreemansh/Anonproxy)（★ 13） — 原文件 `LICENSE`
+- [`Luca4Don3/dsh-web-search`](https://github.com/Luca4Don3/dsh-web-search)（★ 1） — 原文件 `LICENSE`
+- [`LeoTrump1024/Xborad`](https://github.com/LeoTrump1024/Xborad)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 09:08 UTC | 整点自动 | +10 | -3 | +7 | 1937 |
 | 2026-12-25 08:08 UTC | 整点自动 | +9 | -3 | +6 | 1930 |
 | 2026-12-25 07:08 UTC | 整点自动 | +8 | -0 | +8 | 1924 |
 | 2026-12-25 06:08 UTC | 整点自动 | +9 | -0 | +9 | 1916 |
@@ -76,7 +78,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 02:27 UTC | 整点自动 | +2 | -1 | +1 | 1884 |
 | 2026-12-25 02:08 UTC | 整点自动 | +5 | -0 | +5 | 1883 |
 | 2026-12-25 01:08 UTC | 整点自动 | +4 | -0 | +4 | 1878 |
-| 2026-12-25 00:08 UTC | 整点自动 | +4 | -0 | +4 | 1874 |
 <!-- MITNC-CHANGES:END -->
 
 ---
