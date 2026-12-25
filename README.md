@@ -37,49 +37,34 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 16:08 UTC** · 当前已核验采用仓库：**2046** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 17:08 UTC** · 当前已核验采用仓库：**2047** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 15:08 UTC → 2026-12-25 16:08 UTC）
+### 最近一轮变更（2026-12-25 16:08 UTC → 2026-12-25 17:08 UTC）
 
-- **新增采用：** +20 个
-- **撤换 / 移除：** -5 个
-- **净变化：** +15 个
+- **新增采用：** +5 个
+- **撤换 / 移除：** -4 个
+- **净变化：** +1 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`wcz233/Elements_of_Algebra_CN`](https://github.com/wcz233/Elements_of_Algebra_CN)（★ 3）
-- [`OnStepGuider/OnStepGuider-Simulator`](https://github.com/OnStepGuider/OnStepGuider-Simulator)（★ 2）
-- [`weiyangzen/zenpi`](https://github.com/weiyangzen/zenpi)（★ 2）
-- [`jbheat/dsh-screenshot`](https://github.com/jbheat/dsh-screenshot)（★ 1）
-- [`ATRI-1-I/magpie-freecode-auth`](https://github.com/ATRI-1-I/magpie-freecode-auth)（★ 1）
-- [`yeungtuzi/xiaotu-sglang`](https://github.com/yeungtuzi/xiaotu-sglang)（★ 0）
-- [`Calvin-Vollerei/dsh-mt-perf-win11`](https://github.com/Calvin-Vollerei/dsh-mt-perf-win11)（★ 0）
-- [`AssassinHLQ/timberline-plow`](https://github.com/AssassinHLQ/timberline-plow)（★ 0）
-- [`DerekWangHUZ/GeoDark`](https://github.com/DerekWangHUZ/GeoDark)（★ 0）
-- [`OI-SZ-Xe/student-card-check`](https://github.com/OI-SZ-Xe/student-card-check)（★ 0）
-- [`OI-SZ-Xe/radar-lock-demo`](https://github.com/OI-SZ-Xe/radar-lock-demo)（★ 0）
-- [`OI-SZ-Xe/junfen-futures`](https://github.com/OI-SZ-Xe/junfen-futures)（★ 0）
-- [`ch96531/dsh-octavia`](https://github.com/ch96531/dsh-octavia)（★ 0）
-- [`wcz233/Ptolemy_Almagest_CN`](https://github.com/wcz233/Ptolemy_Almagest_CN)（★ 0）
-- [`wcz233/Euler_Introductio_CN`](https://github.com/wcz233/Euler_Introductio_CN)（★ 0）
-- [`wcz233/Diophantus_Arithmetica_CN`](https://github.com/wcz233/Diophantus_Arithmetica_CN)（★ 0）
-- [`wcz233/Archimedes_Opera_Omnia_CN`](https://github.com/wcz233/Archimedes_Opera_Omnia_CN)（★ 0）
-- [`wcz233/Descartes_La_Geometrie_CN`](https://github.com/wcz233/Descartes_La_Geometrie_CN)（★ 0）
-- [`wcz233/Apollonius_Conics_CN`](https://github.com/wcz233/Apollonius_Conics_CN)（★ 0）
-- [`wcz233/Foundations_of_Analysis_CN`](https://github.com/wcz233/Foundations_of_Analysis_CN)（★ 0）
+- [`phystools/ChronoLogic`](https://github.com/phystools/ChronoLogic)（★ 1）
+- [`TZYCeng/DSH-The-Model-List`](https://github.com/TZYCeng/DSH-The-Model-List)（★ 0）
+- [`WisteriaChestnut/jra-weekly-racecard`](https://github.com/WisteriaChestnut/jra-weekly-racecard)（★ 0）
+- [`wcz233/Aristotle_Opera_Omnia_LatinLabels_CN`](https://github.com/wcz233/Aristotle_Opera_Omnia_LatinLabels_CN)（★ 0）
+- [`Yousj-cc/yousj-agent`](https://github.com/Yousj-cc/yousj-agent)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`kelsuita/Starroad`](https://github.com/kelsuita/Starroad)（★ 1） — 原文件 `LICENSE`
-- [`Shrimpl-Language/shrimpl-2.0`](https://github.com/Shrimpl-Language/shrimpl-2.0)（★ 0） — 原文件 `LICENSE`
-- [`Shiho320/irons-spells-addenda`](https://github.com/Shiho320/irons-spells-addenda)（★ 0） — 原文件 `LICENSE`
-- [`CHOCH2R/Fubuhe`](https://github.com/CHOCH2R/Fubuhe)（★ 0） — 原文件 `LICENSE`
-- [`CHOCH2R/Lunan`](https://github.com/CHOCH2R/Lunan)（★ 0） — 原文件 `LICENSE`
+- [`xiaoyueyoqwq/LoadStone`](https://github.com/xiaoyueyoqwq/LoadStone)（★ 0） — 原文件 `LICENSE`
+- [`flycloudW/md-word-preview`](https://github.com/flycloudW/md-word-preview)（★ 2） — 原文件 `LICENSE`
+- [`flycloudW/paper-pane`](https://github.com/flycloudW/paper-pane)（★ 2） — 原文件 `LICENSE`
+- [`committinggits/hybrid-cls-v2-crystallized`](https://github.com/committinggits/hybrid-cls-v2-crystallized)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 17:08 UTC | 整点自动 | +5 | -4 | +1 | 2047 |
 | 2026-12-25 16:08 UTC | 整点自动 | +20 | -5 | +15 | 2046 |
 | 2026-12-25 15:08 UTC | 整点自动 | +21 | -2 | +19 | 2031 |
 | 2026-12-25 14:08 UTC | 整点自动 | +22 | -0 | +22 | 2012 |
@@ -89,7 +74,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 10:17 UTC | 整点自动 | +0 | -0 | +0 | 1946 |
 | 2026-12-25 10:09 UTC | 整点自动 | +11 | -2 | +9 | 1946 |
 | 2026-12-25 09:08 UTC | 整点自动 | +10 | -3 | +7 | 1937 |
-| 2026-12-25 08:08 UTC | 整点自动 | +9 | -3 | +6 | 1930 |
 <!-- MITNC-CHANGES:END -->
 
 ---
