@@ -37,47 +37,48 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 14:08 UTC** · 当前已核验采用仓库：**2012** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 15:08 UTC** · 当前已核验采用仓库：**2031** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 13:08 UTC → 2026-12-25 14:08 UTC）
+### 最近一轮变更（2026-12-25 14:08 UTC → 2026-12-25 15:08 UTC）
 
-- **新增采用：** +22 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +22 个
+- **新增采用：** +21 个
+- **撤换 / 移除：** -2 个
+- **净变化：** +19 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`zydo/agent-readable`](https://github.com/zydo/agent-readable)（★ 6）
-- [`zydo/rotapool`](https://github.com/zydo/rotapool)（★ 5）
-- [`seanli-lol/ford-syncplus-diplay`](https://github.com/seanli-lol/ford-syncplus-diplay)（★ 2）
-- [`snhk373/packetlens`](https://github.com/snhk373/packetlens)（★ 1）
-- [`seanli-lol/yunqi-pms`](https://github.com/seanli-lol/yunqi-pms)（★ 1）
-- [`zydo/agent-readable-ts`](https://github.com/zydo/agent-readable-ts)（★ 1）
-- [`forwollpepoer911/dsh-workbench`](https://github.com/forwollpepoer911/dsh-workbench)（★ 0）
-- [`chelij/desegnos`](https://github.com/chelij/desegnos)（★ 0）
-- [`miracleEverywhere/Dukou`](https://github.com/miracleEverywhere/Dukou)（★ 0）
-- [`yqjc2003/ping-bean`](https://github.com/yqjc2003/ping-bean)（★ 0）
-- [`yqjc2003/MING`](https://github.com/yqjc2003/MING)（★ 0）
-- [`yqjc2003/jc-map`](https://github.com/yqjc2003/jc-map)（★ 0）
-- [`CHOCH2R/Fubuhe`](https://github.com/CHOCH2R/Fubuhe)（★ 0）
-- [`CHOCH2R/Lunan`](https://github.com/CHOCH2R/Lunan)（★ 0）
-- [`seanli-lol/360-can`](https://github.com/seanli-lol/360-can)（★ 0）
-- [`reimurin/SkeuoReader`](https://github.com/reimurin/SkeuoReader)（★ 0）
-- [`wojiuluguo/dsh-web-search-plugin`](https://github.com/wojiuluguo/dsh-web-search-plugin)（★ 0）
-- [`4fuu/style-ref-thermal-hand`](https://github.com/4fuu/style-ref-thermal-hand)（★ 0）
-- [`eddgd357/shaderloom`](https://github.com/eddgd357/shaderloom)（★ 0）
-- [`eddgd357/voxelforge`](https://github.com/eddgd357/voxelforge)（★ 0）
-- [`eddgd357/pulseweave`](https://github.com/eddgd357/pulseweave)（★ 0）
-- [`eddgd357/fluxlab`](https://github.com/eddgd357/fluxlab)（★ 0）
+- [`ngmisl/awesome-blood`](https://github.com/ngmisl/awesome-blood)（★ 2）
+- [`Yamamoto789/richui-for-agents`](https://github.com/Yamamoto789/richui-for-agents)（★ 2）
+- [`ai-freer/gpt-image-v2-prompt-crafter`](https://github.com/ai-freer/gpt-image-v2-prompt-crafter)（★ 1）
+- [`ai-freer/fortune-divination`](https://github.com/ai-freer/fortune-divination)（★ 1）
+- [`wujiyan19/PocketJoy`](https://github.com/wujiyan19/PocketJoy)（★ 1）
+- [`Chigland/MargoType`](https://github.com/Chigland/MargoType)（★ 1）
+- [`Altena-Works/Noesis-Halo`](https://github.com/Altena-Works/Noesis-Halo)（★ 0）
+- [`skyhilam/muse-video-2`](https://github.com/skyhilam/muse-video-2)（★ 0）
+- [`fryghost/dsh-loom`](https://github.com/fryghost/dsh-loom)（★ 0）
+- [`TheNorth7747/spss-agent`](https://github.com/TheNorth7747/spss-agent)（★ 0）
+- [`ai-freer/product-doc-smith`](https://github.com/ai-freer/product-doc-smith)（★ 0）
+- [`ai-freer/landing-page-generator`](https://github.com/ai-freer/landing-page-generator)（★ 0）
+- [`ai-freer/design-model-rankings`](https://github.com/ai-freer/design-model-rankings)（★ 0）
+- [`ai-freer/write-seedance-video-prompts`](https://github.com/ai-freer/write-seedance-video-prompts)（★ 0）
+- [`ai-freer/project-playbook`](https://github.com/ai-freer/project-playbook)（★ 0）
+- [`ai-freer/claude-gateway-sidebar`](https://github.com/ai-freer/claude-gateway-sidebar)（★ 0）
+- [`ai-freer/codex-pulse`](https://github.com/ai-freer/codex-pulse)（★ 0）
+- [`forwollpepoer911/dsh-workbench-full-snapshot`](https://github.com/forwollpepoer911/dsh-workbench-full-snapshot)（★ 0）
+- [`wysl/miband_in_PC`](https://github.com/wysl/miband_in_PC)（★ 0）
+- [`GentleBoyYC/gl2d-lite`](https://github.com/GentleBoyYC/gl2d-lite)（★ 0）
+- [`XCRH-o/think-compass`](https://github.com/XCRH-o/think-compass)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`fs-bk/Endless-Stories-in-the-Text`](https://github.com/fs-bk/Endless-Stories-in-the-Text)（★ 1） — 原文件 `LICENSE`
+- [`rtxryr/RemoteDesk`](https://github.com/rtxryr/RemoteDesk)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 15:08 UTC | 整点自动 | +21 | -2 | +19 | 2031 |
 | 2026-12-25 14:08 UTC | 整点自动 | +22 | -0 | +22 | 2012 |
 | 2026-12-25 13:08 UTC | 整点自动 | +37 | -2 | +35 | 1990 |
 | 2026-12-25 12:08 UTC | 整点自动 | +16 | -2 | +14 | 1955 |
@@ -87,7 +88,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 09:08 UTC | 整点自动 | +10 | -3 | +7 | 1937 |
 | 2026-12-25 08:08 UTC | 整点自动 | +9 | -3 | +6 | 1930 |
 | 2026-12-25 07:08 UTC | 整点自动 | +8 | -0 | +8 | 1924 |
-| 2026-12-25 06:08 UTC | 整点自动 | +9 | -0 | +9 | 1916 |
 <!-- MITNC-CHANGES:END -->
 
 ---
