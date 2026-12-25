@@ -37,26 +37,30 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-24 23:08 UTC** · 当前已核验采用仓库：**1870** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 00:08 UTC** · 当前已核验采用仓库：**1874** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-24 22:08 UTC → 2026-12-24 23:08 UTC）
+### 最近一轮变更（2026-12-24 23:08 UTC → 2026-12-25 00:08 UTC）
 
-- **新增采用：** +0 个
-- **撤换 / 移除：** -1 个
-- **净变化：** -1 个
+- **新增采用：** +4 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +4 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`caelricluo/Astra-inv`](https://github.com/caelricluo/Astra-inv)（★ 1）
+- [`caelricluo/dso-reprocessing-skill`](https://github.com/caelricluo/dso-reprocessing-skill)（★ 1）
+- [`ansering/ScreenLingo`](https://github.com/ansering/ScreenLingo)（★ 0）
+- [`sanchithb/open-player`](https://github.com/sanchithb/open-player)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`steimerbyte/fakelock-overlay`](https://github.com/steimerbyte/fakelock-overlay)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 00:08 UTC | 整点自动 | +4 | -0 | +4 | 1874 |
 | 2026-12-24 23:08 UTC | 整点自动 | +0 | -1 | -1 | 1870 |
 | 2026-12-24 22:08 UTC | 整点自动 | +1 | -1 | +0 | 1871 |
 | 2026-12-24 21:16 UTC | 整点自动 | +2 | -2 | +0 | 1871 |
@@ -66,7 +70,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-24 18:08 UTC | 整点自动 | +3 | -0 | +3 | 1863 |
 | 2026-12-24 17:08 UTC | 整点自动 | +9 | -1 | +8 | 1860 |
 | 2026-12-24 16:08 UTC | 整点自动 | +3 | -0 | +3 | 1852 |
-| 2026-12-24 15:39 UTC | 整点自动 | +4 | -0 | +4 | 1849 |
 <!-- MITNC-CHANGES:END -->
 
 ---
