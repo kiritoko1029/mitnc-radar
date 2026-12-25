@@ -37,25 +37,24 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 06:08 UTC** · 当前已核验采用仓库：**1916** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 07:08 UTC** · 当前已核验采用仓库：**1924** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 05:08 UTC → 2026-12-25 06:08 UTC）
+### 最近一轮变更（2026-12-25 06:08 UTC → 2026-12-25 07:08 UTC）
 
-- **新增采用：** +9 个
+- **新增采用：** +8 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +9 个
+- **净变化：** +8 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Katsiy/NXConnectForNX500`](https://github.com/Katsiy/NXConnectForNX500)（★ 5）
-- [`rurudo1/Bilibili-AI-bilingual-subtitle-Danmaku`](https://github.com/rurudo1/Bilibili-AI-bilingual-subtitle-Danmaku)（★ 2）
-- [`simisen/cherrystudio-codex-agent`](https://github.com/simisen/cherrystudio-codex-agent)（★ 0）
-- [`Toumy24/learning-project-collection`](https://github.com/Toumy24/learning-project-collection)（★ 0）
-- [`reimurin/SkeuoBili`](https://github.com/reimurin/SkeuoBili)（★ 0）
-- [`PrSton-Lan/claude-env-care`](https://github.com/PrSton-Lan/claude-env-care)（★ 0）
-- [`Chase-Xu-DEV/design-dna`](https://github.com/Chase-Xu-DEV/design-dna)（★ 0）
-- [`wilksu/voice-type`](https://github.com/wilksu/voice-type)（★ 0）
-- [`haeli05/BloodView`](https://github.com/haeli05/BloodView)（★ 0）
+- [`hehesiyu123456-cyber/GPURouter`](https://github.com/hehesiyu123456-cyber/GPURouter)（★ 0）
+- [`YiiWHU/NotchTempo`](https://github.com/YiiWHU/NotchTempo)（★ 0）
+- [`congcn666-ux/DataRepro`](https://github.com/congcn666-ux/DataRepro)（★ 0）
+- [`AllenLensu/abstract-skill`](https://github.com/AllenLensu/abstract-skill)（★ 0）
+- [`Luzi0390/Stellaweft`](https://github.com/Luzi0390/Stellaweft)（★ 0）
+- [`lldxflwb/LinkContext`](https://github.com/lldxflwb/LinkContext)（★ 0）
+- [`HarcicYang/miwatch-baiji-rescue`](https://github.com/HarcicYang/miwatch-baiji-rescue)（★ 0）
+- [`faertong123/ic-physics-lab`](https://github.com/faertong123/ic-physics-lab)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -65,6 +64,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 07:08 UTC | 整点自动 | +8 | -0 | +8 | 1924 |
 | 2026-12-25 06:08 UTC | 整点自动 | +9 | -0 | +9 | 1916 |
 | 2026-12-25 05:08 UTC | 整点自动 | +10 | -1 | +9 | 1907 |
 | 2026-12-25 04:08 UTC | 整点自动 | +12 | -1 | +11 | 1898 |
@@ -74,7 +74,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 01:08 UTC | 整点自动 | +4 | -0 | +4 | 1878 |
 | 2026-12-25 00:08 UTC | 整点自动 | +4 | -0 | +4 | 1874 |
 | 2026-12-24 23:08 UTC | 整点自动 | +0 | -1 | -1 | 1870 |
-| 2026-12-24 22:08 UTC | 整点自动 | +1 | -1 | +0 | 1871 |
 <!-- MITNC-CHANGES:END -->
 
 ---
