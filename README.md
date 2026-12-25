@@ -37,29 +37,38 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 03:08 UTC** · 当前已核验采用仓库：**1887** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 04:08 UTC** · 当前已核验采用仓库：**1898** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 02:27 UTC → 2026-12-25 03:08 UTC）
+### 最近一轮变更（2026-12-25 03:08 UTC → 2026-12-25 04:08 UTC）
 
-- **新增采用：** +4 个
+- **新增采用：** +12 个
 - **撤换 / 移除：** -1 个
-- **净变化：** +3 个
+- **净变化：** +11 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`UnderLotus/RabbitPot`](https://github.com/UnderLotus/RabbitPot)（★ 0）
-- [`timeStarry/budde-workspace`](https://github.com/timeStarry/budde-workspace)（★ 0）
-- [`ZackSample/hyperflare-dgx-spark`](https://github.com/ZackSample/hyperflare-dgx-spark)（★ 0）
-- [`lisihao/forma`](https://github.com/lisihao/forma)（★ 0）
+- [`Jitheswar/VIspot`](https://github.com/Jitheswar/VIspot)（★ 11）
+- [`Jitheswar/agora`](https://github.com/Jitheswar/agora)（★ 3）
+- [`sunjay-lee/YaoLink`](https://github.com/sunjay-lee/YaoLink)（★ 2）
+- [`Jitheswar/looped-transformer`](https://github.com/Jitheswar/looped-transformer)（★ 0）
+- [`wkryyds4-netizen/PCB-Tab-Lab`](https://github.com/wkryyds4-netizen/PCB-Tab-Lab)（★ 0）
+- [`MythicCaretakerTally/omwhfw`](https://github.com/MythicCaretakerTally/omwhfw)（★ 0）
+- [`HenC49/obsync`](https://github.com/HenC49/obsync)（★ 0）
+- [`reimurin/SkeuoProxy`](https://github.com/reimurin/SkeuoProxy)（★ 0）
+- [`tonton-Ni/gemini-learning-tools`](https://github.com/tonton-Ni/gemini-learning-tools)（★ 0）
+- [`adamglin0/cmp-webview`](https://github.com/adamglin0/cmp-webview)（★ 0）
+- [`weiyangzen/putnambench-agent`](https://github.com/weiyangzen/putnambench-agent)（★ 0）
+- [`26500-R/logo-studio`](https://github.com/26500-R/logo-studio)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`SorcererOfPickles/WeaselLM`](https://github.com/SorcererOfPickles/WeaselLM)（★ 7） — 原文件 `LICENSE`
+- [`Aloyshaaaa/rda-bench-public`](https://github.com/Aloyshaaaa/rda-bench-public)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 04:08 UTC | 整点自动 | +12 | -1 | +11 | 1898 |
 | 2026-12-25 03:08 UTC | 整点自动 | +4 | -1 | +3 | 1887 |
 | 2026-12-25 02:27 UTC | 整点自动 | +2 | -1 | +1 | 1884 |
 | 2026-12-25 02:08 UTC | 整点自动 | +5 | -0 | +5 | 1883 |
@@ -69,7 +78,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-24 22:08 UTC | 整点自动 | +1 | -1 | +0 | 1871 |
 | 2026-12-24 21:16 UTC | 整点自动 | +2 | -2 | +0 | 1871 |
 | 2026-12-24 21:09 UTC | 整点自动 | +2 | -0 | +2 | 1871 |
-| 2026-12-24 20:08 UTC | 整点自动 | +3 | -0 | +3 | 1869 |
 <!-- MITNC-CHANGES:END -->
 
 ---
