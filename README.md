@@ -37,41 +37,43 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 11:08 UTC** · 当前已核验采用仓库：**1941** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 12:08 UTC** · 当前已核验采用仓库：**1955** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 10:17 UTC → 2026-12-25 11:08 UTC）
+### 最近一轮变更（2026-12-25 11:08 UTC → 2026-12-25 12:08 UTC）
 
-- **新增采用：** +6 个
-- **撤换 / 移除：** -11 个
-- **净变化：** -5 个
+- **新增采用：** +16 个
+- **撤换 / 移除：** -2 个
+- **净变化：** +14 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`pandaJS404/ViewRS`](https://github.com/pandaJS404/ViewRS)（★ 1）
-- [`faertong123/chip-layout-studio`](https://github.com/faertong123/chip-layout-studio)（★ 0）
-- [`faertong123/verilog-playground`](https://github.com/faertong123/verilog-playground)（★ 0）
-- [`FowziHindi/geosphere-spinformer`](https://github.com/FowziHindi/geosphere-spinformer)（★ 0）
-- [`Al1ceBedford/RM-SER`](https://github.com/Al1ceBedford/RM-SER)（★ 0）
-- [`waynegithub/Agent-Town-r1-clean`](https://github.com/waynegithub/Agent-Town-r1-clean)（★ 0）
+- [`DrNetzach/astra-rendergrid`](https://github.com/DrNetzach/astra-rendergrid)（★ 1）
+- [`repoatlas-dev/RepoAtlas`](https://github.com/repoatlas-dev/RepoAtlas)（★ 1）
+- [`irr/nemochonk-nano-95b`](https://github.com/irr/nemochonk-nano-95b)（★ 0）
+- [`irr/nemochonk-nano-95b-a7b-chonk.cpp`](https://github.com/irr/nemochonk-nano-95b-a7b-chonk.cpp)（★ 0）
+- [`irr/nemochonk-nano-95b-a7b-ciru-crown`](https://github.com/irr/nemochonk-nano-95b-a7b-ciru-crown)（★ 0）
+- [`irr/nemochonk-nano-95b-a7b-ciru-mc`](https://github.com/irr/nemochonk-nano-95b-a7b-ciru-mc)（★ 0）
+- [`irr/qwen4-35b-a3b-ciru-crown`](https://github.com/irr/qwen4-35b-a3b-ciru-crown)（★ 0）
+- [`dawnFlyme/pocket-terrarium`](https://github.com/dawnFlyme/pocket-terrarium)（★ 0）
+- [`JUAN-Azalea/napicate`](https://github.com/JUAN-Azalea/napicate)（★ 0）
+- [`Respawn-ID/Trihelm`](https://github.com/Respawn-ID/Trihelm)（★ 0）
+- [`irr/s1-irrlab.cpp`](https://github.com/irr/s1-irrlab.cpp)（★ 0）
+- [`JUAN-Azalea/zhenbo`](https://github.com/JUAN-Azalea/zhenbo)（★ 0）
+- [`I-and-Others/anj-1`](https://github.com/I-and-Others/anj-1)（★ 0）
+- [`aysbg/ensemble-mac`](https://github.com/aysbg/ensemble-mac)（★ 0）
+- [`JUAN-Azalea/astrbot_plugin_together_with_me`](https://github.com/JUAN-Azalea/astrbot_plugin_together_with_me)（★ 0）
+- [`JUAN-Azalea/QuickOrange`](https://github.com/JUAN-Azalea/QuickOrange)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`Zerius486/seria`](https://github.com/Zerius486/seria)（★ 1） — 原文件 `LICENSE`
-- [`Zerius486/gx10_qwen4_35b_a3b`](https://github.com/Zerius486/gx10_qwen4_35b_a3b)（★ 1） — 原文件 `LICENSE`
-- [`Zerius486/vernier`](https://github.com/Zerius486/vernier)（★ 2） — 原文件 `LICENSE`
-- [`Zerius486/ftnuaa_mcp`](https://github.com/Zerius486/ftnuaa_mcp)（★ 0） — 原文件 `LICENSE`
-- [`Zerius486/drawio2pdf`](https://github.com/Zerius486/drawio2pdf)（★ 1） — 原文件 `LICENSE`
-- [`Zerius486/cloudcampus_mcp`](https://github.com/Zerius486/cloudcampus_mcp)（★ 0） — 原文件 `LICENSE`
-- [`Zerius486/stm32cube_cli`](https://github.com/Zerius486/stm32cube_cli)（★ 0） — 原文件 `LICENSE`
-- [`Zerius486/caliper`](https://github.com/Zerius486/caliper)（★ 0） — 原文件 `LICENSE`
-- [`Zerius486/chaoxing_mcp`](https://github.com/Zerius486/chaoxing_mcp)（★ 1） — 原文件 `LICENSE`
-- [`Asukahimi/dsh-dania-theme`](https://github.com/Asukahimi/dsh-dania-theme)（★ 0） — 原文件 `LICENSE`
-- [`AnfieldCorsair/BookAnalyzer`](https://github.com/AnfieldCorsair/BookAnalyzer)（★ 0） — 原文件 `LICENSE`
+- [`stan270/mitnc-world-3d`](https://github.com/stan270/mitnc-world-3d)（★ 0） — 原文件 `LICENSE`
+- [`AgenHub/adapters`](https://github.com/AgenHub/adapters)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 12:08 UTC | 整点自动 | +16 | -2 | +14 | 1955 |
 | 2026-12-25 11:08 UTC | 整点自动 | +6 | -11 | -5 | 1941 |
 | 2026-12-25 10:17 UTC | 整点自动 | +0 | -0 | +0 | 1946 |
 | 2026-12-25 10:09 UTC | 整点自动 | +11 | -2 | +9 | 1946 |
@@ -81,7 +83,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 06:08 UTC | 整点自动 | +9 | -0 | +9 | 1916 |
 | 2026-12-25 05:08 UTC | 整点自动 | +10 | -1 | +9 | 1907 |
 | 2026-12-25 04:08 UTC | 整点自动 | +12 | -1 | +11 | 1898 |
-| 2026-12-25 03:08 UTC | 整点自动 | +4 | -1 | +3 | 1887 |
 <!-- MITNC-CHANGES:END -->
 
 ---
