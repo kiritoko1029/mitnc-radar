@@ -37,35 +37,35 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 05:08 UTC** · 当前已核验采用仓库：**1907** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 06:08 UTC** · 当前已核验采用仓库：**1916** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 04:08 UTC → 2026-12-25 05:08 UTC）
+### 最近一轮变更（2026-12-25 05:08 UTC → 2026-12-25 06:08 UTC）
 
-- **新增采用：** +10 个
-- **撤换 / 移除：** -1 个
+- **新增采用：** +9 个
+- **撤换 / 移除：** -0 个
 - **净变化：** +9 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`leotpp/doubao-audio-duck`](https://github.com/leotpp/doubao-audio-duck)（★ 2）
-- [`josh-p-dev/Fractalpus`](https://github.com/josh-p-dev/Fractalpus)（★ 1）
-- [`will-yinchengxin/hatch`](https://github.com/will-yinchengxin/hatch)（★ 1）
-- [`Lijiajin0719/Agent-RelayCtx`](https://github.com/Lijiajin0719/Agent-RelayCtx)（★ 1）
-- [`4fuu/style-ref-iso-pixel`](https://github.com/4fuu/style-ref-iso-pixel)（★ 0）
-- [`faertong123/ic-rag-workbench`](https://github.com/faertong123/ic-rag-workbench)（★ 0）
-- [`AgenHub/adapters`](https://github.com/AgenHub/adapters)（★ 0）
-- [`11234201/google-flow-studio`](https://github.com/11234201/google-flow-studio)（★ 0）
-- [`chrjx/vscode-term-tree`](https://github.com/chrjx/vscode-term-tree)（★ 0）
-- [`AuroraAeon/Isotopia`](https://github.com/AuroraAeon/Isotopia)（★ 0）
+- [`Katsiy/NXConnectForNX500`](https://github.com/Katsiy/NXConnectForNX500)（★ 5）
+- [`rurudo1/Bilibili-AI-bilingual-subtitle-Danmaku`](https://github.com/rurudo1/Bilibili-AI-bilingual-subtitle-Danmaku)（★ 2）
+- [`simisen/cherrystudio-codex-agent`](https://github.com/simisen/cherrystudio-codex-agent)（★ 0）
+- [`Toumy24/learning-project-collection`](https://github.com/Toumy24/learning-project-collection)（★ 0）
+- [`reimurin/SkeuoBili`](https://github.com/reimurin/SkeuoBili)（★ 0）
+- [`PrSton-Lan/claude-env-care`](https://github.com/PrSton-Lan/claude-env-care)（★ 0）
+- [`Chase-Xu-DEV/design-dna`](https://github.com/Chase-Xu-DEV/design-dna)（★ 0）
+- [`wilksu/voice-type`](https://github.com/wilksu/voice-type)（★ 0）
+- [`haeli05/BloodView`](https://github.com/haeli05/BloodView)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`fffllight/MaaEnd-CyanCloudWeb`](https://github.com/fffllight/MaaEnd-CyanCloudWeb)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 06:08 UTC | 整点自动 | +9 | -0 | +9 | 1916 |
 | 2026-12-25 05:08 UTC | 整点自动 | +10 | -1 | +9 | 1907 |
 | 2026-12-25 04:08 UTC | 整点自动 | +12 | -1 | +11 | 1898 |
 | 2026-12-25 03:08 UTC | 整点自动 | +4 | -1 | +3 | 1887 |
@@ -75,7 +75,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 00:08 UTC | 整点自动 | +4 | -0 | +4 | 1874 |
 | 2026-12-24 23:08 UTC | 整点自动 | +0 | -1 | -1 | 1870 |
 | 2026-12-24 22:08 UTC | 整点自动 | +1 | -1 | +0 | 1871 |
-| 2026-12-24 21:16 UTC | 整点自动 | +2 | -2 | +0 | 1871 |
 <!-- MITNC-CHANGES:END -->
 
 ---
