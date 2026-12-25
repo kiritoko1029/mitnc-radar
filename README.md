@@ -37,28 +37,34 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 18:08 UTC** · 当前已核验采用仓库：**2058** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 19:08 UTC** · 当前已核验采用仓库：**2065** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 17:40 UTC → 2026-12-25 18:08 UTC）
+### 最近一轮变更（2026-12-25 18:08 UTC → 2026-12-25 19:08 UTC）
 
-- **新增采用：** +3 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +3 个
+- **新增采用：** +8 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +7 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`CodeMonkeyHarm/VibeBox`](https://github.com/CodeMonkeyHarm/VibeBox)（★ 0）
-- [`gkgy/tarmac`](https://github.com/gkgy/tarmac)（★ 0）
-- [`W-Mai/proofcut`](https://github.com/W-Mai/proofcut)（★ 0）
+- [`Joona-t/blitz-swarm`](https://github.com/Joona-t/blitz-swarm)（★ 2）
+- [`hxh2002/global-village-escape`](https://github.com/hxh2002/global-village-escape)（★ 0）
+- [`ExpCharacter/L4D2-Survivor-Character-Mod-Pipeline`](https://github.com/ExpCharacter/L4D2-Survivor-Character-Mod-Pipeline)（★ 0）
+- [`DiamondGo/PyProxy`](https://github.com/DiamondGo/PyProxy)（★ 0）
+- [`magehc02/agy-usage-monitor`](https://github.com/magehc02/agy-usage-monitor)（★ 0）
+- [`NightTrek/open-space-program`](https://github.com/NightTrek/open-space-program)（★ 0）
+- [`LDyty/dsh-subagent-studio`](https://github.com/LDyty/dsh-subagent-studio)（★ 0）
+- [`Mxy-qm/dsh-agy-subagent`](https://github.com/Mxy-qm/dsh-agy-subagent)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`flynnluo/agy-orbit`](https://github.com/flynnluo/agy-orbit)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 19:08 UTC | 整点自动 | +8 | -1 | +7 | 2065 |
 | 2026-12-25 18:08 UTC | 整点自动 | +3 | -0 | +3 | 2058 |
 | 2026-12-25 17:40 UTC | 整点自动 | +8 | -0 | +8 | 2055 |
 | 2026-12-25 17:08 UTC | 整点自动 | +5 | -4 | +1 | 2047 |
@@ -68,7 +74,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 13:08 UTC | 整点自动 | +37 | -2 | +35 | 1990 |
 | 2026-12-25 12:08 UTC | 整点自动 | +16 | -2 | +14 | 1955 |
 | 2026-12-25 11:08 UTC | 整点自动 | +6 | -11 | -5 | 1941 |
-| 2026-12-25 10:17 UTC | 整点自动 | +0 | -0 | +0 | 1946 |
 <!-- MITNC-CHANGES:END -->
 
 ---
