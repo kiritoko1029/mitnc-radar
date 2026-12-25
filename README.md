@@ -37,37 +37,38 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 09:08 UTC** · 当前已核验采用仓库：**1937** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 10:09 UTC** · 当前已核验采用仓库：**1946** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 08:08 UTC → 2026-12-25 09:08 UTC）
+### 最近一轮变更（2026-12-25 09:08 UTC → 2026-12-25 10:09 UTC）
 
-- **新增采用：** +10 个
-- **撤换 / 移除：** -3 个
-- **净变化：** +7 个
+- **新增采用：** +11 个
+- **撤换 / 移除：** -2 个
+- **净变化：** +9 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`JayZhu02/officespin`](https://github.com/JayZhu02/officespin)（★ 1）
-- [`Rakers1024/mac-floating-monitor`](https://github.com/Rakers1024/mac-floating-monitor)（★ 0）
-- [`LiWeny16/onion-skills`](https://github.com/LiWeny16/onion-skills)（★ 0）
-- [`NightVoyagerA3A0/Sofia-Drop`](https://github.com/NightVoyagerA3A0/Sofia-Drop)（★ 0）
-- [`zxdclyz/pixmint`](https://github.com/zxdclyz/pixmint)（★ 0）
-- [`zhengAnBin/peach-gradient`](https://github.com/zhengAnBin/peach-gradient)（★ 0）
-- [`vixus-dev/Black-Hole-IDE`](https://github.com/vixus-dev/Black-Hole-IDE)（★ 0）
-- [`cskeleton/OpenClawUsage`](https://github.com/cskeleton/OpenClawUsage)（★ 0）
-- [`Fries-Cat/How-to-Build-an-LLM`](https://github.com/Fries-Cat/How-to-Build-an-LLM)（★ 0）
-- [`KAWAKO-in-GAYHUB/KedaDo`](https://github.com/KAWAKO-in-GAYHUB/KedaDo)（★ 0）
+- [`HugStars/Web_Keyboard`](https://github.com/HugStars/Web_Keyboard)（★ 8）
+- [`kurisu994/belobog-stellar-grid`](https://github.com/kurisu994/belobog-stellar-grid)（★ 3）
+- [`roastane/xm-gatekeeper`](https://github.com/roastane/xm-gatekeeper)（★ 2）
+- [`lcrep/SlayTheSpire-HarmonyOS`](https://github.com/lcrep/SlayTheSpire-HarmonyOS)（★ 1）
+- [`qikairo7/dsh-reach`](https://github.com/qikairo7/dsh-reach)（★ 1）
+- [`comicchang/pixel-photo-sync`](https://github.com/comicchang/pixel-photo-sync)（★ 0）
+- [`faertong123/silicon-atlas`](https://github.com/faertong123/silicon-atlas)（★ 0）
+- [`faertong123/faertong123.github.io`](https://github.com/faertong123/faertong123.github.io)（★ 0）
+- [`PierpaoloPernici/pi-basalt`](https://github.com/PierpaoloPernici/pi-basalt)（★ 0）
+- [`MrZhaoWeiJie/ArcaneNexus-SDK`](https://github.com/MrZhaoWeiJie/ArcaneNexus-SDK)（★ 0）
+- [`JingMox/InkTurn`](https://github.com/JingMox/InkTurn)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`jfreemansh/Anonproxy`](https://github.com/jfreemansh/Anonproxy)（★ 13） — 原文件 `LICENSE`
-- [`Luca4Don3/dsh-web-search`](https://github.com/Luca4Don3/dsh-web-search)（★ 1） — 原文件 `LICENSE`
-- [`LeoTrump1024/Xborad`](https://github.com/LeoTrump1024/Xborad)（★ 0） — 原文件 `LICENSE`
+- [`1gcat/Hare`](https://github.com/1gcat/Hare)（★ 0） — 原文件 `LICENSE`
+- [`Boarn3d/Fossils`](https://github.com/Boarn3d/Fossils)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 10:09 UTC | 整点自动 | +11 | -2 | +9 | 1946 |
 | 2026-12-25 09:08 UTC | 整点自动 | +10 | -3 | +7 | 1937 |
 | 2026-12-25 08:08 UTC | 整点自动 | +9 | -3 | +6 | 1930 |
 | 2026-12-25 07:08 UTC | 整点自动 | +8 | -0 | +8 | 1924 |
@@ -77,7 +78,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 03:08 UTC | 整点自动 | +4 | -1 | +3 | 1887 |
 | 2026-12-25 02:27 UTC | 整点自动 | +2 | -1 | +1 | 1884 |
 | 2026-12-25 02:08 UTC | 整点自动 | +5 | -0 | +5 | 1883 |
-| 2026-12-25 01:08 UTC | 整点自动 | +4 | -0 | +4 | 1878 |
 <!-- MITNC-CHANGES:END -->
 
 ---
