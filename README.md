@@ -37,24 +37,19 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 17:40 UTC** · 当前已核验采用仓库：**2055** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 18:08 UTC** · 当前已核验采用仓库：**2058** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 17:08 UTC → 2026-12-25 17:40 UTC）
+### 最近一轮变更（2026-12-25 17:40 UTC → 2026-12-25 18:08 UTC）
 
-- **新增采用：** +8 个
+- **新增采用：** +3 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +8 个
+- **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`LeonR-92/komari-theme-leonetlab`](https://github.com/LeonR-92/komari-theme-leonetlab)（★ 4）
-- [`Cyberl-ty02/friends`](https://github.com/Cyberl-ty02/friends)（★ 0）
-- [`Cyberl-ty02/Practice`](https://github.com/Cyberl-ty02/Practice)（★ 0）
-- [`Cyberl-ty02/cyberl-ty02.github.io`](https://github.com/Cyberl-ty02/cyberl-ty02.github.io)（★ 0）
-- [`Cyberl-ty02/Cyberl-ty02`](https://github.com/Cyberl-ty02/Cyberl-ty02)（★ 0）
-- [`X12101XX/Aetheris-Shaders`](https://github.com/X12101XX/Aetheris-Shaders)（★ 0）
-- [`DerekWangHUZ/BaiduPCS-WinUI`](https://github.com/DerekWangHUZ/BaiduPCS-WinUI)（★ 0）
-- [`eugmars825/vela-browser`](https://github.com/eugmars825/vela-browser)（★ 0）
+- [`CodeMonkeyHarm/VibeBox`](https://github.com/CodeMonkeyHarm/VibeBox)（★ 0）
+- [`gkgy/tarmac`](https://github.com/gkgy/tarmac)（★ 0）
+- [`W-Mai/proofcut`](https://github.com/W-Mai/proofcut)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -64,6 +59,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 18:08 UTC | 整点自动 | +3 | -0 | +3 | 2058 |
 | 2026-12-25 17:40 UTC | 整点自动 | +8 | -0 | +8 | 2055 |
 | 2026-12-25 17:08 UTC | 整点自动 | +5 | -4 | +1 | 2047 |
 | 2026-12-25 16:08 UTC | 整点自动 | +20 | -5 | +15 | 2046 |
@@ -73,7 +69,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 12:08 UTC | 整点自动 | +16 | -2 | +14 | 1955 |
 | 2026-12-25 11:08 UTC | 整点自动 | +6 | -11 | -5 | 1941 |
 | 2026-12-25 10:17 UTC | 整点自动 | +0 | -0 | +0 | 1946 |
-| 2026-12-25 10:09 UTC | 整点自动 | +11 | -2 | +9 | 1946 |
 <!-- MITNC-CHANGES:END -->
 
 ---
