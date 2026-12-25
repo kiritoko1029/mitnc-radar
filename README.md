@@ -37,27 +37,30 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 02:27 UTC** · 当前已核验采用仓库：**1884** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 03:08 UTC** · 当前已核验采用仓库：**1887** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 02:08 UTC → 2026-12-25 02:27 UTC）
+### 最近一轮变更（2026-12-25 02:27 UTC → 2026-12-25 03:08 UTC）
 
-- **新增采用：** +2 个
+- **新增采用：** +4 个
 - **撤换 / 移除：** -1 个
-- **净变化：** +1 个
+- **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`simonjiao/gongcao`](https://github.com/simonjiao/gongcao)（★ 0）
-- [`Symbolia-Assurance/hybrid-cls-v2`](https://github.com/Symbolia-Assurance/hybrid-cls-v2)（★ 0）
+- [`UnderLotus/RabbitPot`](https://github.com/UnderLotus/RabbitPot)（★ 0）
+- [`timeStarry/budde-workspace`](https://github.com/timeStarry/budde-workspace)（★ 0）
+- [`ZackSample/hyperflare-dgx-spark`](https://github.com/ZackSample/hyperflare-dgx-spark)（★ 0）
+- [`lisihao/forma`](https://github.com/lisihao/forma)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`gkmG310/team-up`](https://github.com/gkmG310/team-up)（★ 1） — 原文件 `LICENSE`
+- [`SorcererOfPickles/WeaselLM`](https://github.com/SorcererOfPickles/WeaselLM)（★ 7） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 03:08 UTC | 整点自动 | +4 | -1 | +3 | 1887 |
 | 2026-12-25 02:27 UTC | 整点自动 | +2 | -1 | +1 | 1884 |
 | 2026-12-25 02:08 UTC | 整点自动 | +5 | -0 | +5 | 1883 |
 | 2026-12-25 01:08 UTC | 整点自动 | +4 | -0 | +4 | 1878 |
@@ -67,7 +70,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-24 21:16 UTC | 整点自动 | +2 | -2 | +0 | 1871 |
 | 2026-12-24 21:09 UTC | 整点自动 | +2 | -0 | +2 | 1871 |
 | 2026-12-24 20:08 UTC | 整点自动 | +3 | -0 | +3 | 1869 |
-| 2026-12-24 19:08 UTC | 整点自动 | +3 | -0 | +3 | 1866 |
 <!-- MITNC-CHANGES:END -->
 
 ---
