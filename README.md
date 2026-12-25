@@ -37,47 +37,50 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 15:08 UTC** · 当前已核验采用仓库：**2031** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 16:08 UTC** · 当前已核验采用仓库：**2046** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 14:08 UTC → 2026-12-25 15:08 UTC）
+### 最近一轮变更（2026-12-25 15:08 UTC → 2026-12-25 16:08 UTC）
 
-- **新增采用：** +21 个
-- **撤换 / 移除：** -2 个
-- **净变化：** +19 个
+- **新增采用：** +20 个
+- **撤换 / 移除：** -5 个
+- **净变化：** +15 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`ngmisl/awesome-blood`](https://github.com/ngmisl/awesome-blood)（★ 2）
-- [`Yamamoto789/richui-for-agents`](https://github.com/Yamamoto789/richui-for-agents)（★ 2）
-- [`ai-freer/gpt-image-v2-prompt-crafter`](https://github.com/ai-freer/gpt-image-v2-prompt-crafter)（★ 1）
-- [`ai-freer/fortune-divination`](https://github.com/ai-freer/fortune-divination)（★ 1）
-- [`wujiyan19/PocketJoy`](https://github.com/wujiyan19/PocketJoy)（★ 1）
-- [`Chigland/MargoType`](https://github.com/Chigland/MargoType)（★ 1）
-- [`Altena-Works/Noesis-Halo`](https://github.com/Altena-Works/Noesis-Halo)（★ 0）
-- [`skyhilam/muse-video-2`](https://github.com/skyhilam/muse-video-2)（★ 0）
-- [`fryghost/dsh-loom`](https://github.com/fryghost/dsh-loom)（★ 0）
-- [`TheNorth7747/spss-agent`](https://github.com/TheNorth7747/spss-agent)（★ 0）
-- [`ai-freer/product-doc-smith`](https://github.com/ai-freer/product-doc-smith)（★ 0）
-- [`ai-freer/landing-page-generator`](https://github.com/ai-freer/landing-page-generator)（★ 0）
-- [`ai-freer/design-model-rankings`](https://github.com/ai-freer/design-model-rankings)（★ 0）
-- [`ai-freer/write-seedance-video-prompts`](https://github.com/ai-freer/write-seedance-video-prompts)（★ 0）
-- [`ai-freer/project-playbook`](https://github.com/ai-freer/project-playbook)（★ 0）
-- [`ai-freer/claude-gateway-sidebar`](https://github.com/ai-freer/claude-gateway-sidebar)（★ 0）
-- [`ai-freer/codex-pulse`](https://github.com/ai-freer/codex-pulse)（★ 0）
-- [`forwollpepoer911/dsh-workbench-full-snapshot`](https://github.com/forwollpepoer911/dsh-workbench-full-snapshot)（★ 0）
-- [`wysl/miband_in_PC`](https://github.com/wysl/miband_in_PC)（★ 0）
-- [`GentleBoyYC/gl2d-lite`](https://github.com/GentleBoyYC/gl2d-lite)（★ 0）
-- [`XCRH-o/think-compass`](https://github.com/XCRH-o/think-compass)（★ 0）
+- [`wcz233/Elements_of_Algebra_CN`](https://github.com/wcz233/Elements_of_Algebra_CN)（★ 3）
+- [`OnStepGuider/OnStepGuider-Simulator`](https://github.com/OnStepGuider/OnStepGuider-Simulator)（★ 2）
+- [`weiyangzen/zenpi`](https://github.com/weiyangzen/zenpi)（★ 2）
+- [`jbheat/dsh-screenshot`](https://github.com/jbheat/dsh-screenshot)（★ 1）
+- [`ATRI-1-I/magpie-freecode-auth`](https://github.com/ATRI-1-I/magpie-freecode-auth)（★ 1）
+- [`yeungtuzi/xiaotu-sglang`](https://github.com/yeungtuzi/xiaotu-sglang)（★ 0）
+- [`Calvin-Vollerei/dsh-mt-perf-win11`](https://github.com/Calvin-Vollerei/dsh-mt-perf-win11)（★ 0）
+- [`AssassinHLQ/timberline-plow`](https://github.com/AssassinHLQ/timberline-plow)（★ 0）
+- [`DerekWangHUZ/GeoDark`](https://github.com/DerekWangHUZ/GeoDark)（★ 0）
+- [`OI-SZ-Xe/student-card-check`](https://github.com/OI-SZ-Xe/student-card-check)（★ 0）
+- [`OI-SZ-Xe/radar-lock-demo`](https://github.com/OI-SZ-Xe/radar-lock-demo)（★ 0）
+- [`OI-SZ-Xe/junfen-futures`](https://github.com/OI-SZ-Xe/junfen-futures)（★ 0）
+- [`ch96531/dsh-octavia`](https://github.com/ch96531/dsh-octavia)（★ 0）
+- [`wcz233/Ptolemy_Almagest_CN`](https://github.com/wcz233/Ptolemy_Almagest_CN)（★ 0）
+- [`wcz233/Euler_Introductio_CN`](https://github.com/wcz233/Euler_Introductio_CN)（★ 0）
+- [`wcz233/Diophantus_Arithmetica_CN`](https://github.com/wcz233/Diophantus_Arithmetica_CN)（★ 0）
+- [`wcz233/Archimedes_Opera_Omnia_CN`](https://github.com/wcz233/Archimedes_Opera_Omnia_CN)（★ 0）
+- [`wcz233/Descartes_La_Geometrie_CN`](https://github.com/wcz233/Descartes_La_Geometrie_CN)（★ 0）
+- [`wcz233/Apollonius_Conics_CN`](https://github.com/wcz233/Apollonius_Conics_CN)（★ 0）
+- [`wcz233/Foundations_of_Analysis_CN`](https://github.com/wcz233/Foundations_of_Analysis_CN)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`fs-bk/Endless-Stories-in-the-Text`](https://github.com/fs-bk/Endless-Stories-in-the-Text)（★ 1） — 原文件 `LICENSE`
-- [`rtxryr/RemoteDesk`](https://github.com/rtxryr/RemoteDesk)（★ 0） — 原文件 `LICENSE`
+- [`kelsuita/Starroad`](https://github.com/kelsuita/Starroad)（★ 1） — 原文件 `LICENSE`
+- [`Shrimpl-Language/shrimpl-2.0`](https://github.com/Shrimpl-Language/shrimpl-2.0)（★ 0） — 原文件 `LICENSE`
+- [`Shiho320/irons-spells-addenda`](https://github.com/Shiho320/irons-spells-addenda)（★ 0） — 原文件 `LICENSE`
+- [`CHOCH2R/Fubuhe`](https://github.com/CHOCH2R/Fubuhe)（★ 0） — 原文件 `LICENSE`
+- [`CHOCH2R/Lunan`](https://github.com/CHOCH2R/Lunan)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 16:08 UTC | 整点自动 | +20 | -5 | +15 | 2046 |
 | 2026-12-25 15:08 UTC | 整点自动 | +21 | -2 | +19 | 2031 |
 | 2026-12-25 14:08 UTC | 整点自动 | +22 | -0 | +22 | 2012 |
 | 2026-12-25 13:08 UTC | 整点自动 | +37 | -2 | +35 | 1990 |
@@ -87,7 +90,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 10:09 UTC | 整点自动 | +11 | -2 | +9 | 1946 |
 | 2026-12-25 09:08 UTC | 整点自动 | +10 | -3 | +7 | 1937 |
 | 2026-12-25 08:08 UTC | 整点自动 | +9 | -3 | +6 | 1930 |
-| 2026-12-25 07:08 UTC | 整点自动 | +8 | -0 | +8 | 1924 |
 <!-- MITNC-CHANGES:END -->
 
 ---
