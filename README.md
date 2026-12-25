@@ -37,33 +37,34 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 17:08 UTC** · 当前已核验采用仓库：**2047** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 17:40 UTC** · 当前已核验采用仓库：**2055** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 16:08 UTC → 2026-12-25 17:08 UTC）
+### 最近一轮变更（2026-12-25 17:08 UTC → 2026-12-25 17:40 UTC）
 
-- **新增采用：** +5 个
-- **撤换 / 移除：** -4 个
-- **净变化：** +1 个
+- **新增采用：** +8 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +8 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`phystools/ChronoLogic`](https://github.com/phystools/ChronoLogic)（★ 1）
-- [`TZYCeng/DSH-The-Model-List`](https://github.com/TZYCeng/DSH-The-Model-List)（★ 0）
-- [`WisteriaChestnut/jra-weekly-racecard`](https://github.com/WisteriaChestnut/jra-weekly-racecard)（★ 0）
-- [`wcz233/Aristotle_Opera_Omnia_LatinLabels_CN`](https://github.com/wcz233/Aristotle_Opera_Omnia_LatinLabels_CN)（★ 0）
-- [`Yousj-cc/yousj-agent`](https://github.com/Yousj-cc/yousj-agent)（★ 0）
+- [`LeonR-92/komari-theme-leonetlab`](https://github.com/LeonR-92/komari-theme-leonetlab)（★ 4）
+- [`Cyberl-ty02/friends`](https://github.com/Cyberl-ty02/friends)（★ 0）
+- [`Cyberl-ty02/Practice`](https://github.com/Cyberl-ty02/Practice)（★ 0）
+- [`Cyberl-ty02/cyberl-ty02.github.io`](https://github.com/Cyberl-ty02/cyberl-ty02.github.io)（★ 0）
+- [`Cyberl-ty02/Cyberl-ty02`](https://github.com/Cyberl-ty02/Cyberl-ty02)（★ 0）
+- [`X12101XX/Aetheris-Shaders`](https://github.com/X12101XX/Aetheris-Shaders)（★ 0）
+- [`DerekWangHUZ/BaiduPCS-WinUI`](https://github.com/DerekWangHUZ/BaiduPCS-WinUI)（★ 0）
+- [`eugmars825/vela-browser`](https://github.com/eugmars825/vela-browser)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`xiaoyueyoqwq/LoadStone`](https://github.com/xiaoyueyoqwq/LoadStone)（★ 0） — 原文件 `LICENSE`
-- [`flycloudW/md-word-preview`](https://github.com/flycloudW/md-word-preview)（★ 2） — 原文件 `LICENSE`
-- [`flycloudW/paper-pane`](https://github.com/flycloudW/paper-pane)（★ 2） — 原文件 `LICENSE`
-- [`committinggits/hybrid-cls-v2-crystallized`](https://github.com/committinggits/hybrid-cls-v2-crystallized)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 17:40 UTC | 整点自动 | +8 | -0 | +8 | 2055 |
 | 2026-12-25 17:08 UTC | 整点自动 | +5 | -4 | +1 | 2047 |
 | 2026-12-25 16:08 UTC | 整点自动 | +20 | -5 | +15 | 2046 |
 | 2026-12-25 15:08 UTC | 整点自动 | +21 | -2 | +19 | 2031 |
@@ -73,7 +74,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 11:08 UTC | 整点自动 | +6 | -11 | -5 | 1941 |
 | 2026-12-25 10:17 UTC | 整点自动 | +0 | -0 | +0 | 1946 |
 | 2026-12-25 10:09 UTC | 整点自动 | +11 | -2 | +9 | 1946 |
-| 2026-12-25 09:08 UTC | 整点自动 | +10 | -3 | +7 | 1937 |
 <!-- MITNC-CHANGES:END -->
 
 ---
