@@ -37,26 +37,42 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 10:17 UTC** · 当前已核验采用仓库：**1946** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 11:08 UTC** · 当前已核验采用仓库：**1941** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 10:09 UTC → 2026-12-25 10:17 UTC）
+### 最近一轮变更（2026-12-25 10:17 UTC → 2026-12-25 11:08 UTC）
 
-- **新增采用：** +0 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +0 个
+- **新增采用：** +6 个
+- **撤换 / 移除：** -11 个
+- **净变化：** -5 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`pandaJS404/ViewRS`](https://github.com/pandaJS404/ViewRS)（★ 1）
+- [`faertong123/chip-layout-studio`](https://github.com/faertong123/chip-layout-studio)（★ 0）
+- [`faertong123/verilog-playground`](https://github.com/faertong123/verilog-playground)（★ 0）
+- [`FowziHindi/geosphere-spinformer`](https://github.com/FowziHindi/geosphere-spinformer)（★ 0）
+- [`Al1ceBedford/RM-SER`](https://github.com/Al1ceBedford/RM-SER)（★ 0）
+- [`waynegithub/Agent-Town-r1-clean`](https://github.com/waynegithub/Agent-Town-r1-clean)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`Zerius486/seria`](https://github.com/Zerius486/seria)（★ 1） — 原文件 `LICENSE`
+- [`Zerius486/gx10_qwen4_35b_a3b`](https://github.com/Zerius486/gx10_qwen4_35b_a3b)（★ 1） — 原文件 `LICENSE`
+- [`Zerius486/vernier`](https://github.com/Zerius486/vernier)（★ 2） — 原文件 `LICENSE`
+- [`Zerius486/ftnuaa_mcp`](https://github.com/Zerius486/ftnuaa_mcp)（★ 0） — 原文件 `LICENSE`
+- [`Zerius486/drawio2pdf`](https://github.com/Zerius486/drawio2pdf)（★ 1） — 原文件 `LICENSE`
+- [`Zerius486/cloudcampus_mcp`](https://github.com/Zerius486/cloudcampus_mcp)（★ 0） — 原文件 `LICENSE`
+- [`Zerius486/stm32cube_cli`](https://github.com/Zerius486/stm32cube_cli)（★ 0） — 原文件 `LICENSE`
+- [`Zerius486/caliper`](https://github.com/Zerius486/caliper)（★ 0） — 原文件 `LICENSE`
+- [`Zerius486/chaoxing_mcp`](https://github.com/Zerius486/chaoxing_mcp)（★ 1） — 原文件 `LICENSE`
+- [`Asukahimi/dsh-dania-theme`](https://github.com/Asukahimi/dsh-dania-theme)（★ 0） — 原文件 `LICENSE`
+- [`AnfieldCorsair/BookAnalyzer`](https://github.com/AnfieldCorsair/BookAnalyzer)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 11:08 UTC | 整点自动 | +6 | -11 | -5 | 1941 |
 | 2026-12-25 10:17 UTC | 整点自动 | +0 | -0 | +0 | 1946 |
 | 2026-12-25 10:09 UTC | 整点自动 | +11 | -2 | +9 | 1946 |
 | 2026-12-25 09:08 UTC | 整点自动 | +10 | -3 | +7 | 1937 |
@@ -66,7 +82,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 05:08 UTC | 整点自动 | +10 | -1 | +9 | 1907 |
 | 2026-12-25 04:08 UTC | 整点自动 | +12 | -1 | +11 | 1898 |
 | 2026-12-25 03:08 UTC | 整点自动 | +4 | -1 | +3 | 1887 |
-| 2026-12-25 02:27 UTC | 整点自动 | +2 | -1 | +1 | 1884 |
 <!-- MITNC-CHANGES:END -->
 
 ---
