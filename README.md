@@ -37,20 +37,21 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 01:08 UTC** · 当前已核验采用仓库：**1878** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 02:08 UTC** · 当前已核验采用仓库：**1883** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 00:08 UTC → 2026-12-25 01:08 UTC）
+### 最近一轮变更（2026-12-25 01:08 UTC → 2026-12-25 02:08 UTC）
 
-- **新增采用：** +4 个
+- **新增采用：** +5 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +4 个
+- **净变化：** +5 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`MARLBCM/codex-token-meter`](https://github.com/MARLBCM/codex-token-meter)（★ 0）
-- [`zc110747/lantune`](https://github.com/zc110747/lantune)（★ 0）
-- [`thkbaldpsychologist/herdr-mods`](https://github.com/thkbaldpsychologist/herdr-mods)（★ 0）
-- [`Interpiggie/salt-lake-atlas-backend`](https://github.com/Interpiggie/salt-lake-atlas-backend)（★ 0）
+- [`gkmG310/team-up`](https://github.com/gkmG310/team-up)（★ 1）
+- [`the-little-tools/aurora-ridge-rescue`](https://github.com/the-little-tools/aurora-ridge-rescue)（★ 0）
+- [`a1exsun/anify`](https://github.com/a1exsun/anify)（★ 0）
+- [`igorl-commits/inline-english-coach`](https://github.com/igorl-commits/inline-english-coach)（★ 0）
+- [`hjh88317791/SkillGuard`](https://github.com/hjh88317791/SkillGuard)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -60,6 +61,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 02:08 UTC | 整点自动 | +5 | -0 | +5 | 1883 |
 | 2026-12-25 01:08 UTC | 整点自动 | +4 | -0 | +4 | 1878 |
 | 2026-12-25 00:08 UTC | 整点自动 | +4 | -0 | +4 | 1874 |
 | 2026-12-24 23:08 UTC | 整点自动 | +0 | -1 | -1 | 1870 |
@@ -69,7 +71,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-24 20:08 UTC | 整点自动 | +3 | -0 | +3 | 1869 |
 | 2026-12-24 19:08 UTC | 整点自动 | +3 | -0 | +3 | 1866 |
 | 2026-12-24 18:08 UTC | 整点自动 | +3 | -0 | +3 | 1863 |
-| 2026-12-24 17:08 UTC | 整点自动 | +9 | -1 | +8 | 1860 |
 <!-- MITNC-CHANGES:END -->
 
 ---
