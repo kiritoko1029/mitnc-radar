@@ -37,51 +37,48 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 13:08 UTC** · 当前已核验采用仓库：**1990** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 14:08 UTC** · 当前已核验采用仓库：**2012** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 12:08 UTC → 2026-12-25 13:08 UTC）
+### 最近一轮变更（2026-12-25 13:08 UTC → 2026-12-25 14:08 UTC）
 
-- **新增采用：** +37 个
-- **撤换 / 移除：** -2 个
-- **净变化：** +35 个
+- **新增采用：** +22 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +22 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`irr/erl-tutorials`](https://github.com/irr/erl-tutorials)（★ 28）
-- [`irr/lua-labs`](https://github.com/irr/lua-labs)（★ 13）
-- [`irr/newlisp-labs`](https://github.com/irr/newlisp-labs)（★ 10）
-- [`irr/go-labs`](https://github.com/irr/go-labs)（★ 2）
-- [`repoatlas-dev/RepoAstra`](https://github.com/repoatlas-dev/RepoAstra)（★ 1）
-- [`Zsdhak1/ExMind`](https://github.com/Zsdhak1/ExMind)（★ 1）
-- [`JUAN-Azalea/astrbot_plugin_disciplined_finance`](https://github.com/JUAN-Azalea/astrbot_plugin_disciplined_finance)（★ 0）
-- [`wojiuluguo/deepseek-web-search-plugin`](https://github.com/wojiuluguo/deepseek-web-search-plugin)（★ 0）
-- [`fifawot710-hub/Duet-Android`](https://github.com/fifawot710-hub/Duet-Android)（★ 0）
-- [`committinggits/hybrid-cls-v2-crystallized`](https://github.com/committinggits/hybrid-cls-v2-crystallized)（★ 0）
-- [`skyhilam/video-speed-loader`](https://github.com/skyhilam/video-speed-loader)（★ 0）
-- [`qazi0/blackwell-turbo`](https://github.com/qazi0/blackwell-turbo)（★ 0）
-- [`irr/c-labs`](https://github.com/irr/c-labs)（★ 0）
-- [`irr/s1-irrlab`](https://github.com/irr/s1-irrlab)（★ 0）
-- [`irr/halogen-qwen3.8-flash-next`](https://github.com/irr/halogen-qwen3.8-flash-next)（★ 0）
-- [`irr/qwen3.8-flash-next-fp4-local`](https://github.com/irr/qwen3.8-flash-next-fp4-local)（★ 0）
-- [`irr/minicpm4.7-ultra`](https://github.com/irr/minicpm4.7-ultra)（★ 0）
-- [`irr/qwen3.6-35b-a3b`](https://github.com/irr/qwen3.6-35b-a3b)（★ 0）
-- [`irr/ornith-1.5-122b`](https://github.com/irr/ornith-1.5-122b)（★ 0）
-- [`irr/s1z-irrlab`](https://github.com/irr/s1z-irrlab)（★ 0）
-- [`irr/glm-5.3-flash-strix-128gb`](https://github.com/irr/glm-5.3-flash-strix-128gb)（★ 0）
-- [`irr/qwen4-35b-a3b`](https://github.com/irr/qwen4-35b-a3b)（★ 0）
-- [`irr/qwen4-35b-a3b-ciru`](https://github.com/irr/qwen4-35b-a3b-ciru)（★ 0）
-- [`irr/qwen4-35b-a3b-ciru-mc`](https://github.com/irr/qwen4-35b-a3b-ciru-mc)（★ 0）
-- [`irr/gyro-engine`](https://github.com/irr/gyro-engine)（★ 0）
+- [`zydo/agent-readable`](https://github.com/zydo/agent-readable)（★ 6）
+- [`zydo/rotapool`](https://github.com/zydo/rotapool)（★ 5）
+- [`seanli-lol/ford-syncplus-diplay`](https://github.com/seanli-lol/ford-syncplus-diplay)（★ 2）
+- [`snhk373/packetlens`](https://github.com/snhk373/packetlens)（★ 1）
+- [`seanli-lol/yunqi-pms`](https://github.com/seanli-lol/yunqi-pms)（★ 1）
+- [`zydo/agent-readable-ts`](https://github.com/zydo/agent-readable-ts)（★ 1）
+- [`forwollpepoer911/dsh-workbench`](https://github.com/forwollpepoer911/dsh-workbench)（★ 0）
+- [`chelij/desegnos`](https://github.com/chelij/desegnos)（★ 0）
+- [`miracleEverywhere/Dukou`](https://github.com/miracleEverywhere/Dukou)（★ 0）
+- [`yqjc2003/ping-bean`](https://github.com/yqjc2003/ping-bean)（★ 0）
+- [`yqjc2003/MING`](https://github.com/yqjc2003/MING)（★ 0）
+- [`yqjc2003/jc-map`](https://github.com/yqjc2003/jc-map)（★ 0）
+- [`CHOCH2R/Fubuhe`](https://github.com/CHOCH2R/Fubuhe)（★ 0）
+- [`CHOCH2R/Lunan`](https://github.com/CHOCH2R/Lunan)（★ 0）
+- [`seanli-lol/360-can`](https://github.com/seanli-lol/360-can)（★ 0）
+- [`reimurin/SkeuoReader`](https://github.com/reimurin/SkeuoReader)（★ 0）
+- [`wojiuluguo/dsh-web-search-plugin`](https://github.com/wojiuluguo/dsh-web-search-plugin)（★ 0）
+- [`4fuu/style-ref-thermal-hand`](https://github.com/4fuu/style-ref-thermal-hand)（★ 0）
+- [`eddgd357/shaderloom`](https://github.com/eddgd357/shaderloom)（★ 0）
+- [`eddgd357/voxelforge`](https://github.com/eddgd357/voxelforge)（★ 0）
+- [`eddgd357/pulseweave`](https://github.com/eddgd357/pulseweave)（★ 0）
+- [`eddgd357/fluxlab`](https://github.com/eddgd357/fluxlab)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`OptimisticGeek/dsh-project-todo`](https://github.com/OptimisticGeek/dsh-project-todo)（★ 0） — 原文件 `LICENSE`
-- [`DrNetzach/astra-rendergrid`](https://github.com/DrNetzach/astra-rendergrid)（★ 1） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-25 14:08 UTC | 整点自动 | +22 | -0 | +22 | 2012 |
 | 2026-12-25 13:08 UTC | 整点自动 | +37 | -2 | +35 | 1990 |
 | 2026-12-25 12:08 UTC | 整点自动 | +16 | -2 | +14 | 1955 |
 | 2026-12-25 11:08 UTC | 整点自动 | +6 | -11 | -5 | 1941 |
@@ -91,7 +88,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 08:08 UTC | 整点自动 | +9 | -3 | +6 | 1930 |
 | 2026-12-25 07:08 UTC | 整点自动 | +8 | -0 | +8 | 1924 |
 | 2026-12-25 06:08 UTC | 整点自动 | +9 | -0 | +9 | 1916 |
-| 2026-12-25 05:08 UTC | 整点自动 | +10 | -1 | +9 | 1907 |
 <!-- MITNC-CHANGES:END -->
 
 ---
