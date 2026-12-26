@@ -37,34 +37,35 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 08:08 UTC** · 当前已核验采用仓库：**2116** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 09:08 UTC** · 当前已核验采用仓库：**2125** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 07:08 UTC → 2026-12-26 08:08 UTC）
+### 最近一轮变更（2026-12-26 08:08 UTC → 2026-12-26 09:08 UTC）
 
-- **新增采用：** +7 个
-- **撤换 / 移除：** -3 个
-- **净变化：** +4 个
+- **新增采用：** +9 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +9 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`RobertYang145635/framemark`](https://github.com/RobertYang145635/framemark)（★ 3）
-- [`Arisu00325/claude-astra-wallpapers`](https://github.com/Arisu00325/claude-astra-wallpapers)（★ 2）
-- [`aigogogo123/opd2515-ipados27-flasher`](https://github.com/aigogogo123/opd2515-ipados27-flasher)（★ 0）
-- [`BoBoQs/sweetspot-memory`](https://github.com/BoBoQs/sweetspot-memory)（★ 0）
-- [`pjh456/pjh-style-template`](https://github.com/pjh456/pjh-style-template)（★ 0）
-- [`elexstra/dsh-superagent`](https://github.com/elexstra/dsh-superagent)（★ 0）
-- [`qiyuanhuakai/dezirocanvas`](https://github.com/qiyuanhuakai/dezirocanvas)（★ 0）
+- [`ivanfioravanti/polyart-benchmark`](https://github.com/ivanfioravanti/polyart-benchmark)（★ 56）
+- [`Shimizu233/copilot-zh`](https://github.com/Shimizu233/copilot-zh)（★ 4）
+- [`ursa-minor-alkaid/Auxia`](https://github.com/ursa-minor-alkaid/Auxia)（★ 1）
+- [`wurenrumian/qunyou-pet`](https://github.com/wurenrumian/qunyou-pet)（★ 0）
+- [`Mikey214/UnityQueue`](https://github.com/Mikey214/UnityQueue)（★ 0）
+- [`henrymeihao/qq-mail-mcp`](https://github.com/henrymeihao/qq-mail-mcp)（★ 0）
+- [`oritong/UniversalConfigBrush`](https://github.com/oritong/UniversalConfigBrush)（★ 0）
+- [`dsdffgh/PrivacyFlip4Tasker`](https://github.com/dsdffgh/PrivacyFlip4Tasker)（★ 0）
+- [`yangsongrui/ban-back`](https://github.com/yangsongrui/ban-back)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`YayiMiko/nai5-prompt-director`](https://github.com/YayiMiko/nai5-prompt-director)（★ 0） — 原文件 `LICENSE`
-- [`stap1e/OpenSSSS4MI`](https://github.com/stap1e/OpenSSSS4MI)（★ 0） — 原文件 `LICENSE`
-- [`NoFires/victoria3-performance-improvement`](https://github.com/NoFires/victoria3-performance-improvement)（★ 4） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 09:08 UTC | 整点自动 | +9 | -0 | +9 | 2125 |
 | 2026-12-26 08:08 UTC | 整点自动 | +7 | -3 | +4 | 2116 |
 | 2026-12-26 07:08 UTC | 整点自动 | +13 | -0 | +13 | 2112 |
 | 2026-12-26 06:08 UTC | 整点自动 | +10 | -4 | +6 | 2099 |
@@ -74,7 +75,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 02:56 UTC | 整点自动 | +2 | -1 | +1 | 2078 |
 | 2026-12-26 02:08 UTC | 整点自动 | +1 | -1 | +0 | 2077 |
 | 2026-12-26 01:08 UTC | 整点自动 | +5 | -0 | +5 | 2077 |
-| 2026-12-26 00:08 UTC | 整点自动 | +1 | -2 | -1 | 2072 |
 <!-- MITNC-CHANGES:END -->
 
 ---
