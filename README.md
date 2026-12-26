@@ -37,31 +37,27 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 16:08 UTC** · 当前已核验采用仓库：**2173** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 16:17 UTC** · 当前已核验采用仓库：**2173** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 15:08 UTC → 2026-12-26 16:08 UTC）
+### 最近一轮变更（2026-12-26 16:08 UTC → 2026-12-26 16:17 UTC）
 
-- **新增采用：** +6 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +5 个
+- **新增采用：** +0 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +0 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`zeng6125-rgb/suixing`](https://github.com/zeng6125-rgb/suixing)（★ 3）
-- [`Across2005/Large-Culture-Model-An-adventure-after-2030`](https://github.com/Across2005/Large-Culture-Model-An-adventure-after-2030)（★ 0）
-- [`Jol3r/audacity-lrc-import`](https://github.com/Jol3r/audacity-lrc-import)（★ 0）
-- [`Zoybzo/paradesk`](https://github.com/Zoybzo/paradesk)（★ 0）
-- [`congcn666-ux/ReBug`](https://github.com/congcn666-ux/ReBug)（★ 0）
-- [`HSOS6Miyabi/CloudSync`](https://github.com/HSOS6Miyabi/CloudSync)（★ 0）
+本轮无新确认的采用仓库。
 
 #### 撤换 / 移除名单
 
-- [`wurenrumian/qunyou-pet`](https://github.com/wurenrumian/qunyou-pet)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 16:17 UTC | 整点自动 | +0 | -0 | +0 | 2173 |
 | 2026-12-26 16:08 UTC | 整点自动 | +6 | -1 | +5 | 2173 |
 | 2026-12-26 15:08 UTC | 整点自动 | +13 | -2 | +11 | 2168 |
 | 2026-12-26 14:08 UTC | 整点自动 | +6 | -2 | +4 | 2157 |
@@ -71,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 10:08 UTC | 整点自动 | +0 | -0 | +0 | 2133 |
 | 2026-12-26 09:45 UTC | 整点自动 | +8 | -0 | +8 | 2133 |
 | 2026-12-26 09:08 UTC | 整点自动 | +9 | -0 | +9 | 2125 |
-| 2026-12-26 08:08 UTC | 整点自动 | +7 | -3 | +4 | 2116 |
 <!-- MITNC-CHANGES:END -->
 
 ---
