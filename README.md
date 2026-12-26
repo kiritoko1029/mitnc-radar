@@ -37,31 +37,39 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 05:08 UTC** · 当前已核验采用仓库：**2093** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 06:08 UTC** · 当前已核验采用仓库：**2099** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 04:08 UTC → 2026-12-26 05:08 UTC）
+### 最近一轮变更（2026-12-26 05:08 UTC → 2026-12-26 06:08 UTC）
 
-- **新增采用：** +6 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +5 个
+- **新增采用：** +10 个
+- **撤换 / 移除：** -4 个
+- **净变化：** +6 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Coecho-Li/NE-Webplayer-Browser`](https://github.com/Coecho-Li/NE-Webplayer-Browser)（★ 0）
-- [`huanyun1387/BaiduJingdu`](https://github.com/huanyun1387/BaiduJingdu)（★ 0）
-- [`4fuu/style-ref-travel-journal`](https://github.com/4fuu/style-ref-travel-journal)（★ 0）
-- [`qiyuanhuakai/deziromenu`](https://github.com/qiyuanhuakai/deziromenu)（★ 0）
-- [`LeaWron/paseo-plugin-sync`](https://github.com/LeaWron/paseo-plugin-sync)（★ 0）
-- [`MuuuXin/nya-companion`](https://github.com/MuuuXin/nya-companion)（★ 0）
+- [`EpocheRan/DSHCortexCV`](https://github.com/EpocheRan/DSHCortexCV)（★ 2）
+- [`RSNongyao/WTU-lepao-research`](https://github.com/RSNongyao/WTU-lepao-research)（★ 2）
+- [`SmallRob/steam-ai-agent`](https://github.com/SmallRob/steam-ai-agent)（★ 0）
+- [`zoiyrxif/sentaurus-mesh-auditor`](https://github.com/zoiyrxif/sentaurus-mesh-auditor)（★ 0）
+- [`Kurt-95/dsh-account-balance`](https://github.com/Kurt-95/dsh-account-balance)（★ 0）
+- [`zoiyrxif/power-mosfet-live-handbook`](https://github.com/zoiyrxif/power-mosfet-live-handbook)（★ 0）
+- [`AleHeinesen/ypm-plugin-lingaiyuelx-enhanced`](https://github.com/AleHeinesen/ypm-plugin-lingaiyuelx-enhanced)（★ 0）
+- [`liufumingbaba/predixy-rs`](https://github.com/liufumingbaba/predixy-rs)（★ 0）
+- [`liufumingbaba/TrayS-RS`](https://github.com/liufumingbaba/TrayS-RS)（★ 0）
+- [`litany-lty/elidli-dog-comedy-3d`](https://github.com/litany-lty/elidli-dog-comedy-3d)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`zhangdong-cheku/999ROBOT`](https://github.com/zhangdong-cheku/999ROBOT)（★ 0） — 原文件 `LICENSE`
+- [`rurudo1/VR_RaycastMover_Demo`](https://github.com/rurudo1/VR_RaycastMover_Demo)（★ 0） — 原文件 `LICENSE`
+- [`rurudo1/Nier-Hacking-Game-by-Unity`](https://github.com/rurudo1/Nier-Hacking-Game-by-Unity)（★ 0） — 原文件 `LICENSE`
+- [`rurudo1/Bilibili-AI-bilingual-subtitle-Danmaku`](https://github.com/rurudo1/Bilibili-AI-bilingual-subtitle-Danmaku)（★ 2） — 原文件 `LICENSE`
+- [`ATRI-1-I/magpie-freecode-auth`](https://github.com/ATRI-1-I/magpie-freecode-auth)（★ 1） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 06:08 UTC | 整点自动 | +10 | -4 | +6 | 2099 |
 | 2026-12-26 05:08 UTC | 整点自动 | +6 | -1 | +5 | 2093 |
 | 2026-12-26 04:08 UTC | 整点自动 | +7 | -0 | +7 | 2088 |
 | 2026-12-26 03:08 UTC | 整点自动 | +3 | -0 | +3 | 2081 |
@@ -71,7 +79,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 00:08 UTC | 整点自动 | +1 | -2 | -1 | 2072 |
 | 2026-12-25 23:08 UTC | 整点自动 | +0 | -0 | +0 | 2073 |
 | 2026-12-25 22:46 UTC | 整点自动 | +2 | -0 | +2 | 2073 |
-| 2026-12-25 22:08 UTC | 整点自动 | +0 | -0 | +0 | 2071 |
 <!-- MITNC-CHANGES:END -->
 
 ---
