@@ -37,24 +37,17 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 09:45 UTC** · 当前已核验采用仓库：**2133** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 10:08 UTC** · 当前已核验采用仓库：**2133** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 09:08 UTC → 2026-12-26 09:45 UTC）
+### 最近一轮变更（2026-12-26 09:45 UTC → 2026-12-26 10:08 UTC）
 
-- **新增采用：** +8 个
+- **新增采用：** +0 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +8 个
+- **净变化：** +0 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Shimizu233/silverpalace-auto-next`](https://github.com/Shimizu233/silverpalace-auto-next)（★ 1）
-- [`xie1017588686-blip/goalos-mcp`](https://github.com/xie1017588686-blip/goalos-mcp)（★ 1）
-- [`Shimizu233/dsh-lmechrevo-next`](https://github.com/Shimizu233/dsh-lmechrevo-next)（★ 1）
-- [`Uiye4096/icost-cli`](https://github.com/Uiye4096/icost-cli)（★ 0）
-- [`oneshu/zwrt-g7615av5`](https://github.com/oneshu/zwrt-g7615av5)（★ 0）
-- [`Great-Grace/DDalGGak`](https://github.com/Great-Grace/DDalGGak)（★ 0）
-- [`shuli6b/RegionFree`](https://github.com/shuli6b/RegionFree)（★ 0）
-- [`ErrorCodeEverywhere/adaptive-ocr-lite`](https://github.com/ErrorCodeEverywhere/adaptive-ocr-lite)（★ 0）
+本轮无新确认的采用仓库。
 
 #### 撤换 / 移除名单
 
@@ -64,6 +57,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 10:08 UTC | 整点自动 | +0 | -0 | +0 | 2133 |
 | 2026-12-26 09:45 UTC | 整点自动 | +8 | -0 | +8 | 2133 |
 | 2026-12-26 09:08 UTC | 整点自动 | +9 | -0 | +9 | 2125 |
 | 2026-12-26 08:08 UTC | 整点自动 | +7 | -3 | +4 | 2116 |
@@ -73,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 04:08 UTC | 整点自动 | +7 | -0 | +7 | 2088 |
 | 2026-12-26 03:08 UTC | 整点自动 | +3 | -0 | +3 | 2081 |
 | 2026-12-26 02:56 UTC | 整点自动 | +2 | -1 | +1 | 2078 |
-| 2026-12-26 02:08 UTC | 整点自动 | +1 | -1 | +0 | 2077 |
 <!-- MITNC-CHANGES:END -->
 
 ---
