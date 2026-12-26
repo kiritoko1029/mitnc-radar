@@ -37,37 +37,33 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 11:08 UTC** · 当前已核验采用仓库：**2145** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 12:08 UTC** · 当前已核验采用仓库：**2151** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 10:08 UTC → 2026-12-26 11:08 UTC）
+### 最近一轮变更（2026-12-26 11:08 UTC → 2026-12-26 12:08 UTC）
 
-- **新增采用：** +12 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +12 个
+- **新增采用：** +7 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +6 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`SONiVERSE-STUDIO/SONiVERSE-RenderCore`](https://github.com/SONiVERSE-STUDIO/SONiVERSE-RenderCore)（★ 1）
-- [`vzt7/keystave`](https://github.com/vzt7/keystave)（★ 1）
-- [`no-peace/hoho-hub-rejoiner`](https://github.com/no-peace/hoho-hub-rejoiner)（★ 0）
-- [`Ora-Chen/seekdb-course-kb`](https://github.com/Ora-Chen/seekdb-course-kb)（★ 0）
-- [`Ora-Chen/acti-8-ai-partner-type-test`](https://github.com/Ora-Chen/acti-8-ai-partner-type-test)（★ 0）
-- [`accommodation528-max/startpoint-cn-ios-embedded`](https://github.com/accommodation528-max/startpoint-cn-ios-embedded)（★ 0）
-- [`accommodation528-max/wf-cdn-importer-iOS`](https://github.com/accommodation528-max/wf-cdn-importer-iOS)（★ 0）
-- [`xianshuoxinyu/tally-book`](https://github.com/xianshuoxinyu/tally-book)（★ 0）
-- [`deshark42/dsh-plugins`](https://github.com/deshark42/dsh-plugins)（★ 0）
-- [`XXGxiaoyu/arch-skills`](https://github.com/XXGxiaoyu/arch-skills)（★ 0）
-- [`hmchenq/MusicMotion`](https://github.com/hmchenq/MusicMotion)（★ 0）
-- [`Marty-G1tHub/agent-context-governance`](https://github.com/Marty-G1tHub/agent-context-governance)（★ 0）
+- [`wxh-91/hcq`](https://github.com/wxh-91/hcq)（★ 1）
+- [`Medo-bao/MedoMusic`](https://github.com/Medo-bao/MedoMusic)（★ 1）
+- [`SerLiunx-ctrl/jarvis`](https://github.com/SerLiunx-ctrl/jarvis)（★ 0）
+- [`YuuzukiHana/Seichi-Junrei`](https://github.com/YuuzukiHana/Seichi-Junrei)（★ 0）
+- [`vngnc3/hermes-bridge`](https://github.com/vngnc3/hermes-bridge)（★ 0）
+- [`drgtdrgtgsd/ghn-ui`](https://github.com/drgtdrgtgsd/ghn-ui)（★ 0）
+- [`Mxy-qm/dsh-memo`](https://github.com/Mxy-qm/dsh-memo)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`black-operative/Server-Plus-Plus`](https://github.com/black-operative/Server-Plus-Plus)（★ 0） — 原文件 `LICENSE.md`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 12:08 UTC | 整点自动 | +7 | -1 | +6 | 2151 |
 | 2026-12-26 11:08 UTC | 整点自动 | +12 | -0 | +12 | 2145 |
 | 2026-12-26 10:08 UTC | 整点自动 | +0 | -0 | +0 | 2133 |
 | 2026-12-26 09:45 UTC | 整点自动 | +8 | -0 | +8 | 2133 |
@@ -77,7 +73,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 06:08 UTC | 整点自动 | +10 | -4 | +6 | 2099 |
 | 2026-12-26 05:08 UTC | 整点自动 | +6 | -1 | +5 | 2093 |
 | 2026-12-26 04:08 UTC | 整点自动 | +7 | -0 | +7 | 2088 |
-| 2026-12-26 03:08 UTC | 整点自动 | +3 | -0 | +3 | 2081 |
 <!-- MITNC-CHANGES:END -->
 
 ---
