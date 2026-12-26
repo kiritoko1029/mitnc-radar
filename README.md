@@ -37,32 +37,40 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 14:08 UTC** · 当前已核验采用仓库：**2157** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 15:08 UTC** · 当前已核验采用仓库：**2168** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 13:08 UTC → 2026-12-26 14:08 UTC）
+### 最近一轮变更（2026-12-26 14:08 UTC → 2026-12-26 15:08 UTC）
 
-- **新增采用：** +6 个
+- **新增采用：** +13 个
 - **撤换 / 移除：** -2 个
-- **净变化：** +4 个
+- **净变化：** +11 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`ZackO2o/dsh-focusdeck`](https://github.com/ZackO2o/dsh-focusdeck)（★ 3）
-- [`Andy-Xie-1145/dsh-ask-open-questions`](https://github.com/Andy-Xie-1145/dsh-ask-open-questions)（★ 1）
-- [`1232RvE/kugou-netease-qq-music-decode`](https://github.com/1232RvE/kugou-netease-qq-music-decode)（★ 1）
-- [`Ck-epsilon/muran`](https://github.com/Ck-epsilon/muran)（★ 0）
-- [`tcsn-xy/wechat-linux-bot`](https://github.com/tcsn-xy/wechat-linux-bot)（★ 0）
-- [`huixionghexiyi/LidKeepAwake`](https://github.com/huixionghexiyi/LidKeepAwake)（★ 0）
+- [`DerekWangHUZ/PortPilot`](https://github.com/DerekWangHUZ/PortPilot)（★ 0）
+- [`GijsRommers/Phera`](https://github.com/GijsRommers/Phera)（★ 0）
+- [`waynegeng/xiaohongshu-web-enhancer`](https://github.com/waynegeng/xiaohongshu-web-enhancer)（★ 0）
+- [`Steve-Mr/alas-bot`](https://github.com/Steve-Mr/alas-bot)（★ 0）
+- [`Alimumu/next-steps-ui`](https://github.com/Alimumu/next-steps-ui)（★ 0）
+- [`Alimumu/dsh-plugin-next-steps-ui`](https://github.com/Alimumu/dsh-plugin-next-steps-ui)（★ 0）
+- [`ve3dy/flydigi-open-station`](https://github.com/ve3dy/flydigi-open-station)（★ 0）
+- [`LiuChen19960902/lightty`](https://github.com/LiuChen19960902/lightty)（★ 0）
+- [`sakishum/time-blocks`](https://github.com/sakishum/time-blocks)（★ 0）
+- [`arisubluearchive0630-source/TwinWheel-Hardware`](https://github.com/arisubluearchive0630-source/TwinWheel-Hardware)（★ 0）
+- [`ahmed-a-allam/ai-skills`](https://github.com/ahmed-a-allam/ai-skills)（★ 0）
+- [`snowc0617/SC-Viewer`](https://github.com/snowc0617/SC-Viewer)（★ 0）
+- [`fujiwaerio/dsh-smart-compact`](https://github.com/fujiwaerio/dsh-smart-compact)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`NozdormuCDN/zephrys`](https://github.com/NozdormuCDN/zephrys)（★ 0） — 原文件 `LICENSE`
-- [`yumiru11/neiro`](https://github.com/yumiru11/neiro)（★ 0） — 原文件 `LICENSE`
+- [`zxq2001/GrayplanetsDelight`](https://github.com/zxq2001/GrayplanetsDelight)（★ 4） — 原文件 `LICENSE`
+- [`RaruseReiji/stella-morse`](https://github.com/RaruseReiji/stella-morse)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 15:08 UTC | 整点自动 | +13 | -2 | +11 | 2168 |
 | 2026-12-26 14:08 UTC | 整点自动 | +6 | -2 | +4 | 2157 |
 | 2026-12-26 13:08 UTC | 整点自动 | +7 | -5 | +2 | 2153 |
 | 2026-12-26 12:08 UTC | 整点自动 | +7 | -1 | +6 | 2151 |
@@ -72,7 +80,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 09:08 UTC | 整点自动 | +9 | -0 | +9 | 2125 |
 | 2026-12-26 08:08 UTC | 整点自动 | +7 | -3 | +4 | 2116 |
 | 2026-12-26 07:08 UTC | 整点自动 | +13 | -0 | +13 | 2112 |
-| 2026-12-26 06:08 UTC | 整点自动 | +10 | -4 | +6 | 2099 |
 <!-- MITNC-CHANGES:END -->
 
 ---
