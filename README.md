@@ -37,32 +37,32 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 04:08 UTC** · 当前已核验采用仓库：**2088** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 05:08 UTC** · 当前已核验采用仓库：**2093** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 03:08 UTC → 2026-12-26 04:08 UTC）
+### 最近一轮变更（2026-12-26 04:08 UTC → 2026-12-26 05:08 UTC）
 
-- **新增采用：** +7 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +7 个
+- **新增采用：** +6 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +5 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`EricSongXinLe/personal-website`](https://github.com/EricSongXinLe/personal-website)（★ 2）
-- [`beamivalice/stq-codec`](https://github.com/beamivalice/stq-codec)（★ 2）
-- [`gkmG310/team-up`](https://github.com/gkmG310/team-up)（★ 1）
-- [`LordNoob404/poe2-floorwatch`](https://github.com/LordNoob404/poe2-floorwatch)（★ 0）
-- [`vv-get-ti/zhehe`](https://github.com/vv-get-ti/zhehe)（★ 0）
-- [`Nero-os/CreamBearDesktop`](https://github.com/Nero-os/CreamBearDesktop)（★ 0）
-- [`KR0817/lotus-pond-wallpaper`](https://github.com/KR0817/lotus-pond-wallpaper)（★ 0）
+- [`Coecho-Li/NE-Webplayer-Browser`](https://github.com/Coecho-Li/NE-Webplayer-Browser)（★ 0）
+- [`huanyun1387/BaiduJingdu`](https://github.com/huanyun1387/BaiduJingdu)（★ 0）
+- [`4fuu/style-ref-travel-journal`](https://github.com/4fuu/style-ref-travel-journal)（★ 0）
+- [`qiyuanhuakai/deziromenu`](https://github.com/qiyuanhuakai/deziromenu)（★ 0）
+- [`LeaWron/paseo-plugin-sync`](https://github.com/LeaWron/paseo-plugin-sync)（★ 0）
+- [`MuuuXin/nya-companion`](https://github.com/MuuuXin/nya-companion)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`zhangdong-cheku/999ROBOT`](https://github.com/zhangdong-cheku/999ROBOT)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 05:08 UTC | 整点自动 | +6 | -1 | +5 | 2093 |
 | 2026-12-26 04:08 UTC | 整点自动 | +7 | -0 | +7 | 2088 |
 | 2026-12-26 03:08 UTC | 整点自动 | +3 | -0 | +3 | 2081 |
 | 2026-12-26 02:56 UTC | 整点自动 | +2 | -1 | +1 | 2078 |
@@ -72,7 +72,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 23:08 UTC | 整点自动 | +0 | -0 | +0 | 2073 |
 | 2026-12-25 22:46 UTC | 整点自动 | +2 | -0 | +2 | 2073 |
 | 2026-12-25 22:08 UTC | 整点自动 | +0 | -0 | +0 | 2071 |
-| 2026-12-25 21:08 UTC | 整点自动 | +3 | -0 | +3 | 2071 |
 <!-- MITNC-CHANGES:END -->
 
 ---
