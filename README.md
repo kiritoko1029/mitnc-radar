@@ -37,38 +37,39 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 06:08 UTC** · 当前已核验采用仓库：**2099** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 07:08 UTC** · 当前已核验采用仓库：**2112** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 05:08 UTC → 2026-12-26 06:08 UTC）
+### 最近一轮变更（2026-12-26 06:08 UTC → 2026-12-26 07:08 UTC）
 
-- **新增采用：** +10 个
-- **撤换 / 移除：** -4 个
-- **净变化：** +6 个
+- **新增采用：** +13 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +13 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`EpocheRan/DSHCortexCV`](https://github.com/EpocheRan/DSHCortexCV)（★ 2）
-- [`RSNongyao/WTU-lepao-research`](https://github.com/RSNongyao/WTU-lepao-research)（★ 2）
-- [`SmallRob/steam-ai-agent`](https://github.com/SmallRob/steam-ai-agent)（★ 0）
-- [`zoiyrxif/sentaurus-mesh-auditor`](https://github.com/zoiyrxif/sentaurus-mesh-auditor)（★ 0）
-- [`Kurt-95/dsh-account-balance`](https://github.com/Kurt-95/dsh-account-balance)（★ 0）
-- [`zoiyrxif/power-mosfet-live-handbook`](https://github.com/zoiyrxif/power-mosfet-live-handbook)（★ 0）
-- [`AleHeinesen/ypm-plugin-lingaiyuelx-enhanced`](https://github.com/AleHeinesen/ypm-plugin-lingaiyuelx-enhanced)（★ 0）
-- [`liufumingbaba/predixy-rs`](https://github.com/liufumingbaba/predixy-rs)（★ 0）
-- [`liufumingbaba/TrayS-RS`](https://github.com/liufumingbaba/TrayS-RS)（★ 0）
-- [`litany-lty/elidli-dog-comedy-3d`](https://github.com/litany-lty/elidli-dog-comedy-3d)（★ 0）
+- [`lindos-ohdev/onionnote`](https://github.com/lindos-ohdev/onionnote)（★ 8）
+- [`SmallRob/steam-badge-atlas`](https://github.com/SmallRob/steam-badge-atlas)（★ 0）
+- [`esch30636/ShennongLeicaMomentLSP`](https://github.com/esch30636/ShennongLeicaMomentLSP)（★ 0）
+- [`lihao20110/markbrew`](https://github.com/lihao20110/markbrew)（★ 0）
+- [`animeboi7249-a11y/qia-topology-memory`](https://github.com/animeboi7249-a11y/qia-topology-memory)（★ 0）
+- [`esch30636/ShennongAeroPulse`](https://github.com/esch30636/ShennongAeroPulse)（★ 0）
+- [`vyaykumar/T2-TimeTable-Generator`](https://github.com/vyaykumar/T2-TimeTable-Generator)（★ 0）
+- [`BAIS1C/N0TATION`](https://github.com/BAIS1C/N0TATION)（★ 0）
+- [`SmallRob/steam-social-nexus`](https://github.com/SmallRob/steam-social-nexus)（★ 0）
+- [`aybr1/AI-Universal-controller-for-esp32P4`](https://github.com/aybr1/AI-Universal-controller-for-esp32P4)（★ 0）
+- [`Shimizu233/nachoneko-wallpaper`](https://github.com/Shimizu233/nachoneko-wallpaper)（★ 0）
+- [`ArkTsing/dsh-ai-receipt`](https://github.com/ArkTsing/dsh-ai-receipt)（★ 0）
+- [`wingera/xyzw-new`](https://github.com/wingera/xyzw-new)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`rurudo1/VR_RaycastMover_Demo`](https://github.com/rurudo1/VR_RaycastMover_Demo)（★ 0） — 原文件 `LICENSE`
-- [`rurudo1/Nier-Hacking-Game-by-Unity`](https://github.com/rurudo1/Nier-Hacking-Game-by-Unity)（★ 0） — 原文件 `LICENSE`
-- [`rurudo1/Bilibili-AI-bilingual-subtitle-Danmaku`](https://github.com/rurudo1/Bilibili-AI-bilingual-subtitle-Danmaku)（★ 2） — 原文件 `LICENSE`
-- [`ATRI-1-I/magpie-freecode-auth`](https://github.com/ATRI-1-I/magpie-freecode-auth)（★ 1） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 07:08 UTC | 整点自动 | +13 | -0 | +13 | 2112 |
 | 2026-12-26 06:08 UTC | 整点自动 | +10 | -4 | +6 | 2099 |
 | 2026-12-26 05:08 UTC | 整点自动 | +6 | -1 | +5 | 2093 |
 | 2026-12-26 04:08 UTC | 整点自动 | +7 | -0 | +7 | 2088 |
@@ -78,7 +79,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 01:08 UTC | 整点自动 | +5 | -0 | +5 | 2077 |
 | 2026-12-26 00:08 UTC | 整点自动 | +1 | -2 | -1 | 2072 |
 | 2026-12-25 23:08 UTC | 整点自动 | +0 | -0 | +0 | 2073 |
-| 2026-12-25 22:46 UTC | 整点自动 | +2 | -0 | +2 | 2073 |
 <!-- MITNC-CHANGES:END -->
 
 ---
