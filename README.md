@@ -37,36 +37,33 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 13:08 UTC** · 当前已核验采用仓库：**2153** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 14:08 UTC** · 当前已核验采用仓库：**2157** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 12:08 UTC → 2026-12-26 13:08 UTC）
+### 最近一轮变更（2026-12-26 13:08 UTC → 2026-12-26 14:08 UTC）
 
-- **新增采用：** +7 个
-- **撤换 / 移除：** -5 个
-- **净变化：** +2 个
+- **新增采用：** +6 个
+- **撤换 / 移除：** -2 个
+- **净变化：** +4 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`kuraUsersluu/random-walks-and-dimension`](https://github.com/kuraUsersluu/random-walks-and-dimension)（★ 0）
-- [`mrcertis/mrcertis-stack`](https://github.com/mrcertis/mrcertis-stack)（★ 0）
-- [`ttianeo/deepanimate`](https://github.com/ttianeo/deepanimate)（★ 0）
-- [`ttianeo/laya-gomoku`](https://github.com/ttianeo/laya-gomoku)（★ 0）
-- [`Mxy-qm/dsh-schedule-no-agent`](https://github.com/Mxy-qm/dsh-schedule-no-agent)（★ 0）
-- [`dictator9192/TimerRoot`](https://github.com/dictator9192/TimerRoot)（★ 0）
-- [`dawnlarsson/k1-max`](https://github.com/dawnlarsson/k1-max)（★ 0）
+- [`ZackO2o/dsh-focusdeck`](https://github.com/ZackO2o/dsh-focusdeck)（★ 3）
+- [`Andy-Xie-1145/dsh-ask-open-questions`](https://github.com/Andy-Xie-1145/dsh-ask-open-questions)（★ 1）
+- [`1232RvE/kugou-netease-qq-music-decode`](https://github.com/1232RvE/kugou-netease-qq-music-decode)（★ 1）
+- [`Ck-epsilon/muran`](https://github.com/Ck-epsilon/muran)（★ 0）
+- [`tcsn-xy/wechat-linux-bot`](https://github.com/tcsn-xy/wechat-linux-bot)（★ 0）
+- [`huixionghexiyi/LidKeepAwake`](https://github.com/huixionghexiyi/LidKeepAwake)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`kino-koki/TS2SC`](https://github.com/kino-koki/TS2SC)（★ 0） — 原文件 `LICENSE`
-- [`Seameee/vps_calc`](https://github.com/Seameee/vps_calc)（★ 1） — 原文件 `LICENSE`
-- [`kino-koki/MiniCPM5-1B-TS2SC`](https://github.com/kino-koki/MiniCPM5-1B-TS2SC)（★ 0） — 原文件 `LICENSE`
-- [`kino-koki/qinai-knowledge-2026`](https://github.com/kino-koki/qinai-knowledge-2026)（★ 0） — 原文件 `LICENSE`
-- [`Carrieraircraft/FOC-Studio`](https://github.com/Carrieraircraft/FOC-Studio)（★ 0） — 原文件 `LICENSE`
+- [`NozdormuCDN/zephrys`](https://github.com/NozdormuCDN/zephrys)（★ 0） — 原文件 `LICENSE`
+- [`yumiru11/neiro`](https://github.com/yumiru11/neiro)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 14:08 UTC | 整点自动 | +6 | -2 | +4 | 2157 |
 | 2026-12-26 13:08 UTC | 整点自动 | +7 | -5 | +2 | 2153 |
 | 2026-12-26 12:08 UTC | 整点自动 | +7 | -1 | +6 | 2151 |
 | 2026-12-26 11:08 UTC | 整点自动 | +12 | -0 | +12 | 2145 |
@@ -76,7 +73,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 08:08 UTC | 整点自动 | +7 | -3 | +4 | 2116 |
 | 2026-12-26 07:08 UTC | 整点自动 | +13 | -0 | +13 | 2112 |
 | 2026-12-26 06:08 UTC | 整点自动 | +10 | -4 | +6 | 2099 |
-| 2026-12-26 05:08 UTC | 整点自动 | +6 | -1 | +5 | 2093 |
 <!-- MITNC-CHANGES:END -->
 
 ---
