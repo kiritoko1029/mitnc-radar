@@ -37,17 +37,28 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 10:08 UTC** · 当前已核验采用仓库：**2133** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 11:08 UTC** · 当前已核验采用仓库：**2145** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 09:45 UTC → 2026-12-26 10:08 UTC）
+### 最近一轮变更（2026-12-26 10:08 UTC → 2026-12-26 11:08 UTC）
 
-- **新增采用：** +0 个
+- **新增采用：** +12 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +0 个
+- **净变化：** +12 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`SONiVERSE-STUDIO/SONiVERSE-RenderCore`](https://github.com/SONiVERSE-STUDIO/SONiVERSE-RenderCore)（★ 1）
+- [`vzt7/keystave`](https://github.com/vzt7/keystave)（★ 1）
+- [`no-peace/hoho-hub-rejoiner`](https://github.com/no-peace/hoho-hub-rejoiner)（★ 0）
+- [`Ora-Chen/seekdb-course-kb`](https://github.com/Ora-Chen/seekdb-course-kb)（★ 0）
+- [`Ora-Chen/acti-8-ai-partner-type-test`](https://github.com/Ora-Chen/acti-8-ai-partner-type-test)（★ 0）
+- [`accommodation528-max/startpoint-cn-ios-embedded`](https://github.com/accommodation528-max/startpoint-cn-ios-embedded)（★ 0）
+- [`accommodation528-max/wf-cdn-importer-iOS`](https://github.com/accommodation528-max/wf-cdn-importer-iOS)（★ 0）
+- [`xianshuoxinyu/tally-book`](https://github.com/xianshuoxinyu/tally-book)（★ 0）
+- [`deshark42/dsh-plugins`](https://github.com/deshark42/dsh-plugins)（★ 0）
+- [`XXGxiaoyu/arch-skills`](https://github.com/XXGxiaoyu/arch-skills)（★ 0）
+- [`hmchenq/MusicMotion`](https://github.com/hmchenq/MusicMotion)（★ 0）
+- [`Marty-G1tHub/agent-context-governance`](https://github.com/Marty-G1tHub/agent-context-governance)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -57,6 +68,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 11:08 UTC | 整点自动 | +12 | -0 | +12 | 2145 |
 | 2026-12-26 10:08 UTC | 整点自动 | +0 | -0 | +0 | 2133 |
 | 2026-12-26 09:45 UTC | 整点自动 | +8 | -0 | +8 | 2133 |
 | 2026-12-26 09:08 UTC | 整点自动 | +9 | -0 | +9 | 2125 |
@@ -66,7 +78,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 05:08 UTC | 整点自动 | +6 | -1 | +5 | 2093 |
 | 2026-12-26 04:08 UTC | 整点自动 | +7 | -0 | +7 | 2088 |
 | 2026-12-26 03:08 UTC | 整点自动 | +3 | -0 | +3 | 2081 |
-| 2026-12-26 02:56 UTC | 整点自动 | +2 | -1 | +1 | 2078 |
 <!-- MITNC-CHANGES:END -->
 
 ---
