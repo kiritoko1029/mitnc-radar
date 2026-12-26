@@ -37,27 +37,28 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 21:08 UTC** · 当前已核验采用仓库：**2199** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 22:08 UTC** · 当前已核验采用仓库：**2201** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 20:48 UTC → 2026-12-26 21:08 UTC）
+### 最近一轮变更（2026-12-26 21:08 UTC → 2026-12-26 22:08 UTC）
 
 - **新增采用：** +2 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +1 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +2 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`SabetAbderrahmane/AestheticAI`](https://github.com/SabetAbderrahmane/AestheticAI)（★ 0）
-- [`qiuobia/ModDeck`](https://github.com/qiuobia/ModDeck)（★ 0）
+- [`flyingludens/deslop-mcp`](https://github.com/flyingludens/deslop-mcp)（★ 0）
+- [`whatsmyfuture/OhMyBinary`](https://github.com/whatsmyfuture/OhMyBinary)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`Symbolia-Assurance/hybrid-cls-v2`](https://github.com/Symbolia-Assurance/hybrid-cls-v2)（★ 1029） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 22:08 UTC | 整点自动 | +2 | -0 | +2 | 2201 |
 | 2026-12-26 21:08 UTC | 整点自动 | +2 | -1 | +1 | 2199 |
 | 2026-12-26 20:48 UTC | 整点自动 | +1 | -0 | +1 | 2198 |
 | 2026-12-26 20:08 UTC | 整点自动 | +3 | -0 | +3 | 2197 |
@@ -67,7 +68,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 16:17 UTC | 整点自动 | +0 | -0 | +0 | 2173 |
 | 2026-12-26 16:08 UTC | 整点自动 | +6 | -1 | +5 | 2173 |
 | 2026-12-26 15:08 UTC | 整点自动 | +13 | -2 | +11 | 2168 |
-| 2026-12-26 14:08 UTC | 整点自动 | +6 | -2 | +4 | 2157 |
 <!-- MITNC-CHANGES:END -->
 
 ---
