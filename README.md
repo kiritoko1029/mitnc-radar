@@ -37,26 +37,28 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 02:08 UTC** · 当前已核验采用仓库：**2077** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 02:56 UTC** · 当前已核验采用仓库：**2078** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 01:08 UTC → 2026-12-26 02:08 UTC）
+### 最近一轮变更（2026-12-26 02:08 UTC → 2026-12-26 02:56 UTC）
 
-- **新增采用：** +1 个
+- **新增采用：** +2 个
 - **撤换 / 移除：** -1 个
-- **净变化：** +0 个
+- **净变化：** +1 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`shabi640/smarttally`](https://github.com/shabi640/smarttally)（★ 0）
+- [`AgenHub/adapters`](https://github.com/AgenHub/adapters)（★ 0）
+- [`jimmypury/dsh-reasoning-effort-autodetect`](https://github.com/jimmypury/dsh-reasoning-effort-autodetect)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`xejxivtelr9633/AramMayhem-Pilot`](https://github.com/xejxivtelr9633/AramMayhem-Pilot)（★ 0） — 原文件 `LICENSE`
+- [`zhangdai-star2945/hello-world`](https://github.com/zhangdai-star2945/hello-world)（★ 1） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 02:56 UTC | 整点自动 | +2 | -1 | +1 | 2078 |
 | 2026-12-26 02:08 UTC | 整点自动 | +1 | -1 | +0 | 2077 |
 | 2026-12-26 01:08 UTC | 整点自动 | +5 | -0 | +5 | 2077 |
 | 2026-12-26 00:08 UTC | 整点自动 | +1 | -2 | -1 | 2072 |
@@ -66,7 +68,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 21:08 UTC | 整点自动 | +3 | -0 | +3 | 2071 |
 | 2026-12-25 20:08 UTC | 整点自动 | +6 | -3 | +3 | 2068 |
 | 2026-12-25 19:08 UTC | 整点自动 | +8 | -1 | +7 | 2065 |
-| 2026-12-25 18:08 UTC | 整点自动 | +3 | -0 | +3 | 2058 |
 <!-- MITNC-CHANGES:END -->
 
 ---
