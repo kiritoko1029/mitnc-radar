@@ -37,19 +37,17 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 20:08 UTC** · 当前已核验采用仓库：**2197** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 20:48 UTC** · 当前已核验采用仓库：**2198** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 19:08 UTC → 2026-12-26 20:08 UTC）
+### 最近一轮变更（2026-12-26 20:08 UTC → 2026-12-26 20:48 UTC）
 
-- **新增采用：** +3 个
+- **新增采用：** +1 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +3 个
+- **净变化：** +1 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`ChingningLam/bili-tracklist`](https://github.com/ChingningLam/bili-tracklist)（★ 0）
-- [`vnaeumann/write-better`](https://github.com/vnaeumann/write-better)（★ 0）
-- [`ZYHUO/RattleX`](https://github.com/ZYHUO/RattleX)（★ 0）
+- [`neron82/bloodpi`](https://github.com/neron82/bloodpi)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -59,6 +57,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 20:48 UTC | 整点自动 | +1 | -0 | +1 | 2198 |
 | 2026-12-26 20:08 UTC | 整点自动 | +3 | -0 | +3 | 2197 |
 | 2026-12-26 19:08 UTC | 整点自动 | +8 | -0 | +8 | 2194 |
 | 2026-12-26 18:09 UTC | 整点自动 | +6 | -0 | +6 | 2186 |
@@ -68,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 15:08 UTC | 整点自动 | +13 | -2 | +11 | 2168 |
 | 2026-12-26 14:08 UTC | 整点自动 | +6 | -2 | +4 | 2157 |
 | 2026-12-26 13:08 UTC | 整点自动 | +7 | -5 | +2 | 2153 |
-| 2026-12-26 12:08 UTC | 整点自动 | +7 | -1 | +6 | 2151 |
 <!-- MITNC-CHANGES:END -->
 
 ---
