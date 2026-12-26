@@ -37,19 +37,23 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 03:08 UTC** · 当前已核验采用仓库：**2081** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 04:08 UTC** · 当前已核验采用仓库：**2088** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 02:56 UTC → 2026-12-26 03:08 UTC）
+### 最近一轮变更（2026-12-26 03:08 UTC → 2026-12-26 04:08 UTC）
 
-- **新增采用：** +3 个
+- **新增采用：** +7 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +3 个
+- **净变化：** +7 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`SYSTEM-RAM-OP/LuckyBlockTACZ`](https://github.com/SYSTEM-RAM-OP/LuckyBlockTACZ)（★ 1）
-- [`111jc/Dot-Project-Command`](https://github.com/111jc/Dot-Project-Command)（★ 0）
-- [`WRJ7391117/SiaLog`](https://github.com/WRJ7391117/SiaLog)（★ 0）
+- [`EricSongXinLe/personal-website`](https://github.com/EricSongXinLe/personal-website)（★ 2）
+- [`beamivalice/stq-codec`](https://github.com/beamivalice/stq-codec)（★ 2）
+- [`gkmG310/team-up`](https://github.com/gkmG310/team-up)（★ 1）
+- [`LordNoob404/poe2-floorwatch`](https://github.com/LordNoob404/poe2-floorwatch)（★ 0）
+- [`vv-get-ti/zhehe`](https://github.com/vv-get-ti/zhehe)（★ 0）
+- [`Nero-os/CreamBearDesktop`](https://github.com/Nero-os/CreamBearDesktop)（★ 0）
+- [`KR0817/lotus-pond-wallpaper`](https://github.com/KR0817/lotus-pond-wallpaper)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -59,6 +63,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 04:08 UTC | 整点自动 | +7 | -0 | +7 | 2088 |
 | 2026-12-26 03:08 UTC | 整点自动 | +3 | -0 | +3 | 2081 |
 | 2026-12-26 02:56 UTC | 整点自动 | +2 | -1 | +1 | 2078 |
 | 2026-12-26 02:08 UTC | 整点自动 | +1 | -1 | +0 | 2077 |
@@ -68,7 +73,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 22:46 UTC | 整点自动 | +2 | -0 | +2 | 2073 |
 | 2026-12-25 22:08 UTC | 整点自动 | +0 | -0 | +0 | 2071 |
 | 2026-12-25 21:08 UTC | 整点自动 | +3 | -0 | +3 | 2071 |
-| 2026-12-25 20:08 UTC | 整点自动 | +6 | -3 | +3 | 2068 |
 <!-- MITNC-CHANGES:END -->
 
 ---
