@@ -37,38 +37,35 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 07:08 UTC** · 当前已核验采用仓库：**2112** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 08:08 UTC** · 当前已核验采用仓库：**2116** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 06:08 UTC → 2026-12-26 07:08 UTC）
+### 最近一轮变更（2026-12-26 07:08 UTC → 2026-12-26 08:08 UTC）
 
-- **新增采用：** +13 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +13 个
+- **新增采用：** +7 个
+- **撤换 / 移除：** -3 个
+- **净变化：** +4 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`lindos-ohdev/onionnote`](https://github.com/lindos-ohdev/onionnote)（★ 8）
-- [`SmallRob/steam-badge-atlas`](https://github.com/SmallRob/steam-badge-atlas)（★ 0）
-- [`esch30636/ShennongLeicaMomentLSP`](https://github.com/esch30636/ShennongLeicaMomentLSP)（★ 0）
-- [`lihao20110/markbrew`](https://github.com/lihao20110/markbrew)（★ 0）
-- [`animeboi7249-a11y/qia-topology-memory`](https://github.com/animeboi7249-a11y/qia-topology-memory)（★ 0）
-- [`esch30636/ShennongAeroPulse`](https://github.com/esch30636/ShennongAeroPulse)（★ 0）
-- [`vyaykumar/T2-TimeTable-Generator`](https://github.com/vyaykumar/T2-TimeTable-Generator)（★ 0）
-- [`BAIS1C/N0TATION`](https://github.com/BAIS1C/N0TATION)（★ 0）
-- [`SmallRob/steam-social-nexus`](https://github.com/SmallRob/steam-social-nexus)（★ 0）
-- [`aybr1/AI-Universal-controller-for-esp32P4`](https://github.com/aybr1/AI-Universal-controller-for-esp32P4)（★ 0）
-- [`Shimizu233/nachoneko-wallpaper`](https://github.com/Shimizu233/nachoneko-wallpaper)（★ 0）
-- [`ArkTsing/dsh-ai-receipt`](https://github.com/ArkTsing/dsh-ai-receipt)（★ 0）
-- [`wingera/xyzw-new`](https://github.com/wingera/xyzw-new)（★ 0）
+- [`RobertYang145635/framemark`](https://github.com/RobertYang145635/framemark)（★ 3）
+- [`Arisu00325/claude-astra-wallpapers`](https://github.com/Arisu00325/claude-astra-wallpapers)（★ 2）
+- [`aigogogo123/opd2515-ipados27-flasher`](https://github.com/aigogogo123/opd2515-ipados27-flasher)（★ 0）
+- [`BoBoQs/sweetspot-memory`](https://github.com/BoBoQs/sweetspot-memory)（★ 0）
+- [`pjh456/pjh-style-template`](https://github.com/pjh456/pjh-style-template)（★ 0）
+- [`elexstra/dsh-superagent`](https://github.com/elexstra/dsh-superagent)（★ 0）
+- [`qiyuanhuakai/dezirocanvas`](https://github.com/qiyuanhuakai/dezirocanvas)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`YayiMiko/nai5-prompt-director`](https://github.com/YayiMiko/nai5-prompt-director)（★ 0） — 原文件 `LICENSE`
+- [`stap1e/OpenSSSS4MI`](https://github.com/stap1e/OpenSSSS4MI)（★ 0） — 原文件 `LICENSE`
+- [`NoFires/victoria3-performance-improvement`](https://github.com/NoFires/victoria3-performance-improvement)（★ 4） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 08:08 UTC | 整点自动 | +7 | -3 | +4 | 2116 |
 | 2026-12-26 07:08 UTC | 整点自动 | +13 | -0 | +13 | 2112 |
 | 2026-12-26 06:08 UTC | 整点自动 | +10 | -4 | +6 | 2099 |
 | 2026-12-26 05:08 UTC | 整点自动 | +6 | -1 | +5 | 2093 |
@@ -78,7 +75,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 02:08 UTC | 整点自动 | +1 | -1 | +0 | 2077 |
 | 2026-12-26 01:08 UTC | 整点自动 | +5 | -0 | +5 | 2077 |
 | 2026-12-26 00:08 UTC | 整点自动 | +1 | -2 | -1 | 2072 |
-| 2026-12-25 23:08 UTC | 整点自动 | +0 | -0 | +0 | 2073 |
 <!-- MITNC-CHANGES:END -->
 
 ---
