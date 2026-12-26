@@ -37,26 +37,34 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 16:17 UTC** · 当前已核验采用仓库：**2173** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 17:08 UTC** · 当前已核验采用仓库：**2180** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 16:08 UTC → 2026-12-26 16:17 UTC）
+### 最近一轮变更（2026-12-26 16:17 UTC → 2026-12-26 17:08 UTC）
 
-- **新增采用：** +0 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +0 个
+- **新增采用：** +8 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +7 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`Thanafox/FoxOn`](https://github.com/Thanafox/FoxOn)（★ 0）
+- [`JamAnNa/codex-cloud-dot`](https://github.com/JamAnNa/codex-cloud-dot)（★ 0）
+- [`strugglerx/wkhtmltopdf-rust`](https://github.com/strugglerx/wkhtmltopdf-rust)（★ 0）
+- [`HomoLand/RedTeaBill`](https://github.com/HomoLand/RedTeaBill)（★ 0）
+- [`Chengeeker/hexo-cache-refresh`](https://github.com/Chengeeker/hexo-cache-refresh)（★ 0）
+- [`Chengeeker/hexo-game-ratings`](https://github.com/Chengeeker/hexo-game-ratings)（★ 0）
+- [`Chengeeker/Hexo-Butterfly-Glass`](https://github.com/Chengeeker/Hexo-Butterfly-Glass)（★ 0）
+- [`blackkcold/barfold`](https://github.com/blackkcold/barfold)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`zoiyrxif/sentaurus-mesh-auditor`](https://github.com/zoiyrxif/sentaurus-mesh-auditor)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 17:08 UTC | 整点自动 | +8 | -1 | +7 | 2180 |
 | 2026-12-26 16:17 UTC | 整点自动 | +0 | -0 | +0 | 2173 |
 | 2026-12-26 16:08 UTC | 整点自动 | +6 | -1 | +5 | 2173 |
 | 2026-12-26 15:08 UTC | 整点自动 | +13 | -2 | +11 | 2168 |
@@ -66,7 +74,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 11:08 UTC | 整点自动 | +12 | -0 | +12 | 2145 |
 | 2026-12-26 10:08 UTC | 整点自动 | +0 | -0 | +0 | 2133 |
 | 2026-12-26 09:45 UTC | 整点自动 | +8 | -0 | +8 | 2133 |
-| 2026-12-26 09:08 UTC | 整点自动 | +9 | -0 | +9 | 2125 |
 <!-- MITNC-CHANGES:END -->
 
 ---
