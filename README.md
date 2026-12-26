@@ -37,26 +37,28 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-25 23:08 UTC** · 当前已核验采用仓库：**2073** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 00:08 UTC** · 当前已核验采用仓库：**2072** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-25 22:46 UTC → 2026-12-25 23:08 UTC）
+### 最近一轮变更（2026-12-25 23:08 UTC → 2026-12-26 00:08 UTC）
 
-- **新增采用：** +0 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +0 个
+- **新增采用：** +1 个
+- **撤换 / 移除：** -2 个
+- **净变化：** -1 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`FujoJTOP/FujoJTOP.github.io`](https://github.com/FujoJTOP/FujoJTOP.github.io)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`V-and-Bruno/vb-harness-for-agentic-building`](https://github.com/V-and-Bruno/vb-harness-for-agentic-building)（★ 25） — 原文件 `LICENSE`
+- [`Yousj-cc/yousj-agent`](https://github.com/Yousj-cc/yousj-agent)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 00:08 UTC | 整点自动 | +1 | -2 | -1 | 2072 |
 | 2026-12-25 23:08 UTC | 整点自动 | +0 | -0 | +0 | 2073 |
 | 2026-12-25 22:46 UTC | 整点自动 | +2 | -0 | +2 | 2073 |
 | 2026-12-25 22:08 UTC | 整点自动 | +0 | -0 | +0 | 2071 |
@@ -66,7 +68,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-25 18:08 UTC | 整点自动 | +3 | -0 | +3 | 2058 |
 | 2026-12-25 17:40 UTC | 整点自动 | +8 | -0 | +8 | 2055 |
 | 2026-12-25 17:08 UTC | 整点自动 | +5 | -4 | +1 | 2047 |
-| 2026-12-25 16:08 UTC | 整点自动 | +20 | -5 | +15 | 2046 |
 <!-- MITNC-CHANGES:END -->
 
 ---
