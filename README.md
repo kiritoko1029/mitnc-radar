@@ -37,32 +37,37 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 12:08 UTC** · 当前已核验采用仓库：**2151** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 13:08 UTC** · 当前已核验采用仓库：**2153** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 11:08 UTC → 2026-12-26 12:08 UTC）
+### 最近一轮变更（2026-12-26 12:08 UTC → 2026-12-26 13:08 UTC）
 
 - **新增采用：** +7 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +6 个
+- **撤换 / 移除：** -5 个
+- **净变化：** +2 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`wxh-91/hcq`](https://github.com/wxh-91/hcq)（★ 1）
-- [`Medo-bao/MedoMusic`](https://github.com/Medo-bao/MedoMusic)（★ 1）
-- [`SerLiunx-ctrl/jarvis`](https://github.com/SerLiunx-ctrl/jarvis)（★ 0）
-- [`YuuzukiHana/Seichi-Junrei`](https://github.com/YuuzukiHana/Seichi-Junrei)（★ 0）
-- [`vngnc3/hermes-bridge`](https://github.com/vngnc3/hermes-bridge)（★ 0）
-- [`drgtdrgtgsd/ghn-ui`](https://github.com/drgtdrgtgsd/ghn-ui)（★ 0）
-- [`Mxy-qm/dsh-memo`](https://github.com/Mxy-qm/dsh-memo)（★ 0）
+- [`kuraUsersluu/random-walks-and-dimension`](https://github.com/kuraUsersluu/random-walks-and-dimension)（★ 0）
+- [`mrcertis/mrcertis-stack`](https://github.com/mrcertis/mrcertis-stack)（★ 0）
+- [`ttianeo/deepanimate`](https://github.com/ttianeo/deepanimate)（★ 0）
+- [`ttianeo/laya-gomoku`](https://github.com/ttianeo/laya-gomoku)（★ 0）
+- [`Mxy-qm/dsh-schedule-no-agent`](https://github.com/Mxy-qm/dsh-schedule-no-agent)（★ 0）
+- [`dictator9192/TimerRoot`](https://github.com/dictator9192/TimerRoot)（★ 0）
+- [`dawnlarsson/k1-max`](https://github.com/dawnlarsson/k1-max)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`black-operative/Server-Plus-Plus`](https://github.com/black-operative/Server-Plus-Plus)（★ 0） — 原文件 `LICENSE.md`
+- [`kino-koki/TS2SC`](https://github.com/kino-koki/TS2SC)（★ 0） — 原文件 `LICENSE`
+- [`Seameee/vps_calc`](https://github.com/Seameee/vps_calc)（★ 1） — 原文件 `LICENSE`
+- [`kino-koki/MiniCPM5-1B-TS2SC`](https://github.com/kino-koki/MiniCPM5-1B-TS2SC)（★ 0） — 原文件 `LICENSE`
+- [`kino-koki/qinai-knowledge-2026`](https://github.com/kino-koki/qinai-knowledge-2026)（★ 0） — 原文件 `LICENSE`
+- [`Carrieraircraft/FOC-Studio`](https://github.com/Carrieraircraft/FOC-Studio)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 13:08 UTC | 整点自动 | +7 | -5 | +2 | 2153 |
 | 2026-12-26 12:08 UTC | 整点自动 | +7 | -1 | +6 | 2151 |
 | 2026-12-26 11:08 UTC | 整点自动 | +12 | -0 | +12 | 2145 |
 | 2026-12-26 10:08 UTC | 整点自动 | +0 | -0 | +0 | 2133 |
@@ -72,7 +77,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 07:08 UTC | 整点自动 | +13 | -0 | +13 | 2112 |
 | 2026-12-26 06:08 UTC | 整点自动 | +10 | -4 | +6 | 2099 |
 | 2026-12-26 05:08 UTC | 整点自动 | +6 | -1 | +5 | 2093 |
-| 2026-12-26 04:08 UTC | 整点自动 | +7 | -0 | +7 | 2088 |
 <!-- MITNC-CHANGES:END -->
 
 ---
