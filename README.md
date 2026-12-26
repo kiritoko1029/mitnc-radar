@@ -37,33 +37,32 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 17:08 UTC** · 当前已核验采用仓库：**2180** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 18:09 UTC** · 当前已核验采用仓库：**2186** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 16:17 UTC → 2026-12-26 17:08 UTC）
+### 最近一轮变更（2026-12-26 17:08 UTC → 2026-12-26 18:09 UTC）
 
-- **新增采用：** +8 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +7 个
+- **新增采用：** +6 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +6 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Thanafox/FoxOn`](https://github.com/Thanafox/FoxOn)（★ 0）
-- [`JamAnNa/codex-cloud-dot`](https://github.com/JamAnNa/codex-cloud-dot)（★ 0）
-- [`strugglerx/wkhtmltopdf-rust`](https://github.com/strugglerx/wkhtmltopdf-rust)（★ 0）
-- [`HomoLand/RedTeaBill`](https://github.com/HomoLand/RedTeaBill)（★ 0）
-- [`Chengeeker/hexo-cache-refresh`](https://github.com/Chengeeker/hexo-cache-refresh)（★ 0）
-- [`Chengeeker/hexo-game-ratings`](https://github.com/Chengeeker/hexo-game-ratings)（★ 0）
-- [`Chengeeker/Hexo-Butterfly-Glass`](https://github.com/Chengeeker/Hexo-Butterfly-Glass)（★ 0）
-- [`blackkcold/barfold`](https://github.com/blackkcold/barfold)（★ 0）
+- [`wangxj26/starlit-christmas-tree`](https://github.com/wangxj26/starlit-christmas-tree)（★ 53）
+- [`mysteriousmy/AudioRelaySharp`](https://github.com/mysteriousmy/AudioRelaySharp)（★ 12）
+- [`lxy1234172/apex-karting`](https://github.com/lxy1234172/apex-karting)（★ 0）
+- [`Enigma320/EdgeSyncDAQ`](https://github.com/Enigma320/EdgeSyncDAQ)（★ 0）
+- [`blackkcold/CinemaTV`](https://github.com/blackkcold/CinemaTV)（★ 0）
+- [`blackkcold/Travel-Studio`](https://github.com/blackkcold/Travel-Studio)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`zoiyrxif/sentaurus-mesh-auditor`](https://github.com/zoiyrxif/sentaurus-mesh-auditor)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-26 18:09 UTC | 整点自动 | +6 | -0 | +6 | 2186 |
 | 2026-12-26 17:08 UTC | 整点自动 | +8 | -1 | +7 | 2180 |
 | 2026-12-26 16:17 UTC | 整点自动 | +0 | -0 | +0 | 2173 |
 | 2026-12-26 16:08 UTC | 整点自动 | +6 | -1 | +5 | 2173 |
@@ -73,7 +72,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 12:08 UTC | 整点自动 | +7 | -1 | +6 | 2151 |
 | 2026-12-26 11:08 UTC | 整点自动 | +12 | -0 | +12 | 2145 |
 | 2026-12-26 10:08 UTC | 整点自动 | +0 | -0 | +0 | 2133 |
-| 2026-12-26 09:45 UTC | 整点自动 | +8 | -0 | +8 | 2133 |
 <!-- MITNC-CHANGES:END -->
 
 ---
