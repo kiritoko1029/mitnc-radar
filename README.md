@@ -37,26 +37,28 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 01:08 UTC** · 当前已核验采用仓库：**2207** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 02:08 UTC** · 当前已核验采用仓库：**2208** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-27 00:36 UTC → 2026-12-27 01:08 UTC）
+### 最近一轮变更（2026-12-27 01:08 UTC → 2026-12-27 02:08 UTC）
 
-- **新增采用：** +1 个
-- **撤换 / 移除：** -0 个
+- **新增采用：** +2 个
+- **撤换 / 移除：** -1 个
 - **净变化：** +1 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`BZBSPFDR/AI-Hub`](https://github.com/BZBSPFDR/AI-Hub)（★ 2）
+- [`ZhangJing-gugugaga/no-claude-archive`](https://github.com/ZhangJing-gugugaga/no-claude-archive)（★ 3）
+- [`linrl3/pluto`](https://github.com/linrl3/pluto)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`amitsom1212/DIVIhud`](https://github.com/amitsom1212/DIVIhud)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-27 02:08 UTC | 整点自动 | +2 | -1 | +1 | 2208 |
 | 2026-12-27 01:08 UTC | 整点自动 | +1 | -0 | +1 | 2207 |
 | 2026-12-27 00:36 UTC | 整点自动 | +1 | -1 | +0 | 2206 |
 | 2026-12-27 00:09 UTC | 整点自动 | +1 | -0 | +1 | 2206 |
@@ -66,7 +68,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 20:48 UTC | 整点自动 | +1 | -0 | +1 | 2198 |
 | 2026-12-26 20:08 UTC | 整点自动 | +3 | -0 | +3 | 2197 |
 | 2026-12-26 19:08 UTC | 整点自动 | +8 | -0 | +8 | 2194 |
-| 2026-12-26 18:09 UTC | 整点自动 | +6 | -0 | +6 | 2186 |
 <!-- MITNC-CHANGES:END -->
 
 ---
