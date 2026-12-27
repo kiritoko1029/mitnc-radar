@@ -37,45 +37,32 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 03:08 UTC** · 当前已核验采用仓库：**2209** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 04:08 UTC** · 当前已核验采用仓库：**2208** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-27 02:08 UTC → 2026-12-27 03:08 UTC）
+### 最近一轮变更（2026-12-27 03:08 UTC → 2026-12-27 04:08 UTC）
 
-- **新增采用：** +11 个
-- **撤换 / 移除：** -10 个
-- **净变化：** +1 个
+- **新增采用：** +3 个
+- **撤换 / 移除：** -4 个
+- **净变化：** -1 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`macanine/xuekewang`](https://github.com/macanine/xuekewang)（★ 39）
-- [`PECABOO/Droidspaces-Xring-O1`](https://github.com/PECABOO/Droidspaces-Xring-O1)（★ 9）
-- [`theMadCatter/NemoChonk-Volta`](https://github.com/theMadCatter/NemoChonk-Volta)（★ 2）
-- [`Shiaoming123/Pounce`](https://github.com/Shiaoming123/Pounce)（★ 1）
-- [`duskdusts/sweepbox`](https://github.com/duskdusts/sweepbox)（★ 0）
-- [`blackkcold/ai-core`](https://github.com/blackkcold/ai-core)（★ 0）
-- [`qkaier/jfif-300dpi-photo-checker`](https://github.com/qkaier/jfif-300dpi-photo-checker)（★ 0）
-- [`qkaier/china-school-id-photo-specs`](https://github.com/qkaier/china-school-id-photo-specs)（★ 0）
-- [`blackkcold/Token-Cost-App-OC-Codex`](https://github.com/blackkcold/Token-Cost-App-OC-Codex)（★ 0）
-- [`blackkcold/news-bar`](https://github.com/blackkcold/news-bar)（★ 0）
-- [`AMayoiuta/AMayoiuta.github.io`](https://github.com/AMayoiuta/AMayoiuta.github.io)（★ 0）
+- [`pandaymx/review-gate`](https://github.com/pandaymx/review-gate)（★ 0）
+- [`cmmd5523/moonstone-team-wall`](https://github.com/cmmd5523/moonstone-team-wall)（★ 0）
+- [`O-O-217/pikpak-share-picker`](https://github.com/O-O-217/pikpak-share-picker)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`H-ATK/Man-code`](https://github.com/H-ATK/Man-code)（★ 0） — 原文件 `LICENSE`
-- [`H-ATK/Man-pure-system`](https://github.com/H-ATK/Man-pure-system)（★ 0） — 原文件 `LICENSE`
-- [`H-ATK/Man-code-editor`](https://github.com/H-ATK/Man-code-editor)（★ 0） — 原文件 `LICENSE`
-- [`H-ATK/Man-ui-application`](https://github.com/H-ATK/Man-ui-application)（★ 0） — 原文件 `LICENSE`
-- [`H-ATK/Man-driver-embedded`](https://github.com/H-ATK/Man-driver-embedded)（★ 0） — 原文件 `LICENSE`
-- [`H-ATK/Man-driver-common`](https://github.com/H-ATK/Man-driver-common)（★ 0） — 原文件 `LICENSE`
-- [`H-ATK/Man-ui-pure-system`](https://github.com/H-ATK/Man-ui-pure-system)（★ 0） — 原文件 `LICENSE`
-- [`H-ATK/Man-driver-iso`](https://github.com/H-ATK/Man-driver-iso)（★ 0） — 原文件 `LICENSE`
-- [`H-ATK/Man-ui-embedded`](https://github.com/H-ATK/Man-ui-embedded)（★ 0） — 原文件 `LICENSE`
-- [`H-ATK/Man-driver-core`](https://github.com/H-ATK/Man-driver-core)（★ 0） — 原文件 `LICENSE`
+- [`trip3980/spectracraft`](https://github.com/trip3980/spectracraft)（★ 0） — 原文件 `LICENSE`
+- [`fnyfree/qiyuan`](https://github.com/fnyfree/qiyuan)（★ 1） — 原文件 `LICENSE`
+- [`XwX5050/Opus`](https://github.com/XwX5050/Opus)（★ 1） — 原文件 `LICENSE`
+- [`sanhe458/friend-agent`](https://github.com/sanhe458/friend-agent)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-27 04:08 UTC | 整点自动 | +3 | -4 | -1 | 2208 |
 | 2026-12-27 03:08 UTC | 整点自动 | +11 | -10 | +1 | 2209 |
 | 2026-12-27 02:08 UTC | 整点自动 | +2 | -1 | +1 | 2208 |
 | 2026-12-27 01:08 UTC | 整点自动 | +1 | -0 | +1 | 2207 |
@@ -85,7 +72,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 22:08 UTC | 整点自动 | +2 | -0 | +2 | 2201 |
 | 2026-12-26 21:08 UTC | 整点自动 | +2 | -1 | +1 | 2199 |
 | 2026-12-26 20:48 UTC | 整点自动 | +1 | -0 | +1 | 2198 |
-| 2026-12-26 20:08 UTC | 整点自动 | +3 | -0 | +3 | 2197 |
 <!-- MITNC-CHANGES:END -->
 
 ---
