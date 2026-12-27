@@ -37,20 +37,34 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 12:08 UTC** · 当前已核验采用仓库：**2256** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 13:08 UTC** · 当前已核验采用仓库：**2274** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-27 11:09 UTC → 2026-12-27 12:08 UTC）
+### 最近一轮变更（2026-12-27 12:08 UTC → 2026-12-27 13:08 UTC）
 
-- **新增采用：** +4 个
+- **新增采用：** +18 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +4 个
+- **净变化：** +18 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`meat-daemon-404/agent-immune`](https://github.com/meat-daemon-404/agent-immune)（★ 6）
-- [`fy0/localdraw-orin`](https://github.com/fy0/localdraw-orin)（★ 0）
-- [`ShokouP/historical-linguistics-lab`](https://github.com/ShokouP/historical-linguistics-lab)（★ 0）
-- [`scriptk1d/nothing`](https://github.com/scriptk1d/nothing)（★ 0）
+- [`TogetherForStudy/jxust-yqlx-weapp`](https://github.com/TogetherForStudy/jxust-yqlx-weapp)（★ 6）
+- [`TogetherForStudy/jxust-yqlx-server`](https://github.com/TogetherForStudy/jxust-yqlx-server)（★ 5）
+- [`anyhop/anyhop`](https://github.com/anyhop/anyhop)（★ 3）
+- [`KagetsuCey/AppProxy`](https://github.com/KagetsuCey/AppProxy)（★ 3）
+- [`TogetherForStudy/jxust-yqlx-admin`](https://github.com/TogetherForStudy/jxust-yqlx-admin)（★ 3）
+- [`GCS-ZHN/jms-cli`](https://github.com/GCS-ZHN/jms-cli)（★ 3）
+- [`Aitherium/opencopilot`](https://github.com/Aitherium/opencopilot)（★ 1）
+- [`Aitherium/awcopilot`](https://github.com/Aitherium/awcopilot)（★ 1）
+- [`fastproxy/fastway`](https://github.com/fastproxy/fastway)（★ 1）
+- [`Aitherium/awnix`](https://github.com/Aitherium/awnix)（★ 0）
+- [`LariMar006/agy-mcp-bridge`](https://github.com/LariMar006/agy-mcp-bridge)（★ 0）
+- [`lalala-code/SeasonalAlbum`](https://github.com/lalala-code/SeasonalAlbum)（★ 0）
+- [`Herobetrine/VoxelEverythingAgent`](https://github.com/Herobetrine/VoxelEverythingAgent)（★ 0）
+- [`Aitherium/awpack`](https://github.com/Aitherium/awpack)（★ 0）
+- [`Younai2021/HajimiProject`](https://github.com/Younai2021/HajimiProject)（★ 0）
+- [`haohao10369/med-exam-prep`](https://github.com/haohao10369/med-exam-prep)（★ 0）
+- [`ZZQ4490/Chemy-Desktop`](https://github.com/ZZQ4490/Chemy-Desktop)（★ 0）
+- [`ba0gu0/ArkDock`](https://github.com/ba0gu0/ArkDock)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -60,6 +74,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-27 13:08 UTC | 整点自动 | +18 | -0 | +18 | 2274 |
 | 2026-12-27 12:08 UTC | 整点自动 | +4 | -0 | +4 | 2256 |
 | 2026-12-27 11:09 UTC | 整点自动 | +13 | -2 | +11 | 2252 |
 | 2026-12-27 10:09 UTC | 整点自动 | +3 | -5 | -2 | 2241 |
@@ -69,7 +84,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-27 07:04 UTC | 整点自动 | +13 | -0 | +13 | 2225 |
 | 2026-12-27 06:09 UTC | 整点自动 | +5 | -2 | +3 | 2212 |
 | 2026-12-27 05:08 UTC | 整点自动 | +2 | -1 | +1 | 2209 |
-| 2026-12-27 04:08 UTC | 整点自动 | +3 | -4 | -1 | 2208 |
 <!-- MITNC-CHANGES:END -->
 
 ---
