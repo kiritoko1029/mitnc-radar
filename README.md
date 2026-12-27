@@ -37,27 +37,32 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 05:08 UTC** · 当前已核验采用仓库：**2209** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 06:09 UTC** · 当前已核验采用仓库：**2212** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-27 04:08 UTC → 2026-12-27 05:08 UTC）
+### 最近一轮变更（2026-12-27 05:08 UTC → 2026-12-27 06:09 UTC）
 
-- **新增采用：** +2 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +1 个
+- **新增采用：** +5 个
+- **撤换 / 移除：** -2 个
+- **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Oriuguisu/SlimKVM`](https://github.com/Oriuguisu/SlimKVM)（★ 0）
-- [`Geshin-1145/dsh-sync-courier`](https://github.com/Geshin-1145/dsh-sync-courier)（★ 0）
+- [`Zmcmc123/MEIA`](https://github.com/Zmcmc123/MEIA)（★ 3）
+- [`mengxiyou/edcbook-tools`](https://github.com/mengxiyou/edcbook-tools)（★ 0）
+- [`Michaol/warp-suite`](https://github.com/Michaol/warp-suite)（★ 0）
+- [`foreverzmy/fastway`](https://github.com/foreverzmy/fastway)（★ 0）
+- [`TommyMaHaoKun/mathematics`](https://github.com/TommyMaHaoKun/mathematics)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`cmmd5523/moonstone-team-wall`](https://github.com/cmmd5523/moonstone-team-wall)（★ 0） — 原文件 `LICENSE`
+- [`zhachar14h-cell/ios-infer`](https://github.com/zhachar14h-cell/ios-infer)（★ 0） — 原文件 `LICENSE`
+- [`pandaJS404/ViewRS`](https://github.com/pandaJS404/ViewRS)（★ 273） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-27 06:09 UTC | 整点自动 | +5 | -2 | +3 | 2212 |
 | 2026-12-27 05:08 UTC | 整点自动 | +2 | -1 | +1 | 2209 |
 | 2026-12-27 04:08 UTC | 整点自动 | +3 | -4 | -1 | 2208 |
 | 2026-12-27 03:08 UTC | 整点自动 | +11 | -10 | +1 | 2209 |
@@ -67,7 +72,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-27 00:09 UTC | 整点自动 | +1 | -0 | +1 | 2206 |
 | 2026-12-26 23:08 UTC | 整点自动 | +4 | -0 | +4 | 2205 |
 | 2026-12-26 22:08 UTC | 整点自动 | +2 | -0 | +2 | 2201 |
-| 2026-12-26 21:08 UTC | 整点自动 | +2 | -1 | +1 | 2199 |
 <!-- MITNC-CHANGES:END -->
 
 ---
