@@ -37,37 +37,37 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 15:08 UTC** · 当前已核验采用仓库：**2310** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 16:08 UTC** · 当前已核验采用仓库：**2312** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-27 14:28 UTC → 2026-12-27 15:08 UTC）
+### 最近一轮变更（2026-12-27 15:08 UTC → 2026-12-27 16:08 UTC）
 
-- **新增采用：** +11 个
-- **撤换 / 移除：** -2 个
-- **净变化：** +9 个
+- **新增采用：** +7 个
+- **撤换 / 移除：** -5 个
+- **净变化：** +2 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`weiyangzen/b3ehive`](https://github.com/weiyangzen/b3ehive)（★ 45）
-- [`Nekodake/TFT_Decision_Engine`](https://github.com/Nekodake/TFT_Decision_Engine)（★ 45）
-- [`1wu-davy-2/Universal-Notice`](https://github.com/1wu-davy-2/Universal-Notice)（★ 0）
-- [`hankdab/NearDesk`](https://github.com/hankdab/NearDesk)（★ 0）
-- [`daoyyy7777/sysu-travel-reimbursement-skill`](https://github.com/daoyyy7777/sysu-travel-reimbursement-skill)（★ 0）
-- [`SunLRikka/TarkovImeGuard`](https://github.com/SunLRikka/TarkovImeGuard)（★ 0）
-- [`Yangxiaolongismygirl/superagent`](https://github.com/Yangxiaolongismygirl/superagent)（★ 0）
-- [`Yangxiaolongismygirl/wx-spine-unpacker`](https://github.com/Yangxiaolongismygirl/wx-spine-unpacker)（★ 0）
-- [`simault/releases`](https://github.com/simault/releases)（★ 0）
-- [`cutebug0523/freeultra`](https://github.com/cutebug0523/freeultra)（★ 0）
-- [`aidever/socksfp`](https://github.com/aidever/socksfp)（★ 0）
+- [`playmananga-sys/DeskPetAgent`](https://github.com/playmananga-sys/DeskPetAgent)（★ 1）
+- [`MU-168/minitv`](https://github.com/MU-168/minitv)（★ 1）
+- [`RipWheeler-max/BiliTube`](https://github.com/RipWheeler-max/BiliTube)（★ 0）
+- [`fengling375/09-rust-engine`](https://github.com/fengling375/09-rust-engine)（★ 0）
+- [`usehaoV/markbrew`](https://github.com/usehaoV/markbrew)（★ 0）
+- [`Moeblack/clipboard-warehouse`](https://github.com/Moeblack/clipboard-warehouse)（★ 0）
+- [`AAAAHABBBB/Dream-Sieve`](https://github.com/AAAAHABBBB/Dream-Sieve)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`Marcuss2/harutal`](https://github.com/Marcuss2/harutal)（★ 0） — 原文件 `LICENSE`
-- [`TommyMaHaoKun/mathematics`](https://github.com/TommyMaHaoKun/mathematics)（★ 0） — 原文件 `LICENSE`
+- [`yancanny/magpie-plugin-melete`](https://github.com/yancanny/magpie-plugin-melete)（★ 1） — 原文件 `LICENSE`
+- [`yancanny/chatgpt-plugin-melete`](https://github.com/yancanny/chatgpt-plugin-melete)（★ 0） — 原文件 `LICENSE`
+- [`yancanny/agy-plugin-melete`](https://github.com/yancanny/agy-plugin-melete)（★ 1） — 原文件 `LICENSE`
+- [`yancanny/dsh-plugin-melete`](https://github.com/yancanny/dsh-plugin-melete)（★ 2） — 原文件 `LICENSE`
+- [`yancanny/melete-skill`](https://github.com/yancanny/melete-skill)（★ 1） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-27 16:08 UTC | 整点自动 | +7 | -5 | +2 | 2312 |
 | 2026-12-27 15:08 UTC | 整点自动 | +11 | -2 | +9 | 2310 |
 | 2026-12-27 14:28 UTC | 整点自动 | +3 | -1 | +2 | 2301 |
 | 2026-12-27 14:09 UTC | 整点自动 | +25 | -0 | +25 | 2299 |
@@ -77,7 +77,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-27 10:09 UTC | 整点自动 | +3 | -5 | -2 | 2241 |
 | 2026-12-27 09:09 UTC | 整点自动 | +8 | -15 | -7 | 2243 |
 | 2026-12-27 08:08 UTC | 整点自动 | +26 | -1 | +25 | 2250 |
-| 2026-12-27 07:08 UTC | 整点自动 | +0 | -0 | +0 | 2225 |
 <!-- MITNC-CHANGES:END -->
 
 ---
