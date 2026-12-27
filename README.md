@@ -37,9 +37,9 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 20:08 UTC** · 当前已核验采用仓库：**2334** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 21:08 UTC** · 当前已核验采用仓库：**2335** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-27 19:39 UTC → 2026-12-27 20:08 UTC）
+### 最近一轮变更（2026-12-27 20:08 UTC → 2026-12-27 21:08 UTC）
 
 - **新增采用：** +1 个
 - **撤换 / 移除：** -0 个
@@ -47,7 +47,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Dr-42/smart-student`](https://github.com/Dr-42/smart-student)（★ 0）
+- [`arthurgalanti/galant-music`](https://github.com/arthurgalanti/galant-music)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -57,6 +57,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-27 21:08 UTC | 整点自动 | +1 | -0 | +1 | 2335 |
 | 2026-12-27 20:08 UTC | 整点自动 | +1 | -0 | +1 | 2334 |
 | 2026-12-27 19:39 UTC | 整点自动 | +2 | -1 | +1 | 2333 |
 | 2026-12-27 19:08 UTC | 整点自动 | +4 | -0 | +4 | 2332 |
@@ -66,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-27 15:08 UTC | 整点自动 | +11 | -2 | +9 | 2310 |
 | 2026-12-27 14:28 UTC | 整点自动 | +3 | -1 | +2 | 2301 |
 | 2026-12-27 14:09 UTC | 整点自动 | +25 | -0 | +25 | 2299 |
-| 2026-12-27 13:08 UTC | 整点自动 | +18 | -0 | +18 | 2274 |
 <!-- MITNC-CHANGES:END -->
 
 ---
