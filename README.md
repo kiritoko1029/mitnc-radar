@@ -37,20 +37,17 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-26 23:08 UTC** · 当前已核验采用仓库：**2205** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 00:09 UTC** · 当前已核验采用仓库：**2206** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-26 22:08 UTC → 2026-12-26 23:08 UTC）
+### 最近一轮变更（2026-12-26 23:08 UTC → 2026-12-27 00:09 UTC）
 
-- **新增采用：** +4 个
+- **新增采用：** +1 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +4 个
+- **净变化：** +1 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`FlightDan/bionz-xr-better-af`](https://github.com/FlightDan/bionz-xr-better-af)（★ 1）
-- [`KiyokoDev/vein`](https://github.com/KiyokoDev/vein)（★ 1）
-- [`PlutoKeating-Causally/Project.GleanIt`](https://github.com/PlutoKeating-Causally/Project.GleanIt)（★ 0）
-- [`SUPER4NRNS/NRNSBotPro`](https://github.com/SUPER4NRNS/NRNSBotPro)（★ 0）
+- [`fatesign34-hue/ytdlp-ui`](https://github.com/fatesign34-hue/ytdlp-ui)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -60,6 +57,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-27 00:09 UTC | 整点自动 | +1 | -0 | +1 | 2206 |
 | 2026-12-26 23:08 UTC | 整点自动 | +4 | -0 | +4 | 2205 |
 | 2026-12-26 22:08 UTC | 整点自动 | +2 | -0 | +2 | 2201 |
 | 2026-12-26 21:08 UTC | 整点自动 | +2 | -1 | +1 | 2199 |
@@ -69,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-26 18:09 UTC | 整点自动 | +6 | -0 | +6 | 2186 |
 | 2026-12-26 17:08 UTC | 整点自动 | +8 | -1 | +7 | 2180 |
 | 2026-12-26 16:17 UTC | 整点自动 | +0 | -0 | +0 | 2173 |
-| 2026-12-26 16:08 UTC | 整点自动 | +6 | -1 | +5 | 2173 |
 <!-- MITNC-CHANGES:END -->
 
 ---
