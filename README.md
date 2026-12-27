@@ -37,47 +37,33 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 09:09 UTC** · 当前已核验采用仓库：**2243** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 10:09 UTC** · 当前已核验采用仓库：**2241** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-27 08:08 UTC → 2026-12-27 09:09 UTC）
+### 最近一轮变更（2026-12-27 09:09 UTC → 2026-12-27 10:09 UTC）
 
-- **新增采用：** +8 个
-- **撤换 / 移除：** -15 个
-- **净变化：** -7 个
+- **新增采用：** +3 个
+- **撤换 / 移除：** -5 个
+- **净变化：** -2 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`ATRI-1-I/magpie-freecode-auth`](https://github.com/ATRI-1-I/magpie-freecode-auth)（★ 3）
-- [`wts112/phantomcore-public`](https://github.com/wts112/phantomcore-public)（★ 3）
-- [`acxcdkgj/disk_clean`](https://github.com/acxcdkgj/disk_clean)（★ 1）
-- [`Q16KBreak/bee-atlas`](https://github.com/Q16KBreak/bee-atlas)（★ 0）
-- [`Khutwad-Bhavesh/arthelper`](https://github.com/Khutwad-Bhavesh/arthelper)（★ 0）
-- [`kongyuna/dsh-token-plan-usage`](https://github.com/kongyuna/dsh-token-plan-usage)（★ 0）
-- [`Shadow-0X/shadowStable`](https://github.com/Shadow-0X/shadowStable)（★ 0）
-- [`KoperNicoMal/CQuantico`](https://github.com/KoperNicoMal/CQuantico)（★ 0）
+- [`H-ATK/Man-code`](https://github.com/H-ATK/Man-code)（★ 0）
+- [`KiyoyoyoA/Vellum`](https://github.com/KiyoyoyoA/Vellum)（★ 0）
+- [`HS-LaoYao/TimerRoot-KSUN`](https://github.com/HS-LaoYao/TimerRoot-KSUN)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`godcreator-gds/gds`](https://github.com/godcreator-gds/gds)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/zcode-bridge`](https://github.com/godcreator-gwb/zcode-bridge)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/unit-folder`](https://github.com/godcreator-gwb/unit-folder)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/notify-qq`](https://github.com/godcreator-gwb/notify-qq)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/agent-hub`](https://github.com/godcreator-gwb/agent-hub)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/win-desktop`](https://github.com/godcreator-gwb/win-desktop)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/vscode-bridge`](https://github.com/godcreator-gwb/vscode-bridge)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/tpm-signer`](https://github.com/godcreator-gwb/tpm-signer)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/restic-backup`](https://github.com/godcreator-gwb/restic-backup)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/antigravity-bridge`](https://github.com/godcreator-gwb/antigravity-bridge)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/getting-started`](https://github.com/godcreator-gwb/getting-started)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/python-runtime`](https://github.com/godcreator-gwb/python-runtime)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/plugin-dev`](https://github.com/godcreator-gwb/plugin-dev)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/gds-host`](https://github.com/godcreator-gwb/gds-host)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/registry`](https://github.com/godcreator-gwb/registry)（★ 0） — 原文件 `LICENSE`
+- [`clealove4396/qiu-zhi-xiang-mu-rag`](https://github.com/clealove4396/qiu-zhi-xiang-mu-rag)（★ 0） — 原文件 `LICENSE`
+- [`godcreator-gwb/dsh-bridge`](https://github.com/godcreator-gwb/dsh-bridge)（★ 0） — 原文件 `LICENSE`
+- [`godcreator-gwb/codex-bridge`](https://github.com/godcreator-gwb/codex-bridge)（★ 0） — 原文件 `LICENSE`
+- [`godcreator-gwb/godcreator-gwb.github.io`](https://github.com/godcreator-gwb/godcreator-gwb.github.io)（★ 0） — 原文件 `LICENSE`
+- [`godcreator-gwb/dev-workflow-skills`](https://github.com/godcreator-gwb/dev-workflow-skills)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-27 10:09 UTC | 整点自动 | +3 | -5 | -2 | 2241 |
 | 2026-12-27 09:09 UTC | 整点自动 | +8 | -15 | -7 | 2243 |
 | 2026-12-27 08:08 UTC | 整点自动 | +26 | -1 | +25 | 2250 |
 | 2026-12-27 07:08 UTC | 整点自动 | +0 | -0 | +0 | 2225 |
@@ -87,7 +73,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-27 04:08 UTC | 整点自动 | +3 | -4 | -1 | 2208 |
 | 2026-12-27 03:08 UTC | 整点自动 | +11 | -10 | +1 | 2209 |
 | 2026-12-27 02:08 UTC | 整点自动 | +2 | -1 | +1 | 2208 |
-| 2026-12-27 01:08 UTC | 整点自动 | +1 | -0 | +1 | 2207 |
 <!-- MITNC-CHANGES:END -->
 
 ---
