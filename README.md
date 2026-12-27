@@ -37,26 +37,51 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 07:08 UTC** · 当前已核验采用仓库：**2225** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 08:08 UTC** · 当前已核验采用仓库：**2250** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-27 07:04 UTC → 2026-12-27 07:08 UTC）
+### 最近一轮变更（2026-12-27 07:08 UTC → 2026-12-27 08:08 UTC）
 
-- **新增采用：** +0 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +0 个
+- **新增采用：** +26 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +25 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`godcreator-gwb/zcode-bridge`](https://github.com/godcreator-gwb/zcode-bridge)（★ 0）
+- [`godcreator-gwb/dsh-bridge`](https://github.com/godcreator-gwb/dsh-bridge)（★ 0）
+- [`godcreator-gwb/restic-backup`](https://github.com/godcreator-gwb/restic-backup)（★ 0）
+- [`godcreator-gwb/vscode-bridge`](https://github.com/godcreator-gwb/vscode-bridge)（★ 0）
+- [`godcreator-gwb/antigravity-bridge`](https://github.com/godcreator-gwb/antigravity-bridge)（★ 0）
+- [`godcreator-gwb/notify-qq`](https://github.com/godcreator-gwb/notify-qq)（★ 0）
+- [`godcreator-gwb/dev-workflow-skills`](https://github.com/godcreator-gwb/dev-workflow-skills)（★ 0）
+- [`godcreator-gwb/unit-folder`](https://github.com/godcreator-gwb/unit-folder)（★ 0）
+- [`godcreator-gwb/getting-started`](https://github.com/godcreator-gwb/getting-started)（★ 0）
+- [`godcreator-gwb/codex-bridge`](https://github.com/godcreator-gwb/codex-bridge)（★ 0）
+- [`godcreator-gwb/win-desktop`](https://github.com/godcreator-gwb/win-desktop)（★ 0）
+- [`godcreator-gwb/plugin-dev`](https://github.com/godcreator-gwb/plugin-dev)（★ 0）
+- [`godcreator-gwb/agent-hub`](https://github.com/godcreator-gwb/agent-hub)（★ 0）
+- [`godcreator-gwb/tpm-signer`](https://github.com/godcreator-gwb/tpm-signer)（★ 0）
+- [`godcreator-gwb/gds-host`](https://github.com/godcreator-gwb/gds-host)（★ 0）
+- [`godcreator-gwb/python-runtime`](https://github.com/godcreator-gwb/python-runtime)（★ 0）
+- [`godcreator-gwb/godcreator-gwb.github.io`](https://github.com/godcreator-gwb/godcreator-gwb.github.io)（★ 0）
+- [`godcreator-gwb/registry`](https://github.com/godcreator-gwb/registry)（★ 0）
+- [`godcreator-gwb/ui-shell`](https://github.com/godcreator-gwb/ui-shell)（★ 0）
+- [`cookiekop/coding-framework`](https://github.com/cookiekop/coding-framework)（★ 0）
+- [`azraelrabbit/azpinyin`](https://github.com/azraelrabbit/azpinyin)（★ 0）
+- [`ZackO2o/Hy4.1-Flash-4x2080Ti`](https://github.com/ZackO2o/Hy4.1-Flash-4x2080Ti)（★ 0）
+- [`kingo-public/sitedeck`](https://github.com/kingo-public/sitedeck)（★ 0）
+- [`usongon/code-diff-inbox`](https://github.com/usongon/code-diff-inbox)（★ 0）
+- [`ChrisD-7/superflow`](https://github.com/ChrisD-7/superflow)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`chenpey/DSH-Pure`](https://github.com/chenpey/DSH-Pure)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-27 08:08 UTC | 整点自动 | +26 | -1 | +25 | 2250 |
 | 2026-12-27 07:08 UTC | 整点自动 | +0 | -0 | +0 | 2225 |
 | 2026-12-27 07:04 UTC | 整点自动 | +13 | -0 | +13 | 2225 |
 | 2026-12-27 06:09 UTC | 整点自动 | +5 | -2 | +3 | 2212 |
@@ -66,7 +91,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-27 02:08 UTC | 整点自动 | +2 | -1 | +1 | 2208 |
 | 2026-12-27 01:08 UTC | 整点自动 | +1 | -0 | +1 | 2207 |
 | 2026-12-27 00:36 UTC | 整点自动 | +1 | -1 | +0 | 2206 |
-| 2026-12-27 00:09 UTC | 整点自动 | +1 | -0 | +1 | 2206 |
 <!-- MITNC-CHANGES:END -->
 
 ---
