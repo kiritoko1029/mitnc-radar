@@ -37,28 +37,38 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 14:28 UTC** · 当前已核验采用仓库：**2301** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 15:08 UTC** · 当前已核验采用仓库：**2310** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-27 14:09 UTC → 2026-12-27 14:28 UTC）
+### 最近一轮变更（2026-12-27 14:28 UTC → 2026-12-27 15:08 UTC）
 
-- **新增采用：** +3 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +2 个
+- **新增采用：** +11 个
+- **撤换 / 移除：** -2 个
+- **净变化：** +9 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`virusdeflect21/SwiftBlood-Open`](https://github.com/virusdeflect21/SwiftBlood-Open)（★ 0）
-- [`TrissElan/doov-m2-lineage-21`](https://github.com/TrissElan/doov-m2-lineage-21)（★ 0）
-- [`wpttt/daybar`](https://github.com/wpttt/daybar)（★ 0）
+- [`weiyangzen/b3ehive`](https://github.com/weiyangzen/b3ehive)（★ 45）
+- [`Nekodake/TFT_Decision_Engine`](https://github.com/Nekodake/TFT_Decision_Engine)（★ 45）
+- [`1wu-davy-2/Universal-Notice`](https://github.com/1wu-davy-2/Universal-Notice)（★ 0）
+- [`hankdab/NearDesk`](https://github.com/hankdab/NearDesk)（★ 0）
+- [`daoyyy7777/sysu-travel-reimbursement-skill`](https://github.com/daoyyy7777/sysu-travel-reimbursement-skill)（★ 0）
+- [`SunLRikka/TarkovImeGuard`](https://github.com/SunLRikka/TarkovImeGuard)（★ 0）
+- [`Yangxiaolongismygirl/superagent`](https://github.com/Yangxiaolongismygirl/superagent)（★ 0）
+- [`Yangxiaolongismygirl/wx-spine-unpacker`](https://github.com/Yangxiaolongismygirl/wx-spine-unpacker)（★ 0）
+- [`simault/releases`](https://github.com/simault/releases)（★ 0）
+- [`cutebug0523/freeultra`](https://github.com/cutebug0523/freeultra)（★ 0）
+- [`aidever/socksfp`](https://github.com/aidever/socksfp)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`rein1t/agy-agent-team`](https://github.com/rein1t/agy-agent-team)（★ 8） — 原文件 `LICENSE`
+- [`Marcuss2/harutal`](https://github.com/Marcuss2/harutal)（★ 0） — 原文件 `LICENSE`
+- [`TommyMaHaoKun/mathematics`](https://github.com/TommyMaHaoKun/mathematics)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-27 15:08 UTC | 整点自动 | +11 | -2 | +9 | 2310 |
 | 2026-12-27 14:28 UTC | 整点自动 | +3 | -1 | +2 | 2301 |
 | 2026-12-27 14:09 UTC | 整点自动 | +25 | -0 | +25 | 2299 |
 | 2026-12-27 13:08 UTC | 整点自动 | +18 | -0 | +18 | 2274 |
@@ -68,7 +78,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-27 09:09 UTC | 整点自动 | +8 | -15 | -7 | 2243 |
 | 2026-12-27 08:08 UTC | 整点自动 | +26 | -1 | +25 | 2250 |
 | 2026-12-27 07:08 UTC | 整点自动 | +0 | -0 | +0 | 2225 |
-| 2026-12-27 07:04 UTC | 整点自动 | +13 | -0 | +13 | 2225 |
 <!-- MITNC-CHANGES:END -->
 
 ---
