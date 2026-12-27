@@ -37,37 +37,31 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 17:08 UTC** · 当前已核验采用仓库：**2323** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 18:08 UTC** · 当前已核验采用仓库：**2328** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-27 16:08 UTC → 2026-12-27 17:08 UTC）
+### 最近一轮变更（2026-12-27 17:08 UTC → 2026-12-27 18:08 UTC）
 
-- **新增采用：** +12 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +11 个
+- **新增采用：** +5 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +5 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Junxiao-Zhao/Vill-V`](https://github.com/Junxiao-Zhao/Vill-V)（★ 2）
-- [`YichenGong/yi-agent`](https://github.com/YichenGong/yi-agent)（★ 2）
-- [`NhDass/Gemini_MoodPulse_NhDass`](https://github.com/NhDass/Gemini_MoodPulse_NhDass)（★ 1）
-- [`alxy1018-ctrl/FloatQuestion`](https://github.com/alxy1018-ctrl/FloatQuestion)（★ 1）
-- [`DeskPetAgent/DeskPetAgent`](https://github.com/DeskPetAgent/DeskPetAgent)（★ 1）
-- [`a1623040547-source/Vivy`](https://github.com/a1623040547-source/Vivy)（★ 0）
-- [`Mad-Deecent/evoswarm`](https://github.com/Mad-Deecent/evoswarm)（★ 0）
-- [`Junxiao-Zhao/Griseo`](https://github.com/Junxiao-Zhao/Griseo)（★ 0）
-- [`PomoAi-ai/pomomail`](https://github.com/PomoAi-ai/pomomail)（★ 0）
-- [`4fuu/style-ref-chain-deck`](https://github.com/4fuu/style-ref-chain-deck)（★ 0）
-- [`zendx-ai/Aperture`](https://github.com/zendx-ai/Aperture)（★ 0）
-- [`BINGERY111/shelfmark-cn`](https://github.com/BINGERY111/shelfmark-cn)（★ 0）
+- [`lurkenygr/fe10-recompiler`](https://github.com/lurkenygr/fe10-recompiler)（★ 1）
+- [`ThreeMACH/ksp-mod-localization`](https://github.com/ThreeMACH/ksp-mod-localization)（★ 0）
+- [`Ayoki486/venera-sources`](https://github.com/Ayoki486/venera-sources)（★ 0）
+- [`henry16574/MorionDocument`](https://github.com/henry16574/MorionDocument)（★ 0）
+- [`SDFSCSFDSD/Claude.rs`](https://github.com/SDFSCSFDSD/Claude.rs)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`KiRenk0/old-player`](https://github.com/KiRenk0/old-player)（★ 1） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-27 18:08 UTC | 整点自动 | +5 | -0 | +5 | 2328 |
 | 2026-12-27 17:08 UTC | 整点自动 | +12 | -1 | +11 | 2323 |
 | 2026-12-27 16:08 UTC | 整点自动 | +7 | -5 | +2 | 2312 |
 | 2026-12-27 15:08 UTC | 整点自动 | +11 | -2 | +9 | 2310 |
@@ -77,7 +71,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-27 12:08 UTC | 整点自动 | +4 | -0 | +4 | 2256 |
 | 2026-12-27 11:09 UTC | 整点自动 | +13 | -2 | +11 | 2252 |
 | 2026-12-27 10:09 UTC | 整点自动 | +3 | -5 | -2 | 2241 |
-| 2026-12-27 09:09 UTC | 整点自动 | +8 | -15 | -7 | 2243 |
 <!-- MITNC-CHANGES:END -->
 
 ---
