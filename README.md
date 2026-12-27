@@ -37,34 +37,41 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 13:08 UTC** · 当前已核验采用仓库：**2274** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 14:09 UTC** · 当前已核验采用仓库：**2299** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-27 12:08 UTC → 2026-12-27 13:08 UTC）
+### 最近一轮变更（2026-12-27 13:08 UTC → 2026-12-27 14:09 UTC）
 
-- **新增采用：** +18 个
+- **新增采用：** +25 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +18 个
+- **净变化：** +25 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`TogetherForStudy/jxust-yqlx-weapp`](https://github.com/TogetherForStudy/jxust-yqlx-weapp)（★ 6）
-- [`TogetherForStudy/jxust-yqlx-server`](https://github.com/TogetherForStudy/jxust-yqlx-server)（★ 5）
-- [`anyhop/anyhop`](https://github.com/anyhop/anyhop)（★ 3）
-- [`KagetsuCey/AppProxy`](https://github.com/KagetsuCey/AppProxy)（★ 3）
-- [`TogetherForStudy/jxust-yqlx-admin`](https://github.com/TogetherForStudy/jxust-yqlx-admin)（★ 3）
-- [`GCS-ZHN/jms-cli`](https://github.com/GCS-ZHN/jms-cli)（★ 3）
-- [`Aitherium/opencopilot`](https://github.com/Aitherium/opencopilot)（★ 1）
-- [`Aitherium/awcopilot`](https://github.com/Aitherium/awcopilot)（★ 1）
-- [`fastproxy/fastway`](https://github.com/fastproxy/fastway)（★ 1）
-- [`Aitherium/awnix`](https://github.com/Aitherium/awnix)（★ 0）
-- [`LariMar006/agy-mcp-bridge`](https://github.com/LariMar006/agy-mcp-bridge)（★ 0）
-- [`lalala-code/SeasonalAlbum`](https://github.com/lalala-code/SeasonalAlbum)（★ 0）
-- [`Herobetrine/VoxelEverythingAgent`](https://github.com/Herobetrine/VoxelEverythingAgent)（★ 0）
-- [`Aitherium/awpack`](https://github.com/Aitherium/awpack)（★ 0）
-- [`Younai2021/HajimiProject`](https://github.com/Younai2021/HajimiProject)（★ 0）
-- [`haohao10369/med-exam-prep`](https://github.com/haohao10369/med-exam-prep)（★ 0）
-- [`ZZQ4490/Chemy-Desktop`](https://github.com/ZZQ4490/Chemy-Desktop)（★ 0）
-- [`ba0gu0/ArkDock`](https://github.com/ba0gu0/ArkDock)（★ 0）
+- [`Aitherium/awrepl`](https://github.com/Aitherium/awrepl)（★ 3）
+- [`JasonZhang1225/SnapRelay`](https://github.com/JasonZhang1225/SnapRelay)（★ 1）
+- [`Aitherium/aitheros-ui`](https://github.com/Aitherium/aitheros-ui)（★ 1）
+- [`Aitherium/awgraph`](https://github.com/Aitherium/awgraph)（★ 1）
+- [`Aitherium/awpredict`](https://github.com/Aitherium/awpredict)（★ 1）
+- [`yun1091724578/corin`](https://github.com/yun1091724578/corin)（★ 1）
+- [`qiyuanhuakai/dezirosdk`](https://github.com/qiyuanhuakai/dezirosdk)（★ 0）
+- [`pluvium27/tkoc`](https://github.com/pluvium27/tkoc)（★ 0）
+- [`Seumi/bifrost`](https://github.com/Seumi/bifrost)（★ 0）
+- [`Zikkying/Codex-FGO-AutoRaid`](https://github.com/Zikkying/Codex-FGO-AutoRaid)（★ 0）
+- [`yiwubianjihui/bilibili-for-linux`](https://github.com/yiwubianjihui/bilibili-for-linux)（★ 0）
+- [`yiwubianjihui/ybh-reader`](https://github.com/yiwubianjihui/ybh-reader)（★ 0）
+- [`yiwubianjihui/zetc19-client`](https://github.com/yiwubianjihui/zetc19-client)（★ 0）
+- [`yiwubianjihui/ybh-ppt-canvas`](https://github.com/yiwubianjihui/ybh-ppt-canvas)（★ 0）
+- [`yiwubianjihui/ybh-ime-tools`](https://github.com/yiwubianjihui/ybh-ime-tools)（★ 0）
+- [`Aitherium/awseal`](https://github.com/Aitherium/awseal)（★ 0）
+- [`Aitherium/awgit`](https://github.com/Aitherium/awgit)（★ 0）
+- [`Aitherium/awreport`](https://github.com/Aitherium/awreport)（★ 0）
+- [`Aitherium/awrise`](https://github.com/Aitherium/awrise)（★ 0）
+- [`Aitherium/awsettings`](https://github.com/Aitherium/awsettings)（★ 0）
+- [`Aitherium/awm`](https://github.com/Aitherium/awm)（★ 0）
+- [`Aitherium/awrecurse`](https://github.com/Aitherium/awrecurse)（★ 0）
+- [`Aitherium/awrelay`](https://github.com/Aitherium/awrelay)（★ 0）
+- [`Aitherium/awnode`](https://github.com/Aitherium/awnode)（★ 0）
+- [`louieshadow1/nova-gear`](https://github.com/louieshadow1/nova-gear)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -74,6 +81,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-27 14:09 UTC | 整点自动 | +25 | -0 | +25 | 2299 |
 | 2026-12-27 13:08 UTC | 整点自动 | +18 | -0 | +18 | 2274 |
 | 2026-12-27 12:08 UTC | 整点自动 | +4 | -0 | +4 | 2256 |
 | 2026-12-27 11:09 UTC | 整点自动 | +13 | -2 | +11 | 2252 |
@@ -83,7 +91,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-27 07:08 UTC | 整点自动 | +0 | -0 | +0 | 2225 |
 | 2026-12-27 07:04 UTC | 整点自动 | +13 | -0 | +13 | 2225 |
 | 2026-12-27 06:09 UTC | 整点自动 | +5 | -2 | +3 | 2212 |
-| 2026-12-27 05:08 UTC | 整点自动 | +2 | -1 | +1 | 2209 |
 <!-- MITNC-CHANGES:END -->
 
 ---
