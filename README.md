@@ -37,9 +37,9 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 22:08 UTC** · 当前已核验采用仓库：**2337** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 23:08 UTC** · 当前已核验采用仓库：**2339** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-27 21:08 UTC → 2026-12-27 22:08 UTC）
+### 最近一轮变更（2026-12-27 22:08 UTC → 2026-12-27 23:08 UTC）
 
 - **新增采用：** +2 个
 - **撤换 / 移除：** -0 个
@@ -47,8 +47,8 @@ This site is a measurement project, not legal advice. Official license repositor
 
 #### 新增名单（最多展示前 25 个）
 
-- [`nakinashi/dsh-mikan`](https://github.com/nakinashi/dsh-mikan)（★ 2）
-- [`4-legends/m235i-carplay`](https://github.com/4-legends/m235i-carplay)（★ 0）
+- [`Group-AoiGenkyou/dsh-mikan`](https://github.com/Group-AoiGenkyou/dsh-mikan)（★ 3）
+- [`cwanglab/cli-council`](https://github.com/cwanglab/cli-council)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -58,6 +58,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-27 23:08 UTC | 整点自动 | +2 | -0 | +2 | 2339 |
 | 2026-12-27 22:08 UTC | 整点自动 | +2 | -0 | +2 | 2337 |
 | 2026-12-27 21:08 UTC | 整点自动 | +1 | -0 | +1 | 2335 |
 | 2026-12-27 20:08 UTC | 整点自动 | +1 | -0 | +1 | 2334 |
@@ -67,7 +68,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-27 17:08 UTC | 整点自动 | +12 | -1 | +11 | 2323 |
 | 2026-12-27 16:08 UTC | 整点自动 | +7 | -5 | +2 | 2312 |
 | 2026-12-27 15:08 UTC | 整点自动 | +11 | -2 | +9 | 2310 |
-| 2026-12-27 14:28 UTC | 整点自动 | +3 | -1 | +2 | 2301 |
 <!-- MITNC-CHANGES:END -->
 
 ---
