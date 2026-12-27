@@ -37,21 +37,20 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 18:08 UTC** · 当前已核验采用仓库：**2328** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 19:08 UTC** · 当前已核验采用仓库：**2332** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-27 17:08 UTC → 2026-12-27 18:08 UTC）
+### 最近一轮变更（2026-12-27 18:08 UTC → 2026-12-27 19:08 UTC）
 
-- **新增采用：** +5 个
+- **新增采用：** +4 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +5 个
+- **净变化：** +4 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`lurkenygr/fe10-recompiler`](https://github.com/lurkenygr/fe10-recompiler)（★ 1）
-- [`ThreeMACH/ksp-mod-localization`](https://github.com/ThreeMACH/ksp-mod-localization)（★ 0）
-- [`Ayoki486/venera-sources`](https://github.com/Ayoki486/venera-sources)（★ 0）
-- [`henry16574/MorionDocument`](https://github.com/henry16574/MorionDocument)（★ 0）
-- [`SDFSCSFDSD/Claude.rs`](https://github.com/SDFSCSFDSD/Claude.rs)（★ 0）
+- [`JeSaisPaz/GT-Beyond-Studio`](https://github.com/JeSaisPaz/GT-Beyond-Studio)（★ 0）
+- [`Mahjong404/Loomplay`](https://github.com/Mahjong404/Loomplay)（★ 0）
+- [`Winter-And-You-Gone/HarmonicBus`](https://github.com/Winter-And-You-Gone/HarmonicBus)（★ 0）
+- [`yohalchen/hoper`](https://github.com/yohalchen/hoper)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -61,6 +60,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-27 19:08 UTC | 整点自动 | +4 | -0 | +4 | 2332 |
 | 2026-12-27 18:08 UTC | 整点自动 | +5 | -0 | +5 | 2328 |
 | 2026-12-27 17:08 UTC | 整点自动 | +12 | -1 | +11 | 2323 |
 | 2026-12-27 16:08 UTC | 整点自动 | +7 | -5 | +2 | 2312 |
@@ -70,7 +70,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-27 13:08 UTC | 整点自动 | +18 | -0 | +18 | 2274 |
 | 2026-12-27 12:08 UTC | 整点自动 | +4 | -0 | +4 | 2256 |
 | 2026-12-27 11:09 UTC | 整点自动 | +13 | -2 | +11 | 2252 |
-| 2026-12-27 10:09 UTC | 整点自动 | +3 | -5 | -2 | 2241 |
 <!-- MITNC-CHANGES:END -->
 
 ---
