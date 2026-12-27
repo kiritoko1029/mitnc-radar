@@ -37,32 +37,40 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 10:09 UTC** · 当前已核验采用仓库：**2241** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 11:09 UTC** · 当前已核验采用仓库：**2252** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-27 09:09 UTC → 2026-12-27 10:09 UTC）
+### 最近一轮变更（2026-12-27 10:09 UTC → 2026-12-27 11:09 UTC）
 
-- **新增采用：** +3 个
-- **撤换 / 移除：** -5 个
-- **净变化：** -2 个
+- **新增采用：** +13 个
+- **撤换 / 移除：** -2 个
+- **净变化：** +11 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`H-ATK/Man-code`](https://github.com/H-ATK/Man-code)（★ 0）
-- [`KiyoyoyoA/Vellum`](https://github.com/KiyoyoyoA/Vellum)（★ 0）
-- [`HS-LaoYao/TimerRoot-KSUN`](https://github.com/HS-LaoYao/TimerRoot-KSUN)（★ 0）
+- [`alwaysmy/XLink-Debugger`](https://github.com/alwaysmy/XLink-Debugger)（★ 29）
+- [`KonmaKanSinPack/DRF-Pansharpening`](https://github.com/KonmaKanSinPack/DRF-Pansharpening)（★ 8）
+- [`Pretic/Perch`](https://github.com/Pretic/Perch)（★ 3）
+- [`12202106/antigravity-elements`](https://github.com/12202106/antigravity-elements)（★ 2）
+- [`SnowEagle-Kn/industrial-cad-agent-showcase`](https://github.com/SnowEagle-Kn/industrial-cad-agent-showcase)（★ 1）
+- [`CzZmessages/DeepSeek-App-LAN-WAN-Android`](https://github.com/CzZmessages/DeepSeek-App-LAN-WAN-Android)（★ 1）
+- [`W2doingnothing/PolyTable`](https://github.com/W2doingnothing/PolyTable)（★ 0）
+- [`Einstellung/health-partner`](https://github.com/Einstellung/health-partner)（★ 0）
+- [`3311625060a-bot/fuse-autoscan`](https://github.com/3311625060a-bot/fuse-autoscan)（★ 0）
+- [`a5566123s/A5-OSK`](https://github.com/a5566123s/A5-OSK)（★ 0）
+- [`T-meow/MateEngine2-DeepSeek`](https://github.com/T-meow/MateEngine2-DeepSeek)（★ 0）
+- [`ShiminLee/PlatonicGram-SMILES-v1`](https://github.com/ShiminLee/PlatonicGram-SMILES-v1)（★ 0）
+- [`evaccorp/boardpack`](https://github.com/evaccorp/boardpack)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`clealove4396/qiu-zhi-xiang-mu-rag`](https://github.com/clealove4396/qiu-zhi-xiang-mu-rag)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/dsh-bridge`](https://github.com/godcreator-gwb/dsh-bridge)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/codex-bridge`](https://github.com/godcreator-gwb/codex-bridge)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/godcreator-gwb.github.io`](https://github.com/godcreator-gwb/godcreator-gwb.github.io)（★ 0） — 原文件 `LICENSE`
-- [`godcreator-gwb/dev-workflow-skills`](https://github.com/godcreator-gwb/dev-workflow-skills)（★ 0） — 原文件 `LICENSE`
+- [`AllenLensu/abstract-skill`](https://github.com/AllenLensu/abstract-skill)（★ 0） — 原文件 `LICENSE`
+- [`godcreator-gwb/ui-shell`](https://github.com/godcreator-gwb/ui-shell)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-27 11:09 UTC | 整点自动 | +13 | -2 | +11 | 2252 |
 | 2026-12-27 10:09 UTC | 整点自动 | +3 | -5 | -2 | 2241 |
 | 2026-12-27 09:09 UTC | 整点自动 | +8 | -15 | -7 | 2243 |
 | 2026-12-27 08:08 UTC | 整点自动 | +26 | -1 | +25 | 2250 |
@@ -72,7 +80,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-27 05:08 UTC | 整点自动 | +2 | -1 | +1 | 2209 |
 | 2026-12-27 04:08 UTC | 整点自动 | +3 | -4 | -1 | 2208 |
 | 2026-12-27 03:08 UTC | 整点自动 | +11 | -10 | +1 | 2209 |
-| 2026-12-27 02:08 UTC | 整点自动 | +2 | -1 | +1 | 2208 |
 <!-- MITNC-CHANGES:END -->
 
 ---
