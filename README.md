@@ -37,38 +37,32 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 04:08 UTC** · 当前已核验采用仓库：**2364** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 05:08 UTC** · 当前已核验采用仓库：**2367** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-28 03:08 UTC → 2026-12-28 04:08 UTC）
+### 最近一轮变更（2026-12-28 04:08 UTC → 2026-12-28 05:08 UTC）
 
-- **新增采用：** +13 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +12 个
+- **新增采用：** +5 个
+- **撤换 / 移除：** -2 个
+- **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`dictator9192/nanovllm`](https://github.com/dictator9192/nanovllm)（★ 0）
-- [`supermartian/extra-hardened`](https://github.com/supermartian/extra-hardened)（★ 0）
-- [`louieshadow1/moye-community`](https://github.com/louieshadow1/moye-community)（★ 0）
-- [`xinyulan810/BDTweaks`](https://github.com/xinyulan810/BDTweaks)（★ 0）
-- [`LouisChenParfait/SpatialAudioTool`](https://github.com/LouisChenParfait/SpatialAudioTool)（★ 0）
-- [`LouisChenParfait/SpeakerCaption`](https://github.com/LouisChenParfait/SpeakerCaption)（★ 0）
-- [`LouisChenParfait/VR360Studio`](https://github.com/LouisChenParfait/VR360Studio)（★ 0）
-- [`LouisChenParfait/xiaqiukui`](https://github.com/LouisChenParfait/xiaqiukui)（★ 0）
-- [`LouisChenParfait/Spacetime-TimeFlow`](https://github.com/LouisChenParfait/Spacetime-TimeFlow)（★ 0）
-- [`LouisChenParfait/hanzi-ascii-art`](https://github.com/LouisChenParfait/hanzi-ascii-art)（★ 0）
-- [`ikun441/get-out-code`](https://github.com/ikun441/get-out-code)（★ 0）
-- [`ikun441/novelos`](https://github.com/ikun441/novelos)（★ 0）
-- [`liaocatcat/manju-workbench`](https://github.com/liaocatcat/manju-workbench)（★ 0）
+- [`billypc025/nodelib2-commander`](https://github.com/billypc025/nodelib2-commander)（★ 0）
+- [`billypc025/nodelib2-utils`](https://github.com/billypc025/nodelib2-utils)（★ 0）
+- [`shensy1335/Codex-iO`](https://github.com/shensy1335/Codex-iO)（★ 0）
+- [`chenxingyu955-sys/FileCheck`](https://github.com/chenxingyu955-sys/FileCheck)（★ 0）
+- [`J1mmyLau/ArkRL-Control`](https://github.com/J1mmyLau/ArkRL-Control)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`HeLingQi/RustSCP`](https://github.com/HeLingQi/RustSCP)（★ 0） — 原文件 `LICENSE`
+- [`TrissElan/uniwa-q100-lineage-20`](https://github.com/TrissElan/uniwa-q100-lineage-20)（★ 3） — 原文件 `LICENSE`
+- [`TrissElan/doov-m2-lineage-21`](https://github.com/TrissElan/doov-m2-lineage-21)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-28 05:08 UTC | 整点自动 | +5 | -2 | +3 | 2367 |
 | 2026-12-28 04:08 UTC | 整点自动 | +13 | -1 | +12 | 2364 |
 | 2026-12-28 03:08 UTC | 整点自动 | +4 | -0 | +4 | 2352 |
 | 2026-12-28 02:08 UTC | 整点自动 | +1 | -0 | +1 | 2348 |
@@ -78,7 +72,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-27 23:08 UTC | 整点自动 | +2 | -0 | +2 | 2339 |
 | 2026-12-27 22:08 UTC | 整点自动 | +2 | -0 | +2 | 2337 |
 | 2026-12-27 21:08 UTC | 整点自动 | +1 | -0 | +1 | 2335 |
-| 2026-12-27 20:08 UTC | 整点自动 | +1 | -0 | +1 | 2334 |
 <!-- MITNC-CHANGES:END -->
 
 ---
