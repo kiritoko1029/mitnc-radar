@@ -37,31 +37,34 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 05:08 UTC** · 当前已核验采用仓库：**2367** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 06:03 UTC** · 当前已核验采用仓库：**2375** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-28 04:08 UTC → 2026-12-28 05:08 UTC）
+### 最近一轮变更（2026-12-28 05:08 UTC → 2026-12-28 06:03 UTC）
 
-- **新增采用：** +5 个
-- **撤换 / 移除：** -2 个
-- **净变化：** +3 个
+- **新增采用：** +8 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +8 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`billypc025/nodelib2-commander`](https://github.com/billypc025/nodelib2-commander)（★ 0）
-- [`billypc025/nodelib2-utils`](https://github.com/billypc025/nodelib2-utils)（★ 0）
-- [`shensy1335/Codex-iO`](https://github.com/shensy1335/Codex-iO)（★ 0）
-- [`chenxingyu955-sys/FileCheck`](https://github.com/chenxingyu955-sys/FileCheck)（★ 0）
-- [`J1mmyLau/ArkRL-Control`](https://github.com/J1mmyLau/ArkRL-Control)（★ 0）
+- [`wanrenjie/AIPlanMonitor`](https://github.com/wanrenjie/AIPlanMonitor)（★ 2）
+- [`kotoriww/eh-vision-plugin`](https://github.com/kotoriww/eh-vision-plugin)（★ 0）
+- [`tandem-linux/tandem-os`](https://github.com/tandem-linux/tandem-os)（★ 0）
+- [`tandem-linux/aci`](https://github.com/tandem-linux/aci)（★ 0）
+- [`zhouyu08512-collab/agent-kernel`](https://github.com/zhouyu08512-collab/agent-kernel)（★ 0）
+- [`billypc025/react-router-min`](https://github.com/billypc025/react-router-min)（★ 0）
+- [`xiaoronglv/proxy-rules`](https://github.com/xiaoronglv/proxy-rules)（★ 0）
+- [`billypc025/nodelib-file`](https://github.com/billypc025/nodelib-file)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`TrissElan/uniwa-q100-lineage-20`](https://github.com/TrissElan/uniwa-q100-lineage-20)（★ 3） — 原文件 `LICENSE`
-- [`TrissElan/doov-m2-lineage-21`](https://github.com/TrissElan/doov-m2-lineage-21)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-28 06:03 UTC | 整点自动 | +8 | -0 | +8 | 2375 |
 | 2026-12-28 05:08 UTC | 整点自动 | +5 | -2 | +3 | 2367 |
 | 2026-12-28 04:08 UTC | 整点自动 | +13 | -1 | +12 | 2364 |
 | 2026-12-28 03:08 UTC | 整点自动 | +4 | -0 | +4 | 2352 |
@@ -71,7 +74,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-27 23:44 UTC | 整点自动 | +2 | -0 | +2 | 2341 |
 | 2026-12-27 23:08 UTC | 整点自动 | +2 | -0 | +2 | 2339 |
 | 2026-12-27 22:08 UTC | 整点自动 | +2 | -0 | +2 | 2337 |
-| 2026-12-27 21:08 UTC | 整点自动 | +1 | -0 | +1 | 2335 |
 <!-- MITNC-CHANGES:END -->
 
 ---
