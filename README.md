@@ -37,33 +37,38 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 12:08 UTC** · 当前已核验采用仓库：**2417** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 13:09 UTC** · 当前已核验采用仓库：**2426** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-28 11:09 UTC → 2026-12-28 12:08 UTC）
+### 最近一轮变更（2026-12-28 12:08 UTC → 2026-12-28 13:09 UTC）
 
-- **新增采用：** +8 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +7 个
+- **新增采用：** +11 个
+- **撤换 / 移除：** -2 个
+- **净变化：** +9 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`silverpoetry/Rainium`](https://github.com/silverpoetry/Rainium)（★ 4）
-- [`QpenderFTP/ReTunl`](https://github.com/QpenderFTP/ReTunl)（★ 2）
-- [`rock2126/lex`](https://github.com/rock2126/lex)（★ 2）
-- [`jkim8k/autolab`](https://github.com/jkim8k/autolab)（★ 1）
-- [`miyune1314/codex-client`](https://github.com/miyune1314/codex-client)（★ 0）
-- [`soyou19/douyin-download`](https://github.com/soyou19/douyin-download)（★ 0）
-- [`huanyun1387/StarryNight`](https://github.com/huanyun1387/StarryNight)（★ 0）
-- [`LL-first-live/operation-clean-house-preview`](https://github.com/LL-first-live/operation-clean-house-preview)（★ 0）
+- [`EZCWYC/Question_Distribution`](https://github.com/EZCWYC/Question_Distribution)（★ 1）
+- [`ouweifan/ac7-solo-tdm`](https://github.com/ouweifan/ac7-solo-tdm)（★ 0）
+- [`bitdynamo-website/axioncut`](https://github.com/bitdynamo-website/axioncut)（★ 0）
+- [`WUBAT964/kards-open-server`](https://github.com/WUBAT964/kards-open-server)（★ 0）
+- [`anatoyu/AuraGpuSync`](https://github.com/anatoyu/AuraGpuSync)（★ 0）
+- [`Githubandme/coolapk-glass`](https://github.com/Githubandme/coolapk-glass)（★ 0）
+- [`TfiyuenLau/orca-router-plugin`](https://github.com/TfiyuenLau/orca-router-plugin)（★ 0）
+- [`Golden2002/biology-teaching-studio`](https://github.com/Golden2002/biology-teaching-studio)（★ 0）
+- [`Cbphcr/qwen4-m6-engine`](https://github.com/Cbphcr/qwen4-m6-engine)（★ 0）
+- [`JackWPP/buct-smartclass`](https://github.com/JackWPP/buct-smartclass)（★ 0）
+- [`jimmypury/dsh-input-modalities-autodetect`](https://github.com/jimmypury/dsh-input-modalities-autodetect)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`gongchunru/agys`](https://github.com/gongchunru/agys)（★ 0） — 原文件 `LICENSE`
+- [`Shiaoming123/Pounce`](https://github.com/Shiaoming123/Pounce)（★ 3） — 原文件 `LICENSE`
+- [`soyou19/douyin-download`](https://github.com/soyou19/douyin-download)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-28 13:09 UTC | 整点自动 | +11 | -2 | +9 | 2426 |
 | 2026-12-28 12:08 UTC | 整点自动 | +8 | -1 | +7 | 2417 |
 | 2026-12-28 11:09 UTC | 整点自动 | +4 | -2 | +2 | 2410 |
 | 2026-12-28 10:08 UTC | 整点自动 | +8 | -3 | +5 | 2408 |
@@ -73,7 +78,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-28 06:08 UTC | 整点自动 | +2 | -0 | +2 | 2377 |
 | 2026-12-28 06:03 UTC | 整点自动 | +8 | -0 | +8 | 2375 |
 | 2026-12-28 05:08 UTC | 整点自动 | +5 | -2 | +3 | 2367 |
-| 2026-12-28 04:08 UTC | 整点自动 | +13 | -1 | +12 | 2364 |
 <!-- MITNC-CHANGES:END -->
 
 ---
