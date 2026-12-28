@@ -37,35 +37,42 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 15:08 UTC** · 当前已核验采用仓库：**2435** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 16:08 UTC** · 当前已核验采用仓库：**2444** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-28 14:08 UTC → 2026-12-28 15:08 UTC）
+### 最近一轮变更（2026-12-28 15:08 UTC → 2026-12-28 16:08 UTC）
 
-- **新增采用：** +10 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +10 个
+- **新增采用：** +13 个
+- **撤换 / 移除：** -4 个
+- **净变化：** +9 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`noneleon/QuantLab`](https://github.com/noneleon/QuantLab)（★ 1）
-- [`AdventureNLearn/open-movie-machine`](https://github.com/AdventureNLearn/open-movie-machine)（★ 0）
-- [`esp1509303472-dotcom/qwen4-musa-s4000-day0`](https://github.com/esp1509303472-dotcom/qwen4-musa-s4000-day0)（★ 0）
-- [`WangsYi/xmusic`](https://github.com/WangsYi/xmusic)（★ 0）
-- [`66hh/UmberDecompiler`](https://github.com/66hh/UmberDecompiler)（★ 0）
-- [`lightless233/my-pi-statusline`](https://github.com/lightless233/my-pi-statusline)（★ 0）
-- [`smxlrs/cubedrift`](https://github.com/smxlrs/cubedrift)（★ 0）
-- [`4fuu/style-ref-pulseboard`](https://github.com/4fuu/style-ref-pulseboard)（★ 0）
-- [`shanglibei/SpireShuffle`](https://github.com/shanglibei/SpireShuffle)（★ 0）
-- [`wxxtae/DDalGGak`](https://github.com/wxxtae/DDalGGak)（★ 0）
+- [`X-LunarPale/LunarCore-LC`](https://github.com/X-LunarPale/LunarCore-LC)（★ 3）
+- [`TeaAlc/ai_bonsai27`](https://github.com/TeaAlc/ai_bonsai27)（★ 1）
+- [`ZhuMengan/dsh-doclib-plugin`](https://github.com/ZhuMengan/dsh-doclib-plugin)（★ 0）
+- [`Siga-NN-0621/Finals-Studio`](https://github.com/Siga-NN-0621/Finals-Studio)（★ 0）
+- [`H97y/spec-delivery`](https://github.com/H97y/spec-delivery)（★ 0）
+- [`NONe1010-baaw/RealtimeCap`](https://github.com/NONe1010-baaw/RealtimeCap)（★ 0）
+- [`lingcat521/vivo-y35-root-tutorial`](https://github.com/lingcat521/vivo-y35-root-tutorial)（★ 0）
+- [`WK0n9/SuperChargingAnimeForDesktop`](https://github.com/WK0n9/SuperChargingAnimeForDesktop)（★ 0）
+- [`dawsonmatthew402/KingLosslessAudio`](https://github.com/dawsonmatthew402/KingLosslessAudio)（★ 0）
+- [`AutumnRM/course-helper-ext`](https://github.com/AutumnRM/course-helper-ext)（★ 0）
+- [`smxlrs/kubodrift`](https://github.com/smxlrs/kubodrift)（★ 0）
+- [`Equation1tian/astrbot_plugin_siwc_agent`](https://github.com/Equation1tian/astrbot_plugin_siwc_agent)（★ 0）
+- [`12202106/vellum`](https://github.com/12202106/vellum)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`commiyou/claw-capture`](https://github.com/commiyou/claw-capture)（★ 0） — 原文件 `LICENSE`
+- [`lihao20110/markbrew`](https://github.com/lihao20110/markbrew)（★ 0） — 原文件 `LICENSE`
+- [`usehaoV/markbrew`](https://github.com/usehaoV/markbrew)（★ 0） — 原文件 `LICENSE`
+- [`cwanglab/cli-council`](https://github.com/cwanglab/cli-council)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-28 16:08 UTC | 整点自动 | +13 | -4 | +9 | 2444 |
 | 2026-12-28 15:08 UTC | 整点自动 | +10 | -0 | +10 | 2435 |
 | 2026-12-28 14:08 UTC | 整点自动 | +6 | -7 | -1 | 2425 |
 | 2026-12-28 13:09 UTC | 整点自动 | +11 | -2 | +9 | 2426 |
@@ -75,7 +82,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-28 09:08 UTC | 整点自动 | +7 | -1 | +6 | 2403 |
 | 2026-12-28 08:08 UTC | 整点自动 | +15 | -1 | +14 | 2397 |
 | 2026-12-28 07:08 UTC | 整点自动 | +7 | -1 | +6 | 2383 |
-| 2026-12-28 06:08 UTC | 整点自动 | +2 | -0 | +2 | 2377 |
 <!-- MITNC-CHANGES:END -->
 
 ---
