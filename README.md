@@ -37,40 +37,33 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 08:08 UTC** · 当前已核验采用仓库：**2397** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 09:08 UTC** · 当前已核验采用仓库：**2403** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-28 07:08 UTC → 2026-12-28 08:08 UTC）
+### 最近一轮变更（2026-12-28 08:08 UTC → 2026-12-28 09:08 UTC）
 
-- **新增采用：** +15 个
+- **新增采用：** +7 个
 - **撤换 / 移除：** -1 个
-- **净变化：** +14 个
+- **净变化：** +6 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`vngnc3/mf-assets`](https://github.com/vngnc3/mf-assets)（★ 2）
-- [`keithxc/bead-pattern-studio`](https://github.com/keithxc/bead-pattern-studio)（★ 1）
-- [`Yangxiaolongismygirl/personal-workbench`](https://github.com/Yangxiaolongismygirl/personal-workbench)（★ 0）
-- [`PhoenEpic0721/AnimeConsole`](https://github.com/PhoenEpic0721/AnimeConsole)（★ 0）
-- [`guccang/OPCStudio`](https://github.com/guccang/OPCStudio)（★ 0）
-- [`yhc904444-eng/fluidscale-rs`](https://github.com/yhc904444-eng/fluidscale-rs)（★ 0）
-- [`carcorti/A385971`](https://github.com/carcorti/A385971)（★ 0）
-- [`ArmourPiercer1/research-skills`](https://github.com/ArmourPiercer1/research-skills)（★ 0）
-- [`scriptk1d/packvector`](https://github.com/scriptk1d/packvector)（★ 0）
-- [`guccang/opc-vpn`](https://github.com/guccang/opc-vpn)（★ 0）
-- [`keithxc/ledgerlens`](https://github.com/keithxc/ledgerlens)（★ 0）
-- [`keithxc/voice-input`](https://github.com/keithxc/voice-input)（★ 0）
-- [`keithxc/winlab`](https://github.com/keithxc/winlab)（★ 0）
-- [`keithxc/dotfiles`](https://github.com/keithxc/dotfiles)（★ 0）
-- [`keithxc/agyd`](https://github.com/keithxc/agyd)（★ 0）
+- [`luoxiao42/qingyan-android`](https://github.com/luoxiao42/qingyan-android)（★ 1）
+- [`heliospanda-design/video-director`](https://github.com/heliospanda-design/video-director)（★ 0）
+- [`Mahdikalantari555/BloodTorch`](https://github.com/Mahdikalantari555/BloodTorch)（★ 0）
+- [`LittleWhiteTang/AI-Voyage`](https://github.com/LittleWhiteTang/AI-Voyage)（★ 0）
+- [`Yue0404/YunaForeignResources`](https://github.com/Yue0404/YunaForeignResources)（★ 0）
+- [`gg4224681/antigravity-lock`](https://github.com/gg4224681/antigravity-lock)（★ 0）
+- [`leo-cheung-itlger/codex-proxy-fix`](https://github.com/leo-cheung-itlger/codex-proxy-fix)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`KibyouMoe/FlintStarEngine`](https://github.com/KibyouMoe/FlintStarEngine)（★ 0） — 原文件 `LICENSE`
+- [`iorca/slimkvm-n1-build`](https://github.com/iorca/slimkvm-n1-build)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-28 09:08 UTC | 整点自动 | +7 | -1 | +6 | 2403 |
 | 2026-12-28 08:08 UTC | 整点自动 | +15 | -1 | +14 | 2397 |
 | 2026-12-28 07:08 UTC | 整点自动 | +7 | -1 | +6 | 2383 |
 | 2026-12-28 06:08 UTC | 整点自动 | +2 | -0 | +2 | 2377 |
@@ -80,7 +73,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-28 03:08 UTC | 整点自动 | +4 | -0 | +4 | 2352 |
 | 2026-12-28 02:08 UTC | 整点自动 | +1 | -0 | +1 | 2348 |
 | 2026-12-28 01:08 UTC | 整点自动 | +4 | -1 | +3 | 2347 |
-| 2026-12-28 00:08 UTC | 整点自动 | +3 | -0 | +3 | 2344 |
 <!-- MITNC-CHANGES:END -->
 
 ---
