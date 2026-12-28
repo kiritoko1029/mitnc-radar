@@ -37,41 +37,29 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 16:08 UTC** · 当前已核验采用仓库：**2444** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 16:22 UTC** · 当前已核验采用仓库：**2447** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-28 15:08 UTC → 2026-12-28 16:08 UTC）
+### 最近一轮变更（2026-12-28 16:08 UTC → 2026-12-28 16:22 UTC）
 
-- **新增采用：** +13 个
-- **撤换 / 移除：** -4 个
-- **净变化：** +9 个
+- **新增采用：** +3 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`X-LunarPale/LunarCore-LC`](https://github.com/X-LunarPale/LunarCore-LC)（★ 3）
-- [`TeaAlc/ai_bonsai27`](https://github.com/TeaAlc/ai_bonsai27)（★ 1）
-- [`ZhuMengan/dsh-doclib-plugin`](https://github.com/ZhuMengan/dsh-doclib-plugin)（★ 0）
-- [`Siga-NN-0621/Finals-Studio`](https://github.com/Siga-NN-0621/Finals-Studio)（★ 0）
-- [`H97y/spec-delivery`](https://github.com/H97y/spec-delivery)（★ 0）
-- [`NONe1010-baaw/RealtimeCap`](https://github.com/NONe1010-baaw/RealtimeCap)（★ 0）
-- [`lingcat521/vivo-y35-root-tutorial`](https://github.com/lingcat521/vivo-y35-root-tutorial)（★ 0）
-- [`WK0n9/SuperChargingAnimeForDesktop`](https://github.com/WK0n9/SuperChargingAnimeForDesktop)（★ 0）
-- [`dawsonmatthew402/KingLosslessAudio`](https://github.com/dawsonmatthew402/KingLosslessAudio)（★ 0）
-- [`AutumnRM/course-helper-ext`](https://github.com/AutumnRM/course-helper-ext)（★ 0）
-- [`smxlrs/kubodrift`](https://github.com/smxlrs/kubodrift)（★ 0）
-- [`Equation1tian/astrbot_plugin_siwc_agent`](https://github.com/Equation1tian/astrbot_plugin_siwc_agent)（★ 0）
-- [`12202106/vellum`](https://github.com/12202106/vellum)（★ 0）
+- [`dawsonmatthew402/HoLographic-eXtension`](https://github.com/dawsonmatthew402/HoLographic-eXtension)（★ 0）
+- [`DefyWish/glow-plot`](https://github.com/DefyWish/glow-plot)（★ 0）
+- [`webees/minicall`](https://github.com/webees/minicall)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`commiyou/claw-capture`](https://github.com/commiyou/claw-capture)（★ 0） — 原文件 `LICENSE`
-- [`lihao20110/markbrew`](https://github.com/lihao20110/markbrew)（★ 0） — 原文件 `LICENSE`
-- [`usehaoV/markbrew`](https://github.com/usehaoV/markbrew)（★ 0） — 原文件 `LICENSE`
-- [`cwanglab/cli-council`](https://github.com/cwanglab/cli-council)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-28 16:22 UTC | 整点自动 | +3 | -0 | +3 | 2447 |
 | 2026-12-28 16:08 UTC | 整点自动 | +13 | -4 | +9 | 2444 |
 | 2026-12-28 15:08 UTC | 整点自动 | +10 | -0 | +10 | 2435 |
 | 2026-12-28 14:08 UTC | 整点自动 | +6 | -7 | -1 | 2425 |
@@ -81,7 +69,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-28 10:08 UTC | 整点自动 | +8 | -3 | +5 | 2408 |
 | 2026-12-28 09:08 UTC | 整点自动 | +7 | -1 | +6 | 2403 |
 | 2026-12-28 08:08 UTC | 整点自动 | +15 | -1 | +14 | 2397 |
-| 2026-12-28 07:08 UTC | 整点自动 | +7 | -1 | +6 | 2383 |
 <!-- MITNC-CHANGES:END -->
 
 ---
