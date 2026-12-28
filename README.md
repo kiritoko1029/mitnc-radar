@@ -37,18 +37,19 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-27 23:44 UTC** · 当前已核验采用仓库：**2341** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 00:08 UTC** · 当前已核验采用仓库：**2344** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-27 23:08 UTC → 2026-12-27 23:44 UTC）
+### 最近一轮变更（2026-12-27 23:44 UTC → 2026-12-28 00:08 UTC）
 
-- **新增采用：** +2 个
+- **新增采用：** +3 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +2 个
+- **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`CL-matt/gemini-high-thinking-loc`](https://github.com/CL-matt/gemini-high-thinking-loc)（★ 0）
-- [`yiwubianjihui/ybh-typesetter`](https://github.com/yiwubianjihui/ybh-typesetter)（★ 0）
+- [`lastingchild/spark-hy41`](https://github.com/lastingchild/spark-hy41)（★ 0）
+- [`JH427/SIN`](https://github.com/JH427/SIN)（★ 0）
+- [`txchen/mangaroom`](https://github.com/txchen/mangaroom)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -58,6 +59,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-28 00:08 UTC | 整点自动 | +3 | -0 | +3 | 2344 |
 | 2026-12-27 23:44 UTC | 整点自动 | +2 | -0 | +2 | 2341 |
 | 2026-12-27 23:08 UTC | 整点自动 | +2 | -0 | +2 | 2339 |
 | 2026-12-27 22:08 UTC | 整点自动 | +2 | -0 | +2 | 2337 |
@@ -67,7 +69,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-27 19:08 UTC | 整点自动 | +4 | -0 | +4 | 2332 |
 | 2026-12-27 18:08 UTC | 整点自动 | +5 | -0 | +5 | 2328 |
 | 2026-12-27 17:08 UTC | 整点自动 | +12 | -1 | +11 | 2323 |
-| 2026-12-27 16:08 UTC | 整点自动 | +7 | -5 | +2 | 2312 |
 <!-- MITNC-CHANGES:END -->
 
 ---
