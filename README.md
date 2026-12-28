@@ -37,37 +37,36 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 14:08 UTC** · 当前已核验采用仓库：**2425** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 15:08 UTC** · 当前已核验采用仓库：**2435** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-28 13:09 UTC → 2026-12-28 14:08 UTC）
+### 最近一轮变更（2026-12-28 14:08 UTC → 2026-12-28 15:08 UTC）
 
-- **新增采用：** +6 个
-- **撤换 / 移除：** -7 个
-- **净变化：** -1 个
+- **新增采用：** +10 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +10 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`mmmoutong/NJUPT-AutoLogin`](https://github.com/mmmoutong/NJUPT-AutoLogin)（★ 0）
-- [`turboegg1145/liang-vs-dario`](https://github.com/turboegg1145/liang-vs-dario)（★ 0）
-- [`Rim-World/Maka-Opencode-Go`](https://github.com/Rim-World/Maka-Opencode-Go)（★ 0）
-- [`FandeYIbiao07/hqd-indonesia-plugin`](https://github.com/FandeYIbiao07/hqd-indonesia-plugin)（★ 0）
-- [`dashxio/Patera`](https://github.com/dashxio/Patera)（★ 0）
-- [`axioncut/axioncut`](https://github.com/axioncut/axioncut)（★ 0）
+- [`noneleon/QuantLab`](https://github.com/noneleon/QuantLab)（★ 1）
+- [`AdventureNLearn/open-movie-machine`](https://github.com/AdventureNLearn/open-movie-machine)（★ 0）
+- [`esp1509303472-dotcom/qwen4-musa-s4000-day0`](https://github.com/esp1509303472-dotcom/qwen4-musa-s4000-day0)（★ 0）
+- [`WangsYi/xmusic`](https://github.com/WangsYi/xmusic)（★ 0）
+- [`66hh/UmberDecompiler`](https://github.com/66hh/UmberDecompiler)（★ 0）
+- [`lightless233/my-pi-statusline`](https://github.com/lightless233/my-pi-statusline)（★ 0）
+- [`smxlrs/cubedrift`](https://github.com/smxlrs/cubedrift)（★ 0）
+- [`4fuu/style-ref-pulseboard`](https://github.com/4fuu/style-ref-pulseboard)（★ 0）
+- [`shanglibei/SpireShuffle`](https://github.com/shanglibei/SpireShuffle)（★ 0）
+- [`wxxtae/DDalGGak`](https://github.com/wxxtae/DDalGGak)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`faertong123/ic-rag-workbench`](https://github.com/faertong123/ic-rag-workbench)（★ 1） — 原文件 `LICENSE`
-- [`faertong123/ic-physics-lab`](https://github.com/faertong123/ic-physics-lab)（★ 1） — 原文件 `LICENSE`
-- [`faertong123/faertong123.github.io`](https://github.com/faertong123/faertong123.github.io)（★ 0） — 原文件 `LICENSE`
-- [`faertong123/silicon-atlas`](https://github.com/faertong123/silicon-atlas)（★ 0） — 原文件 `LICENSE`
-- [`faertong123/verilog-playground`](https://github.com/faertong123/verilog-playground)（★ 0） — 原文件 `LICENSE`
-- [`faertong123/chip-layout-studio`](https://github.com/faertong123/chip-layout-studio)（★ 0） — 原文件 `LICENSE`
-- [`faertong123/riscv-pipeline-lab`](https://github.com/faertong123/riscv-pipeline-lab)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-28 15:08 UTC | 整点自动 | +10 | -0 | +10 | 2435 |
 | 2026-12-28 14:08 UTC | 整点自动 | +6 | -7 | -1 | 2425 |
 | 2026-12-28 13:09 UTC | 整点自动 | +11 | -2 | +9 | 2426 |
 | 2026-12-28 12:08 UTC | 整点自动 | +8 | -1 | +7 | 2417 |
@@ -77,7 +76,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-28 08:08 UTC | 整点自动 | +15 | -1 | +14 | 2397 |
 | 2026-12-28 07:08 UTC | 整点自动 | +7 | -1 | +6 | 2383 |
 | 2026-12-28 06:08 UTC | 整点自动 | +2 | -0 | +2 | 2377 |
-| 2026-12-28 06:03 UTC | 整点自动 | +8 | -0 | +8 | 2375 |
 <!-- MITNC-CHANGES:END -->
 
 ---
