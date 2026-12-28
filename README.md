@@ -37,29 +37,31 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 18:08 UTC** · 当前已核验采用仓库：**2457** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 19:08 UTC** · 当前已核验采用仓库：**2459** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-28 17:08 UTC → 2026-12-28 18:08 UTC）
+### 最近一轮变更（2026-12-28 18:08 UTC → 2026-12-28 19:08 UTC）
 
 - **新增采用：** +4 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +4 个
+- **撤换 / 移除：** -2 个
+- **净变化：** +2 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`beichenshu/wps-unhijack`](https://github.com/beichenshu/wps-unhijack)（★ 0）
-- [`4fuu/style-ref-days-slider`](https://github.com/4fuu/style-ref-days-slider)（★ 0）
-- [`iam-maxim/dsh-browser-dom`](https://github.com/iam-maxim/dsh-browser-dom)（★ 0）
-- [`a1623040547-source/vivy-fluorite`](https://github.com/a1623040547-source/vivy-fluorite)（★ 0）
+- [`zrQ3/wps-unhijack`](https://github.com/zrQ3/wps-unhijack)（★ 1）
+- [`serenamustrich/YuePanel`](https://github.com/serenamustrich/YuePanel)（★ 0）
+- [`AttackOrder/rustGfx1101LlmInference`](https://github.com/AttackOrder/rustGfx1101LlmInference)（★ 0）
+- [`TuvokYang/litshop`](https://github.com/TuvokYang/litshop)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`TianyiTwT/Draconis`](https://github.com/TianyiTwT/Draconis)（★ 0） — 原文件 `LICENSE`
+- [`beichenshu/wps-unhijack`](https://github.com/beichenshu/wps-unhijack)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-28 19:08 UTC | 整点自动 | +4 | -2 | +2 | 2459 |
 | 2026-12-28 18:08 UTC | 整点自动 | +4 | -0 | +4 | 2457 |
 | 2026-12-28 17:08 UTC | 整点自动 | +6 | -0 | +6 | 2453 |
 | 2026-12-28 16:22 UTC | 整点自动 | +3 | -0 | +3 | 2447 |
@@ -69,7 +71,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-28 13:09 UTC | 整点自动 | +11 | -2 | +9 | 2426 |
 | 2026-12-28 12:08 UTC | 整点自动 | +8 | -1 | +7 | 2417 |
 | 2026-12-28 11:09 UTC | 整点自动 | +4 | -2 | +2 | 2410 |
-| 2026-12-28 10:08 UTC | 整点自动 | +8 | -3 | +5 | 2408 |
 <!-- MITNC-CHANGES:END -->
 
 ---
