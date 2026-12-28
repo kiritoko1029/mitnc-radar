@@ -37,35 +37,31 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 10:08 UTC** · 当前已核验采用仓库：**2408** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 11:09 UTC** · 当前已核验采用仓库：**2410** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-28 09:08 UTC → 2026-12-28 10:08 UTC）
+### 最近一轮变更（2026-12-28 10:08 UTC → 2026-12-28 11:09 UTC）
 
-- **新增采用：** +8 个
-- **撤换 / 移除：** -3 个
-- **净变化：** +5 个
+- **新增采用：** +4 个
+- **撤换 / 移除：** -2 个
+- **净变化：** +2 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`blackkcold/newshot`](https://github.com/blackkcold/newshot)（★ 6）
-- [`EpocheRan/DSHOneMoreStep`](https://github.com/EpocheRan/DSHOneMoreStep)（★ 1）
-- [`ivezhang/dsh-GameDesignMemory`](https://github.com/ivezhang/dsh-GameDesignMemory)（★ 1）
-- [`luoxiao42/qingyan-input-method-android`](https://github.com/luoxiao42/qingyan-input-method-android)（★ 1）
-- [`Yue0404/YueColonialImprovements`](https://github.com/Yue0404/YueColonialImprovements)（★ 0）
-- [`kurisu994/cyrene`](https://github.com/kurisu994/cyrene)（★ 0）
-- [`moo2026/mootenniscut`](https://github.com/moo2026/mootenniscut)（★ 0）
-- [`v0000v-code/ensemble`](https://github.com/v0000v-code/ensemble)（★ 0）
+- [`4444zyf/Reelix`](https://github.com/4444zyf/Reelix)（★ 5）
+- [`JiuQing1134/tea`](https://github.com/JiuQing1134/tea)（★ 0）
+- [`cycle-t/eb2-rehab-vision`](https://github.com/cycle-t/eb2-rehab-vision)（★ 0）
+- [`4444zyf/StardewPilot`](https://github.com/4444zyf/StardewPilot)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`zzyyyds88/PowerBarRations`](https://github.com/zzyyyds88/PowerBarRations)（★ 1） — 原文件 `LICENSE`
-- [`Geng-zy/Kith-server`](https://github.com/Geng-zy/Kith-server)（★ 0） — 原文件 `LICENSE`
-- [`Yue0404/YunaForeignResources`](https://github.com/Yue0404/YunaForeignResources)（★ 0） — 原文件 `LICENSE`
+- [`caesura-team/Caesura-AmeKAG`](https://github.com/caesura-team/Caesura-AmeKAG)（★ 7） — 原文件 `LICENSE`
+- [`the-shop/osx-window-manager`](https://github.com/the-shop/osx-window-manager)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-28 11:09 UTC | 整点自动 | +4 | -2 | +2 | 2410 |
 | 2026-12-28 10:08 UTC | 整点自动 | +8 | -3 | +5 | 2408 |
 | 2026-12-28 09:08 UTC | 整点自动 | +7 | -1 | +6 | 2403 |
 | 2026-12-28 08:08 UTC | 整点自动 | +15 | -1 | +14 | 2397 |
@@ -75,7 +71,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-28 05:08 UTC | 整点自动 | +5 | -2 | +3 | 2367 |
 | 2026-12-28 04:08 UTC | 整点自动 | +13 | -1 | +12 | 2364 |
 | 2026-12-28 03:08 UTC | 整点自动 | +4 | -0 | +4 | 2352 |
-| 2026-12-28 02:08 UTC | 整点自动 | +1 | -0 | +1 | 2348 |
 <!-- MITNC-CHANGES:END -->
 
 ---
