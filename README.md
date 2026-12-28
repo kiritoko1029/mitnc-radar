@@ -37,30 +37,34 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 11:09 UTC** · 当前已核验采用仓库：**2410** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 12:08 UTC** · 当前已核验采用仓库：**2417** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-28 10:08 UTC → 2026-12-28 11:09 UTC）
+### 最近一轮变更（2026-12-28 11:09 UTC → 2026-12-28 12:08 UTC）
 
-- **新增采用：** +4 个
-- **撤换 / 移除：** -2 个
-- **净变化：** +2 个
+- **新增采用：** +8 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +7 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`4444zyf/Reelix`](https://github.com/4444zyf/Reelix)（★ 5）
-- [`JiuQing1134/tea`](https://github.com/JiuQing1134/tea)（★ 0）
-- [`cycle-t/eb2-rehab-vision`](https://github.com/cycle-t/eb2-rehab-vision)（★ 0）
-- [`4444zyf/StardewPilot`](https://github.com/4444zyf/StardewPilot)（★ 0）
+- [`silverpoetry/Rainium`](https://github.com/silverpoetry/Rainium)（★ 4）
+- [`QpenderFTP/ReTunl`](https://github.com/QpenderFTP/ReTunl)（★ 2）
+- [`rock2126/lex`](https://github.com/rock2126/lex)（★ 2）
+- [`jkim8k/autolab`](https://github.com/jkim8k/autolab)（★ 1）
+- [`miyune1314/codex-client`](https://github.com/miyune1314/codex-client)（★ 0）
+- [`soyou19/douyin-download`](https://github.com/soyou19/douyin-download)（★ 0）
+- [`huanyun1387/StarryNight`](https://github.com/huanyun1387/StarryNight)（★ 0）
+- [`LL-first-live/operation-clean-house-preview`](https://github.com/LL-first-live/operation-clean-house-preview)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`caesura-team/Caesura-AmeKAG`](https://github.com/caesura-team/Caesura-AmeKAG)（★ 7） — 原文件 `LICENSE`
-- [`the-shop/osx-window-manager`](https://github.com/the-shop/osx-window-manager)（★ 0） — 原文件 `LICENSE`
+- [`gongchunru/agys`](https://github.com/gongchunru/agys)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-28 12:08 UTC | 整点自动 | +8 | -1 | +7 | 2417 |
 | 2026-12-28 11:09 UTC | 整点自动 | +4 | -2 | +2 | 2410 |
 | 2026-12-28 10:08 UTC | 整点自动 | +8 | -3 | +5 | 2408 |
 | 2026-12-28 09:08 UTC | 整点自动 | +7 | -1 | +6 | 2403 |
@@ -70,7 +74,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-28 06:03 UTC | 整点自动 | +8 | -0 | +8 | 2375 |
 | 2026-12-28 05:08 UTC | 整点自动 | +5 | -2 | +3 | 2367 |
 | 2026-12-28 04:08 UTC | 整点自动 | +13 | -1 | +12 | 2364 |
-| 2026-12-28 03:08 UTC | 整点自动 | +4 | -0 | +4 | 2352 |
 <!-- MITNC-CHANGES:END -->
 
 ---
