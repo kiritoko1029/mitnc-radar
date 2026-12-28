@@ -37,19 +37,22 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 16:22 UTC** · 当前已核验采用仓库：**2447** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 17:08 UTC** · 当前已核验采用仓库：**2453** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-28 16:08 UTC → 2026-12-28 16:22 UTC）
+### 最近一轮变更（2026-12-28 16:22 UTC → 2026-12-28 17:08 UTC）
 
-- **新增采用：** +3 个
+- **新增采用：** +6 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +3 个
+- **净变化：** +6 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`dawsonmatthew402/HoLographic-eXtension`](https://github.com/dawsonmatthew402/HoLographic-eXtension)（★ 0）
-- [`DefyWish/glow-plot`](https://github.com/DefyWish/glow-plot)（★ 0）
-- [`webees/minicall`](https://github.com/webees/minicall)（★ 0）
+- [`lingcat521/lxqw-offline-server`](https://github.com/lingcat521/lxqw-offline-server)（★ 1）
+- [`axioncut/AxionCut-Studio`](https://github.com/axioncut/AxionCut-Studio)（★ 0）
+- [`haotianh9/flippergotchi`](https://github.com/haotianh9/flippergotchi)（★ 0）
+- [`KD-xiong/Reze-Voice-Studio`](https://github.com/KD-xiong/Reze-Voice-Studio)（★ 0）
+- [`lingcat521/dsh-lan-proxy`](https://github.com/lingcat521/dsh-lan-proxy)（★ 0）
+- [`CharlesScottBradley/warpdb`](https://github.com/CharlesScottBradley/warpdb)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -59,6 +62,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-28 17:08 UTC | 整点自动 | +6 | -0 | +6 | 2453 |
 | 2026-12-28 16:22 UTC | 整点自动 | +3 | -0 | +3 | 2447 |
 | 2026-12-28 16:08 UTC | 整点自动 | +13 | -4 | +9 | 2444 |
 | 2026-12-28 15:08 UTC | 整点自动 | +10 | -0 | +10 | 2435 |
@@ -68,7 +72,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-28 11:09 UTC | 整点自动 | +4 | -2 | +2 | 2410 |
 | 2026-12-28 10:08 UTC | 整点自动 | +8 | -3 | +5 | 2408 |
 | 2026-12-28 09:08 UTC | 整点自动 | +7 | -1 | +6 | 2403 |
-| 2026-12-28 08:08 UTC | 整点自动 | +15 | -1 | +14 | 2397 |
 <!-- MITNC-CHANGES:END -->
 
 ---
