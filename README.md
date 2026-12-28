@@ -37,30 +37,28 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 19:08 UTC** · 当前已核验采用仓库：**2459** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 20:08 UTC** · 当前已核验采用仓库：**2460** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-28 18:08 UTC → 2026-12-28 19:08 UTC）
+### 最近一轮变更（2026-12-28 19:08 UTC → 2026-12-28 20:08 UTC）
 
-- **新增采用：** +4 个
-- **撤换 / 移除：** -2 个
-- **净变化：** +2 个
+- **新增采用：** +2 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +1 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`zrQ3/wps-unhijack`](https://github.com/zrQ3/wps-unhijack)（★ 1）
-- [`serenamustrich/YuePanel`](https://github.com/serenamustrich/YuePanel)（★ 0）
-- [`AttackOrder/rustGfx1101LlmInference`](https://github.com/AttackOrder/rustGfx1101LlmInference)（★ 0）
-- [`TuvokYang/litshop`](https://github.com/TuvokYang/litshop)（★ 0）
+- [`GuyunLuke/antigravity-playground-subagent`](https://github.com/GuyunLuke/antigravity-playground-subagent)（★ 0）
+- [`KD-xiong/Makima-Voice-Studio`](https://github.com/KD-xiong/Makima-Voice-Studio)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`TianyiTwT/Draconis`](https://github.com/TianyiTwT/Draconis)（★ 0） — 原文件 `LICENSE`
-- [`beichenshu/wps-unhijack`](https://github.com/beichenshu/wps-unhijack)（★ 0） — 原文件 `LICENSE`
+- [`zrQ3/wps-unhijack`](https://github.com/zrQ3/wps-unhijack)（★ 1） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-28 20:08 UTC | 整点自动 | +2 | -1 | +1 | 2460 |
 | 2026-12-28 19:08 UTC | 整点自动 | +4 | -2 | +2 | 2459 |
 | 2026-12-28 18:08 UTC | 整点自动 | +4 | -0 | +4 | 2457 |
 | 2026-12-28 17:08 UTC | 整点自动 | +6 | -0 | +6 | 2453 |
@@ -70,7 +68,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-28 14:08 UTC | 整点自动 | +6 | -7 | -1 | 2425 |
 | 2026-12-28 13:09 UTC | 整点自动 | +11 | -2 | +9 | 2426 |
 | 2026-12-28 12:08 UTC | 整点自动 | +8 | -1 | +7 | 2417 |
-| 2026-12-28 11:09 UTC | 整点自动 | +4 | -2 | +2 | 2410 |
 <!-- MITNC-CHANGES:END -->
 
 ---
