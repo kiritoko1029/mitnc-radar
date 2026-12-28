@@ -37,30 +37,27 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 22:09 UTC** · 当前已核验采用仓库：**2471** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-28 23:08 UTC** · 当前已核验采用仓库：**2471** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-28 21:08 UTC → 2026-12-28 22:09 UTC）
+### 最近一轮变更（2026-12-28 22:09 UTC → 2026-12-28 23:08 UTC）
 
-- **新增采用：** +5 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +5 个
+- **新增采用：** +1 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +0 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`lean-retarget/lean-retarget`](https://github.com/lean-retarget/lean-retarget)（★ 68）
-- [`shuqi2077/open-scientific-ui`](https://github.com/shuqi2077/open-scientific-ui)（★ 1）
-- [`Evan-Fantasque/EwerTrace-Showcase`](https://github.com/Evan-Fantasque/EwerTrace-Showcase)（★ 0）
-- [`mnky9800n/rainycitylabs.org`](https://github.com/mnky9800n/rainycitylabs.org)（★ 0）
-- [`Evan-Fantasque/TierRouter-Showcase`](https://github.com/Evan-Fantasque/TierRouter-Showcase)（★ 0）
+- [`uniquejava/EggplantMarkdown`](https://github.com/uniquejava/EggplantMarkdown)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`fr4gments/cairn`](https://github.com/fr4gments/cairn)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-28 23:08 UTC | 整点自动 | +1 | -1 | +0 | 2471 |
 | 2026-12-28 22:09 UTC | 整点自动 | +5 | -0 | +5 | 2471 |
 | 2026-12-28 21:08 UTC | 整点自动 | +6 | -0 | +6 | 2466 |
 | 2026-12-28 20:08 UTC | 整点自动 | +2 | -1 | +1 | 2460 |
@@ -70,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-28 16:22 UTC | 整点自动 | +3 | -0 | +3 | 2447 |
 | 2026-12-28 16:08 UTC | 整点自动 | +13 | -4 | +9 | 2444 |
 | 2026-12-28 15:08 UTC | 整点自动 | +10 | -0 | +10 | 2435 |
-| 2026-12-28 14:08 UTC | 整点自动 | +6 | -7 | -1 | 2425 |
 <!-- MITNC-CHANGES:END -->
 
 ---
