@@ -37,30 +37,42 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 05:09 UTC** · 当前已核验采用仓库：**2509** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 06:08 UTC** · 当前已核验采用仓库：**2524** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-29 04:44 UTC → 2026-12-29 05:09 UTC）
+### 最近一轮变更（2026-12-29 05:09 UTC → 2026-12-29 06:08 UTC）
 
-- **新增采用：** +5 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +5 个
+- **新增采用：** +16 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +15 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Shujun-Chen/AIQuota`](https://github.com/Shujun-Chen/AIQuota)（★ 0）
-- [`tallcode/ht2usrp`](https://github.com/tallcode/ht2usrp)（★ 0）
-- [`Ortunate/ReadFolio`](https://github.com/Ortunate/ReadFolio)（★ 0）
-- [`sohaaronhx-arch/synapse-library`](https://github.com/sohaaronhx-arch/synapse-library)（★ 0）
-- [`cheese233/ductus`](https://github.com/cheese233/ductus)（★ 0）
+- [`Kimi-Bo/Claude-Desktop-WFP-Guard`](https://github.com/Kimi-Bo/Claude-Desktop-WFP-Guard)（★ 1）
+- [`zhaoyunsss/SpscBuffers`](https://github.com/zhaoyunsss/SpscBuffers)（★ 1）
+- [`4fuu/style-ref-duration-picker`](https://github.com/4fuu/style-ref-duration-picker)（★ 0）
+- [`servant1228/MagicLens`](https://github.com/servant1228/MagicLens)（★ 0）
+- [`ycnjckl/vapk`](https://github.com/ycnjckl/vapk)（★ 0）
+- [`zyj-nanjing/controllable-complexity`](https://github.com/zyj-nanjing/controllable-complexity)（★ 0）
+- [`patrick-0079/suke-2027`](https://github.com/patrick-0079/suke-2027)（★ 0）
+- [`Shujun-Chen/watchdawg`](https://github.com/Shujun-Chen/watchdawg)（★ 0）
+- [`Shujun-Chen/travel-search-cn`](https://github.com/Shujun-Chen/travel-search-cn)（★ 0）
+- [`Shujun-Chen/travel-search`](https://github.com/Shujun-Chen/travel-search)（★ 0）
+- [`Shujun-Chen/pet-manager`](https://github.com/Shujun-Chen/pet-manager)（★ 0）
+- [`Shujun-Chen/academicpages.github.io`](https://github.com/Shujun-Chen/academicpages.github.io)（★ 0）
+- [`Shujun-Chen/VideoVault`](https://github.com/Shujun-Chen/VideoVault)（★ 0）
+- [`Shujun-Chen/Shujun-Chen`](https://github.com/Shujun-Chen/Shujun-Chen)（★ 0）
+- [`Shujun-Chen/HomePanel`](https://github.com/Shujun-Chen/HomePanel)（★ 0）
+- [`Shujun-Chen/DoExercise`](https://github.com/Shujun-Chen/DoExercise)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`BillSchumacher/krait`](https://github.com/BillSchumacher/krait)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-29 06:08 UTC | 整点自动 | +16 | -1 | +15 | 2524 |
 | 2026-12-29 05:09 UTC | 整点自动 | +5 | -0 | +5 | 2509 |
 | 2026-12-29 04:44 UTC | 整点自动 | +18 | -0 | +18 | 2504 |
 | 2026-12-29 03:37 UTC | 整点自动 | +7 | -6 | +1 | 2486 |
@@ -70,7 +82,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-29 00:14 UTC | 整点自动 | +4 | -0 | +4 | 2475 |
 | 2026-12-28 23:08 UTC | 整点自动 | +1 | -1 | +0 | 2471 |
 | 2026-12-28 22:09 UTC | 整点自动 | +5 | -0 | +5 | 2471 |
-| 2026-12-28 21:08 UTC | 整点自动 | +6 | -0 | +6 | 2466 |
 <!-- MITNC-CHANGES:END -->
 
 ---
