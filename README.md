@@ -37,27 +37,28 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 18:08 UTC** · 当前已核验采用仓库：**2578** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 19:09 UTC** · 当前已核验采用仓库：**2580** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-29 17:08 UTC → 2026-12-29 18:08 UTC）
+### 最近一轮变更（2026-12-29 18:08 UTC → 2026-12-29 19:09 UTC）
 
 - **新增采用：** +2 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +1 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +2 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Nightmiao/antigravity-deepseek-fish`](https://github.com/Nightmiao/antigravity-deepseek-fish)（★ 0）
-- [`hcy0317/bill_analyser`](https://github.com/hcy0317/bill_analyser)（★ 0）
+- [`c47-dev/AugustArc`](https://github.com/c47-dev/AugustArc)（★ 0）
+- [`fangchenantek/laofang-cad-viewer`](https://github.com/fangchenantek/laofang-cad-viewer)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`agentmessier-ai/floonet`](https://github.com/agentmessier-ai/floonet)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-29 19:09 UTC | 整点自动 | +2 | -0 | +2 | 2580 |
 | 2026-12-29 18:08 UTC | 整点自动 | +2 | -1 | +1 | 2578 |
 | 2026-12-29 17:08 UTC | 整点自动 | +3 | -0 | +3 | 2577 |
 | 2026-12-29 16:08 UTC | 整点自动 | +12 | -9 | +3 | 2574 |
@@ -67,7 +68,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-29 12:09 UTC | 整点自动 | +8 | -1 | +7 | 2558 |
 | 2026-12-29 11:09 UTC | 整点自动 | +2 | -3 | -1 | 2551 |
 | 2026-12-29 10:08 UTC | 整点自动 | +6 | -1 | +5 | 2552 |
-| 2026-12-29 09:09 UTC | 整点自动 | +11 | -0 | +11 | 2547 |
 <!-- MITNC-CHANGES:END -->
 
 ---
