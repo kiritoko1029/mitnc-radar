@@ -37,32 +37,33 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 13:08 UTC** · 当前已核验采用仓库：**2562** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 14:09 UTC** · 当前已核验采用仓库：**2569** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-29 12:09 UTC → 2026-12-29 13:08 UTC）
+### 最近一轮变更（2026-12-29 13:08 UTC → 2026-12-29 14:09 UTC）
 
-- **新增采用：** +6 个
-- **撤换 / 移除：** -2 个
-- **净变化：** +4 个
+- **新增采用：** +7 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +7 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`fengdwx/codex-notch`](https://github.com/fengdwx/codex-notch)（★ 16）
-- [`nutmiguelelias-blip/nutmiguelelias-blip`](https://github.com/nutmiguelelias-blip/nutmiguelelias-blip)（★ 0）
-- [`jeremylanes/almalinux-setup`](https://github.com/jeremylanes/almalinux-setup)（★ 0）
-- [`hankdab/ToolLibrarySearch`](https://github.com/hankdab/ToolLibrarySearch)（★ 0）
-- [`kyangconn/music-scene-organizer`](https://github.com/kyangconn/music-scene-organizer)（★ 0）
-- [`404-RlO/ClawInspect`](https://github.com/404-RlO/ClawInspect)（★ 0）
+- [`dragon717/superAgentOnline`](https://github.com/dragon717/superAgentOnline)（★ 1）
+- [`blxxaa/personal-ai-library`](https://github.com/blxxaa/personal-ai-library)（★ 1）
+- [`ghost1446/MITNC`](https://github.com/ghost1446/MITNC)（★ 0）
+- [`code-cycler/2026-7`](https://github.com/code-cycler/2026-7)（★ 0）
+- [`NozdormuCDN/nozdormu`](https://github.com/NozdormuCDN/nozdormu)（★ 0）
+- [`void-nihilo/minecraft-automation-mcp`](https://github.com/void-nihilo/minecraft-automation-mcp)（★ 0）
+- [`Chengeeker/Akkate`](https://github.com/Chengeeker/Akkate)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`ButterflyDive/wxdmqr`](https://github.com/ButterflyDive/wxdmqr)（★ 0） — 原文件 `LICENSE`
-- [`rhythmanbusnips/xmbeln`](https://github.com/rhythmanbusnips/xmbeln)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-29 14:09 UTC | 整点自动 | +7 | -0 | +7 | 2569 |
 | 2026-12-29 13:08 UTC | 整点自动 | +6 | -2 | +4 | 2562 |
 | 2026-12-29 12:09 UTC | 整点自动 | +8 | -1 | +7 | 2558 |
 | 2026-12-29 11:09 UTC | 整点自动 | +2 | -3 | -1 | 2551 |
@@ -72,7 +73,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-29 08:08 UTC | 整点自动 | +7 | -2 | +5 | 2536 |
 | 2026-12-29 07:08 UTC | 整点自动 | +8 | -1 | +7 | 2531 |
 | 2026-12-29 06:08 UTC | 整点自动 | +16 | -1 | +15 | 2524 |
-| 2026-12-29 05:09 UTC | 整点自动 | +5 | -0 | +5 | 2509 |
 <!-- MITNC-CHANGES:END -->
 
 ---
