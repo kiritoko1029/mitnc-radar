@@ -37,9 +37,9 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 21:09 UTC** · 当前已核验采用仓库：**2585** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 22:08 UTC** · 当前已核验采用仓库：**2586** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-29 20:09 UTC → 2026-12-29 21:09 UTC）
+### 最近一轮变更（2026-12-29 21:09 UTC → 2026-12-29 22:08 UTC）
 
 - **新增采用：** +1 个
 - **撤换 / 移除：** -0 个
@@ -47,7 +47,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 #### 新增名单（最多展示前 25 个）
 
-- [`phg1024/aos`](https://github.com/phg1024/aos)（★ 0）
+- [`Hwanwool/DSH-Tool-Use-Gateway-Plugen`](https://github.com/Hwanwool/DSH-Tool-Use-Gateway-Plugen)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -57,6 +57,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-29 22:08 UTC | 整点自动 | +1 | -0 | +1 | 2586 |
 | 2026-12-29 21:09 UTC | 整点自动 | +1 | -0 | +1 | 2585 |
 | 2026-12-29 20:09 UTC | 整点自动 | +4 | -0 | +4 | 2584 |
 | 2026-12-29 19:09 UTC | 整点自动 | +2 | -0 | +2 | 2580 |
@@ -66,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-29 15:09 UTC | 整点自动 | +4 | -2 | +2 | 2571 |
 | 2026-12-29 14:09 UTC | 整点自动 | +7 | -0 | +7 | 2569 |
 | 2026-12-29 13:08 UTC | 整点自动 | +6 | -2 | +4 | 2562 |
-| 2026-12-29 12:09 UTC | 整点自动 | +8 | -1 | +7 | 2558 |
 <!-- MITNC-CHANGES:END -->
 
 ---
