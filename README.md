@@ -37,45 +37,29 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 16:08 UTC** · 当前已核验采用仓库：**2574** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 17:08 UTC** · 当前已核验采用仓库：**2577** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-29 15:09 UTC → 2026-12-29 16:08 UTC）
+### 最近一轮变更（2026-12-29 16:08 UTC → 2026-12-29 17:08 UTC）
 
-- **新增采用：** +12 个
-- **撤换 / 移除：** -9 个
+- **新增采用：** +3 个
+- **撤换 / 移除：** -0 个
 - **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`SnowyyWind1998/llm-balance`](https://github.com/SnowyyWind1998/llm-balance)（★ 0）
-- [`LennonBlueVLearner-dotcom/DunePass`](https://github.com/LennonBlueVLearner-dotcom/DunePass)（★ 0）
-- [`LennonBlueVLearner-dotcom/HushDock`](https://github.com/LennonBlueVLearner-dotcom/HushDock)（★ 0）
-- [`LennonBlueVLearner-dotcom/NightShift`](https://github.com/LennonBlueVLearner-dotcom/NightShift)（★ 0）
-- [`LennonBlueVLearner-dotcom/CloudSpan`](https://github.com/LennonBlueVLearner-dotcom/CloudSpan)（★ 0）
-- [`LennonBlueVLearner-dotcom/BreakLab`](https://github.com/LennonBlueVLearner-dotcom/BreakLab)（★ 0）
-- [`LennonBlueVLearner-dotcom/TideLite`](https://github.com/LennonBlueVLearner-dotcom/TideLite)（★ 0）
-- [`LennonBlueVLearner-dotcom/unity-drawstring-net`](https://github.com/LennonBlueVLearner-dotcom/unity-drawstring-net)（★ 0）
-- [`LennonBlueVLearner-dotcom/CityLightLab`](https://github.com/LennonBlueVLearner-dotcom/CityLightLab)（★ 0）
-- [`LennonBlueVLearner-dotcom/ArcLane`](https://github.com/LennonBlueVLearner-dotcom/ArcLane)（★ 0）
-- [`SnowyyWind1998/LLMQuotaMeter`](https://github.com/SnowyyWind1998/LLMQuotaMeter)（★ 0）
-- [`pearlDingzhen/MartiniFaster`](https://github.com/pearlDingzhen/MartiniFaster)（★ 0）
+- [`linces/sefaz-simulador`](https://github.com/linces/sefaz-simulador)（★ 0）
+- [`LelandJin/kuroplay`](https://github.com/LelandJin/kuroplay)（★ 0）
+- [`LelandJin/ROGug-Kit`](https://github.com/LelandJin/ROGug-Kit)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`weiyangzen/raisin`](https://github.com/weiyangzen/raisin)（★ 0） — 原文件 `LICENSE`
-- [`weiyangzen/mbti-coding-agents`](https://github.com/weiyangzen/mbti-coding-agents)（★ 38） — 原文件 `LICENSE`
-- [`weiyangzen/OpenRateVC`](https://github.com/weiyangzen/OpenRateVC)（★ 12） — 原文件 `LICENSE`
-- [`alphane-ai/doctor-co-downloads`](https://github.com/alphane-ai/doctor-co-downloads)（★ 5） — 原文件 `LICENSE`
-- [`clawdb-ai/clawdb`](https://github.com/clawdb-ai/clawdb)（★ 6） — 原文件 `LICENSE`
-- [`weiyangzen/GEB_Aesthetics`](https://github.com/weiyangzen/GEB_Aesthetics)（★ 0） — 原文件 `LICENSE`
-- [`weiyangzen/putnambench-agent`](https://github.com/weiyangzen/putnambench-agent)（★ 0） — 原文件 `LICENSE`
-- [`weiyangzen/zenpi`](https://github.com/weiyangzen/zenpi)（★ 2） — 原文件 `LICENSE`
-- [`weiyangzen/b3ehive`](https://github.com/weiyangzen/b3ehive)（★ 45） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-29 17:08 UTC | 整点自动 | +3 | -0 | +3 | 2577 |
 | 2026-12-29 16:08 UTC | 整点自动 | +12 | -9 | +3 | 2574 |
 | 2026-12-29 15:09 UTC | 整点自动 | +4 | -2 | +2 | 2571 |
 | 2026-12-29 14:09 UTC | 整点自动 | +7 | -0 | +7 | 2569 |
@@ -85,7 +69,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-29 10:08 UTC | 整点自动 | +6 | -1 | +5 | 2552 |
 | 2026-12-29 09:09 UTC | 整点自动 | +11 | -0 | +11 | 2547 |
 | 2026-12-29 08:11 UTC | 整点自动 | +0 | -0 | +0 | 2536 |
-| 2026-12-29 08:08 UTC | 整点自动 | +7 | -2 | +5 | 2536 |
 <!-- MITNC-CHANGES:END -->
 
 ---
