@@ -37,32 +37,38 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 02:08 UTC** · 当前已核验采用仓库：**2485** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 03:37 UTC** · 当前已核验采用仓库：**2486** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-29 01:08 UTC → 2026-12-29 02:08 UTC）
+### 最近一轮变更（2026-12-29 02:08 UTC → 2026-12-29 03:37 UTC）
 
 - **新增采用：** +7 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +7 个
+- **撤换 / 移除：** -6 个
+- **净变化：** +1 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`EpocheRan/DSHModelManager`](https://github.com/EpocheRan/DSHModelManager)（★ 1）
-- [`ZetaMat-AI/matsci-search-periodic-kit`](https://github.com/ZetaMat-AI/matsci-search-periodic-kit)（★ 1）
-- [`edsmashd/honest-eval`](https://github.com/edsmashd/honest-eval)（★ 0）
-- [`edsmashd/blind-council`](https://github.com/edsmashd/blind-council)（★ 0）
-- [`edsmashd/llm-xray`](https://github.com/edsmashd/llm-xray)（★ 0）
-- [`oakdevs/No_Name_Game`](https://github.com/oakdevs/No_Name_Game)（★ 0）
-- [`rhythmanbusnips/xmbeln`](https://github.com/rhythmanbusnips/xmbeln)（★ 0）
+- [`kongtianhao0723/Opportunity-Radar`](https://github.com/kongtianhao0723/Opportunity-Radar)（★ 1）
+- [`Ronnie-Young/YouJoin`](https://github.com/Ronnie-Young/YouJoin)（★ 0）
+- [`KevinZoro/Muse-Deck-Tabs`](https://github.com/KevinZoro/Muse-Deck-Tabs)（★ 0）
+- [`guanglioriki/querycanopy`](https://github.com/guanglioriki/querycanopy)（★ 0）
+- [`reawake97/BiliNovel-iOS`](https://github.com/reawake97/BiliNovel-iOS)（★ 0）
+- [`JonathanLStoff/syrup`](https://github.com/JonathanLStoff/syrup)（★ 0）
+- [`edsmashd/tiny-eagle3-factory`](https://github.com/edsmashd/tiny-eagle3-factory)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`alove77580/opsdeck`](https://github.com/alove77580/opsdeck)（★ 23） — 原文件 `LICENSE`
+- [`square-order-planes/cyclic-planes-square-orders`](https://github.com/square-order-planes/cyclic-planes-square-orders)（★ 0） — 原文件 `LICENSE`
+- [`Berry-Cream/ChatFish`](https://github.com/Berry-Cream/ChatFish)（★ 0） — 原文件 `LICENSE`
+- [`ttianeo/deepanimate`](https://github.com/ttianeo/deepanimate)（★ 0） — 原文件 `LICENSE`
+- [`ttianeo/laya-gomoku`](https://github.com/ttianeo/laya-gomoku)（★ 0） — 原文件 `LICENSE`
+- [`HumyuShi/MidRobo`](https://github.com/HumyuShi/MidRobo)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-29 03:37 UTC | 整点自动 | +7 | -6 | +1 | 2486 |
 | 2026-12-29 02:08 UTC | 整点自动 | +7 | -0 | +7 | 2485 |
 | 2026-12-29 01:08 UTC | 整点自动 | +2 | -0 | +2 | 2478 |
 | 2026-12-29 01:00 UTC | 整点自动 | +1 | -0 | +1 | 2476 |
@@ -72,7 +78,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-28 21:08 UTC | 整点自动 | +6 | -0 | +6 | 2466 |
 | 2026-12-28 20:08 UTC | 整点自动 | +2 | -1 | +1 | 2460 |
 | 2026-12-28 19:08 UTC | 整点自动 | +4 | -2 | +2 | 2459 |
-| 2026-12-28 18:08 UTC | 整点自动 | +4 | -0 | +4 | 2457 |
 <!-- MITNC-CHANGES:END -->
 
 ---
