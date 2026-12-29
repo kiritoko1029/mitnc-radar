@@ -37,33 +37,33 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 12:09 UTC** · 当前已核验采用仓库：**2558** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 13:08 UTC** · 当前已核验采用仓库：**2562** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-29 11:09 UTC → 2026-12-29 12:09 UTC）
+### 最近一轮变更（2026-12-29 12:09 UTC → 2026-12-29 13:08 UTC）
 
-- **新增采用：** +8 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +7 个
+- **新增采用：** +6 个
+- **撤换 / 移除：** -2 个
+- **净变化：** +4 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Toni-Chan/sp500-native`](https://github.com/Toni-Chan/sp500-native)（★ 9）
-- [`MyKWK/EDi-Releases`](https://github.com/MyKWK/EDi-Releases)（★ 1）
-- [`AprilCrystal/Wallpaper-Custom-Editor-Qt`](https://github.com/AprilCrystal/Wallpaper-Custom-Editor-Qt)（★ 0）
-- [`JunperoH/WePagePick`](https://github.com/JunperoH/WePagePick)（★ 0）
-- [`zzyford/ratchet-qa`](https://github.com/zzyford/ratchet-qa)（★ 0）
-- [`vivek2000anand/typlite`](https://github.com/vivek2000anand/typlite)（★ 0）
-- [`Toni-Chan/mun-delegate-management`](https://github.com/Toni-Chan/mun-delegate-management)（★ 0）
-- [`Toni-Chan/instant-scan`](https://github.com/Toni-Chan/instant-scan)（★ 0）
+- [`fengdwx/codex-notch`](https://github.com/fengdwx/codex-notch)（★ 16）
+- [`nutmiguelelias-blip/nutmiguelelias-blip`](https://github.com/nutmiguelelias-blip/nutmiguelelias-blip)（★ 0）
+- [`jeremylanes/almalinux-setup`](https://github.com/jeremylanes/almalinux-setup)（★ 0）
+- [`hankdab/ToolLibrarySearch`](https://github.com/hankdab/ToolLibrarySearch)（★ 0）
+- [`kyangconn/music-scene-organizer`](https://github.com/kyangconn/music-scene-organizer)（★ 0）
+- [`404-RlO/ClawInspect`](https://github.com/404-RlO/ClawInspect)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`WUBAT964/kards-open-server`](https://github.com/WUBAT964/kards-open-server)（★ 0） — 原文件 `LICENSE`
+- [`ButterflyDive/wxdmqr`](https://github.com/ButterflyDive/wxdmqr)（★ 0） — 原文件 `LICENSE`
+- [`rhythmanbusnips/xmbeln`](https://github.com/rhythmanbusnips/xmbeln)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-29 13:08 UTC | 整点自动 | +6 | -2 | +4 | 2562 |
 | 2026-12-29 12:09 UTC | 整点自动 | +8 | -1 | +7 | 2558 |
 | 2026-12-29 11:09 UTC | 整点自动 | +2 | -3 | -1 | 2551 |
 | 2026-12-29 10:08 UTC | 整点自动 | +6 | -1 | +5 | 2552 |
@@ -73,7 +73,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-29 07:08 UTC | 整点自动 | +8 | -1 | +7 | 2531 |
 | 2026-12-29 06:08 UTC | 整点自动 | +16 | -1 | +15 | 2524 |
 | 2026-12-29 05:09 UTC | 整点自动 | +5 | -0 | +5 | 2509 |
-| 2026-12-29 04:44 UTC | 整点自动 | +18 | -0 | +18 | 2504 |
 <!-- MITNC-CHANGES:END -->
 
 ---
