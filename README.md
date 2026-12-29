@@ -37,33 +37,34 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 07:08 UTC** · 当前已核验采用仓库：**2531** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 08:08 UTC** · 当前已核验采用仓库：**2536** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-29 06:08 UTC → 2026-12-29 07:08 UTC）
+### 最近一轮变更（2026-12-29 07:08 UTC → 2026-12-29 08:08 UTC）
 
-- **新增采用：** +8 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +7 个
+- **新增采用：** +7 个
+- **撤换 / 移除：** -2 个
+- **净变化：** +5 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Alvin0209/online-edit-office`](https://github.com/Alvin0209/online-edit-office)（★ 2）
-- [`zhengjie1399677/Mobile-Tavern`](https://github.com/zhengjie1399677/Mobile-Tavern)（★ 2）
-- [`ZiGmaX809/Prism-Fish`](https://github.com/ZiGmaX809/Prism-Fish)（★ 1）
-- [`Toh-ku/WhyLag`](https://github.com/Toh-ku/WhyLag)（★ 1）
-- [`hblwyq/auto-astrill`](https://github.com/hblwyq/auto-astrill)（★ 0）
-- [`TianBingzhuo/timerlab-desktop`](https://github.com/TianBingzhuo/timerlab-desktop)（★ 0）
-- [`QLab-Tongji/PatternMate`](https://github.com/QLab-Tongji/PatternMate)（★ 0）
-- [`GuIIWen/dcu_skill`](https://github.com/GuIIWen/dcu_skill)（★ 0）
+- [`I0G4N/minecraft-harness`](https://github.com/I0G4N/minecraft-harness)（★ 4）
+- [`nzghd/dut-companion`](https://github.com/nzghd/dut-companion)（★ 2）
+- [`carcorti/A008781`](https://github.com/carcorti/A008781)（★ 0）
+- [`TuNanSong/AfterGlow`](https://github.com/TuNanSong/AfterGlow)（★ 0）
+- [`Kelvenbit/codex-upload-pacer`](https://github.com/Kelvenbit/codex-upload-pacer)（★ 0）
+- [`renwuai/MarkIn`](https://github.com/renwuai/MarkIn)（★ 0）
+- [`finecatmi/lightty`](https://github.com/finecatmi/lightty)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`AutumnRM/course-helper-ext`](https://github.com/AutumnRM/course-helper-ext)（★ 1） — 原文件 `LICENSE`
+- [`kongtou20070406/proofline`](https://github.com/kongtou20070406/proofline)（★ 44） — 原文件 `LICENSE`
+- [`waynegeng/xiaohongshu-web-enhancer`](https://github.com/waynegeng/xiaohongshu-web-enhancer)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-29 08:08 UTC | 整点自动 | +7 | -2 | +5 | 2536 |
 | 2026-12-29 07:08 UTC | 整点自动 | +8 | -1 | +7 | 2531 |
 | 2026-12-29 06:08 UTC | 整点自动 | +16 | -1 | +15 | 2524 |
 | 2026-12-29 05:09 UTC | 整点自动 | +5 | -0 | +5 | 2509 |
@@ -73,7 +74,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-29 01:08 UTC | 整点自动 | +2 | -0 | +2 | 2478 |
 | 2026-12-29 01:00 UTC | 整点自动 | +1 | -0 | +1 | 2476 |
 | 2026-12-29 00:14 UTC | 整点自动 | +4 | -0 | +4 | 2475 |
-| 2026-12-28 23:08 UTC | 整点自动 | +1 | -1 | +0 | 2471 |
 <!-- MITNC-CHANGES:END -->
 
 ---
