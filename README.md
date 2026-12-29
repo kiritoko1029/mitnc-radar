@@ -37,17 +37,27 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 08:11 UTC** · 当前已核验采用仓库：**2536** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 09:09 UTC** · 当前已核验采用仓库：**2547** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-29 08:08 UTC → 2026-12-29 08:11 UTC）
+### 最近一轮变更（2026-12-29 08:11 UTC → 2026-12-29 09:09 UTC）
 
-- **新增采用：** +0 个
+- **新增采用：** +11 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +0 个
+- **净变化：** +11 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`vvuvv31/MYGO`](https://github.com/vvuvv31/MYGO)（★ 4）
+- [`AndyXuuu/agentic-dev-workflow`](https://github.com/AndyXuuu/agentic-dev-workflow)（★ 3）
+- [`Moon-Force/luma-music`](https://github.com/Moon-Force/luma-music)（★ 0）
+- [`superabe/micro-emg2pose`](https://github.com/superabe/micro-emg2pose)（★ 0）
+- [`hongling0/qcenter`](https://github.com/hongling0/qcenter)（★ 0）
+- [`pratheeshrussell/locale-hub`](https://github.com/pratheeshrussell/locale-hub)（★ 0）
+- [`BIMiracle/calarm`](https://github.com/BIMiracle/calarm)（★ 0）
+- [`crf0409/macxterm`](https://github.com/crf0409/macxterm)（★ 0）
+- [`YuiBai468/Skydive-Win10-Fix`](https://github.com/YuiBai468/Skydive-Win10-Fix)（★ 0）
+- [`DiamondGo/maze`](https://github.com/DiamondGo/maze)（★ 0）
+- [`ccncana/dsh-claude-preset-lite`](https://github.com/ccncana/dsh-claude-preset-lite)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -57,6 +67,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-29 09:09 UTC | 整点自动 | +11 | -0 | +11 | 2547 |
 | 2026-12-29 08:11 UTC | 整点自动 | +0 | -0 | +0 | 2536 |
 | 2026-12-29 08:08 UTC | 整点自动 | +7 | -2 | +5 | 2536 |
 | 2026-12-29 07:08 UTC | 整点自动 | +8 | -1 | +7 | 2531 |
@@ -66,7 +77,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-29 03:37 UTC | 整点自动 | +7 | -6 | +1 | 2486 |
 | 2026-12-29 02:08 UTC | 整点自动 | +7 | -0 | +7 | 2485 |
 | 2026-12-29 01:08 UTC | 整点自动 | +2 | -0 | +2 | 2478 |
-| 2026-12-29 01:00 UTC | 整点自动 | +1 | -0 | +1 | 2476 |
 <!-- MITNC-CHANGES:END -->
 
 ---
