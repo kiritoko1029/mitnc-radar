@@ -37,17 +37,19 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-29 23:29 UTC** · 当前已核验采用仓库：**2590** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 00:08 UTC** · 当前已核验采用仓库：**2593** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-29 23:08 UTC → 2026-12-29 23:29 UTC）
+### 最近一轮变更（2026-12-29 23:29 UTC → 2026-12-30 00:08 UTC）
 
-- **新增采用：** +0 个
+- **新增采用：** +3 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +0 个
+- **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`deven367/unblunder`](https://github.com/deven367/unblunder)（★ 1）
+- [`deven367/borderless`](https://github.com/deven367/borderless)（★ 1）
+- [`deven367/unhoard`](https://github.com/deven367/unhoard)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -57,6 +59,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-30 00:08 UTC | 整点自动 | +3 | -0 | +3 | 2593 |
 | 2026-12-29 23:29 UTC | 整点自动 | +0 | -0 | +0 | 2590 |
 | 2026-12-29 23:08 UTC | 整点自动 | +4 | -0 | +4 | 2590 |
 | 2026-12-29 22:08 UTC | 整点自动 | +1 | -0 | +1 | 2586 |
@@ -66,7 +69,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-29 18:08 UTC | 整点自动 | +2 | -1 | +1 | 2578 |
 | 2026-12-29 17:08 UTC | 整点自动 | +3 | -0 | +3 | 2577 |
 | 2026-12-29 16:08 UTC | 整点自动 | +12 | -9 | +3 | 2574 |
-| 2026-12-29 15:09 UTC | 整点自动 | +4 | -2 | +2 | 2571 |
 <!-- MITNC-CHANGES:END -->
 
 ---
