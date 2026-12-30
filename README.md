@@ -37,32 +37,31 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 02:08 UTC** · 当前已核验采用仓库：**2603** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 03:08 UTC** · 当前已核验采用仓库：**2607** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-30 01:08 UTC → 2026-12-30 02:08 UTC）
+### 最近一轮变更（2026-12-30 02:08 UTC → 2026-12-30 03:08 UTC）
 
-- **新增采用：** +7 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +7 个
+- **新增采用：** +5 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +4 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`lightless233/superpowers-lite`](https://github.com/lightless233/superpowers-lite)（★ 2）
-- [`nz20060721/Enterprise-Architect-Generator`](https://github.com/nz20060721/Enterprise-Architect-Generator)（★ 1）
-- [`felanny/codexpp-project-pin`](https://github.com/felanny/codexpp-project-pin)（★ 0）
-- [`c47-dev/ArcFall`](https://github.com/c47-dev/ArcFall)（★ 0）
-- [`realLeoKnox/aploa-prism`](https://github.com/realLeoKnox/aploa-prism)（★ 0）
-- [`MolagBals/chorder`](https://github.com/MolagBals/chorder)（★ 0）
-- [`Linuo-cy/Mekanism-More-Generator`](https://github.com/Linuo-cy/Mekanism-More-Generator)（★ 0）
+- [`yusenthebot/GraspByCode`](https://github.com/yusenthebot/GraspByCode)（★ 1）
+- [`dox4/xuxing`](https://github.com/dox4/xuxing)（★ 0）
+- [`SunsetSail/SmartIME`](https://github.com/SunsetSail/SmartIME)（★ 0）
+- [`cunminF/Ncrust-macOS`](https://github.com/cunminF/Ncrust-macOS)（★ 0）
+- [`LelandJin/balaplay`](https://github.com/LelandJin/balaplay)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`MyKWK/EDi-Releases`](https://github.com/MyKWK/EDi-Releases)（★ 1） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-30 03:08 UTC | 整点自动 | +5 | -1 | +4 | 2607 |
 | 2026-12-30 02:08 UTC | 整点自动 | +7 | -0 | +7 | 2603 |
 | 2026-12-30 01:08 UTC | 整点自动 | +3 | -0 | +3 | 2596 |
 | 2026-12-30 00:08 UTC | 整点自动 | +3 | -0 | +3 | 2593 |
@@ -72,7 +71,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-29 21:09 UTC | 整点自动 | +1 | -0 | +1 | 2585 |
 | 2026-12-29 20:09 UTC | 整点自动 | +4 | -0 | +4 | 2584 |
 | 2026-12-29 19:09 UTC | 整点自动 | +2 | -0 | +2 | 2580 |
-| 2026-12-29 18:08 UTC | 整点自动 | +2 | -1 | +1 | 2578 |
 <!-- MITNC-CHANGES:END -->
 
 ---
