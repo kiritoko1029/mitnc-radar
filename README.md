@@ -37,26 +37,35 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 06:08 UTC** · 当前已核验采用仓库：**2622** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 07:09 UTC** · 当前已核验采用仓库：**2626** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-30 06:02 UTC → 2026-12-30 06:08 UTC）
+### 最近一轮变更（2026-12-30 06:08 UTC → 2026-12-30 07:09 UTC）
 
-- **新增采用：** +0 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +0 个
+- **新增采用：** +7 个
+- **撤换 / 移除：** -3 个
+- **净变化：** +4 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`RSJWY/UnrealHotUpdatePlugins`](https://github.com/RSJWY/UnrealHotUpdatePlugins)（★ 0）
+- [`XiaomengXu5/ImmeDIAte`](https://github.com/XiaomengXu5/ImmeDIAte)（★ 0）
+- [`gg4224681/dualsense-voice-trigger`](https://github.com/gg4224681/dualsense-voice-trigger)（★ 0）
+- [`yhaa233/machine-state`](https://github.com/yhaa233/machine-state)（★ 0）
+- [`MiChuan/MusicTheory`](https://github.com/MiChuan/MusicTheory)（★ 0）
+- [`doctorcotton/awdl-pause`](https://github.com/doctorcotton/awdl-pause)（★ 0）
+- [`Joao-Fernandes-da-Conceicao/yjwrlp.github.io`](https://github.com/Joao-Fernandes-da-Conceicao/yjwrlp.github.io)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`vngnc3/hermes-bridge`](https://github.com/vngnc3/hermes-bridge)（★ 1） — 原文件 `LICENSE`
+- [`vngnc3/mf-assets`](https://github.com/vngnc3/mf-assets)（★ 2） — 原文件 `LICENSE`
+- [`Ronnie-Young/YouJoin`](https://github.com/Ronnie-Young/YouJoin)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-30 07:09 UTC | 整点自动 | +7 | -3 | +4 | 2626 |
 | 2026-12-30 06:08 UTC | 整点自动 | +0 | -0 | +0 | 2622 |
 | 2026-12-30 06:02 UTC | 整点自动 | +7 | -1 | +6 | 2622 |
 | 2026-12-30 05:08 UTC | 整点自动 | +8 | -2 | +6 | 2616 |
@@ -66,7 +75,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-30 01:08 UTC | 整点自动 | +3 | -0 | +3 | 2596 |
 | 2026-12-30 00:08 UTC | 整点自动 | +3 | -0 | +3 | 2593 |
 | 2026-12-29 23:29 UTC | 整点自动 | +0 | -0 | +0 | 2590 |
-| 2026-12-29 23:08 UTC | 整点自动 | +4 | -0 | +4 | 2590 |
 <!-- MITNC-CHANGES:END -->
 
 ---
