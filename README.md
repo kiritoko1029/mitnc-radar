@@ -37,32 +37,28 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 11:08 UTC** · 当前已核验采用仓库：**2639** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 12:08 UTC** · 当前已核验采用仓库：**2640** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-30 10:09 UTC → 2026-12-30 11:08 UTC）
+### 最近一轮变更（2026-12-30 11:08 UTC → 2026-12-30 12:08 UTC）
 
-- **新增采用：** +6 个
-- **撤换 / 移除：** -2 个
-- **净变化：** +4 个
+- **新增采用：** +2 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +1 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`qiuzhiaho1149-prog/agent-os`](https://github.com/qiuzhiaho1149-prog/agent-os)（★ 0）
-- [`StarFall-86/BuZhaMao`](https://github.com/StarFall-86/BuZhaMao)（★ 0）
-- [`dpz945/dsh-upgrade-guard`](https://github.com/dpz945/dsh-upgrade-guard)（★ 0）
-- [`feifei2005/SensorVaultAndroid`](https://github.com/feifei2005/SensorVaultAndroid)（★ 0）
-- [`heruoxin/Psychohistory`](https://github.com/heruoxin/Psychohistory)（★ 0）
-- [`magical-messi10/QuietRelay-Android`](https://github.com/magical-messi10/QuietRelay-Android)（★ 0）
+- [`Night-lbk/agent-hub`](https://github.com/Night-lbk/agent-hub)（★ 0）
+- [`Histenth/agent-hub-console`](https://github.com/Histenth/agent-hub-console)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`pepijnfrenken/aerarium`](https://github.com/pepijnfrenken/aerarium)（★ 0） — 原文件 `LICENSE`
-- [`pepijnfrenken/calchas`](https://github.com/pepijnfrenken/calchas)（★ 0） — 原文件 `LICENSE`
+- [`hdcola/tgvideobot`](https://github.com/hdcola/tgvideobot)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-30 12:08 UTC | 整点自动 | +2 | -1 | +1 | 2640 |
 | 2026-12-30 11:08 UTC | 整点自动 | +6 | -2 | +4 | 2639 |
 | 2026-12-30 10:09 UTC | 整点自动 | +3 | -1 | +2 | 2635 |
 | 2026-12-30 09:08 UTC | 整点自动 | +5 | -1 | +4 | 2633 |
@@ -72,7 +68,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-30 06:02 UTC | 整点自动 | +7 | -1 | +6 | 2622 |
 | 2026-12-30 05:08 UTC | 整点自动 | +8 | -2 | +6 | 2616 |
 | 2026-12-30 04:08 UTC | 整点自动 | +5 | -2 | +3 | 2610 |
-| 2026-12-30 03:08 UTC | 整点自动 | +5 | -1 | +4 | 2607 |
 <!-- MITNC-CHANGES:END -->
 
 ---
