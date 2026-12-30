@@ -37,32 +37,27 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 06:02 UTC** · 当前已核验采用仓库：**2622** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 06:08 UTC** · 当前已核验采用仓库：**2622** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-30 05:08 UTC → 2026-12-30 06:02 UTC）
+### 最近一轮变更（2026-12-30 06:02 UTC → 2026-12-30 06:08 UTC）
 
-- **新增采用：** +7 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +6 个
+- **新增采用：** +0 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +0 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`blackkcold/tools-bar`](https://github.com/blackkcold/tools-bar)（★ 1）
-- [`haoranyoung09-sys/subrosa`](https://github.com/haoranyoung09-sys/subrosa)（★ 1）
-- [`blackkcold/MediaBridge`](https://github.com/blackkcold/MediaBridge)（★ 0）
-- [`blackkcold/dcmconverter`](https://github.com/blackkcold/dcmconverter)（★ 0）
-- [`blackkcold/Family-Weathy-2.1`](https://github.com/blackkcold/Family-Weathy-2.1)（★ 0）
-- [`blackkcold/livis-bridge-for-hermes`](https://github.com/blackkcold/livis-bridge-for-hermes)（★ 0）
-- [`blackkcold/Token-Cost-Relay-Contract`](https://github.com/blackkcold/Token-Cost-Relay-Contract)（★ 0）
+本轮无新确认的采用仓库。
 
 #### 撤换 / 移除名单
 
-- [`ZYHUO/RattleX`](https://github.com/ZYHUO/RattleX)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-30 06:08 UTC | 整点自动 | +0 | -0 | +0 | 2622 |
 | 2026-12-30 06:02 UTC | 整点自动 | +7 | -1 | +6 | 2622 |
 | 2026-12-30 05:08 UTC | 整点自动 | +8 | -2 | +6 | 2616 |
 | 2026-12-30 04:08 UTC | 整点自动 | +5 | -2 | +3 | 2610 |
@@ -72,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-30 00:08 UTC | 整点自动 | +3 | -0 | +3 | 2593 |
 | 2026-12-29 23:29 UTC | 整点自动 | +0 | -0 | +0 | 2590 |
 | 2026-12-29 23:08 UTC | 整点自动 | +4 | -0 | +4 | 2590 |
-| 2026-12-29 22:08 UTC | 整点自动 | +1 | -0 | +1 | 2586 |
 <!-- MITNC-CHANGES:END -->
 
 ---
