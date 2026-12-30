@@ -37,30 +37,29 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 09:08 UTC** · 当前已核验采用仓库：**2633** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 10:09 UTC** · 当前已核验采用仓库：**2635** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-30 08:08 UTC → 2026-12-30 09:08 UTC）
+### 最近一轮变更（2026-12-30 09:08 UTC → 2026-12-30 10:09 UTC）
 
-- **新增采用：** +5 个
+- **新增采用：** +3 个
 - **撤换 / 移除：** -1 个
-- **净变化：** +4 个
+- **净变化：** +2 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`52JDK/stock-planet`](https://github.com/52JDK/stock-planet)（★ 4）
-- [`hew27031-bot/PixelContext`](https://github.com/hew27031-bot/PixelContext)（★ 0）
-- [`carcorti/A008782`](https://github.com/carcorti/A008782)（★ 0）
-- [`xiangshang2004/examforge`](https://github.com/xiangshang2004/examforge)（★ 0）
-- [`ShengXunSun/AntigravitySpace`](https://github.com/ShengXunSun/AntigravitySpace)（★ 0）
+- [`wyzh0117/dsh-Kun`](https://github.com/wyzh0117/dsh-Kun)（★ 0）
+- [`hddsdyw/Guanchao-Arena`](https://github.com/hddsdyw/Guanchao-Arena)（★ 0）
+- [`sofo-s/MaskOFF`](https://github.com/sofo-s/MaskOFF)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`ZackO2o/dsh-focusdeck`](https://github.com/ZackO2o/dsh-focusdeck)（★ 48） — 原文件 `LICENSE`
+- [`shouryadixitisverycool/lite`](https://github.com/shouryadixitisverycool/lite)（★ 2） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-30 10:09 UTC | 整点自动 | +3 | -1 | +2 | 2635 |
 | 2026-12-30 09:08 UTC | 整点自动 | +5 | -1 | +4 | 2633 |
 | 2026-12-30 08:08 UTC | 整点自动 | +5 | -2 | +3 | 2629 |
 | 2026-12-30 07:09 UTC | 整点自动 | +7 | -3 | +4 | 2626 |
@@ -70,7 +69,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-30 04:08 UTC | 整点自动 | +5 | -2 | +3 | 2610 |
 | 2026-12-30 03:08 UTC | 整点自动 | +5 | -1 | +4 | 2607 |
 | 2026-12-30 02:08 UTC | 整点自动 | +7 | -0 | +7 | 2603 |
-| 2026-12-30 01:08 UTC | 整点自动 | +3 | -0 | +3 | 2596 |
 <!-- MITNC-CHANGES:END -->
 
 ---
