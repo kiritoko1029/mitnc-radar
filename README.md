@@ -37,22 +37,23 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 18:08 UTC** · 当前已核验采用仓库：**2670** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 19:09 UTC** · 当前已核验采用仓库：**2677** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-30 17:08 UTC → 2026-12-30 18:08 UTC）
+### 最近一轮变更（2026-12-30 18:08 UTC → 2026-12-30 19:09 UTC）
 
-- **新增采用：** +6 个
+- **新增采用：** +7 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +6 个
+- **净变化：** +7 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`lipanlp/Tesla-Root-Ultra`](https://github.com/lipanlp/Tesla-Root-Ultra)（★ 0）
-- [`brick-pid/augment`](https://github.com/brick-pid/augment)（★ 0）
-- [`ilovemiku520/experiment-compute-strategy`](https://github.com/ilovemiku520/experiment-compute-strategy)（★ 0）
-- [`mitchellbernstein/hemoglobin-3d`](https://github.com/mitchellbernstein/hemoglobin-3d)（★ 0）
-- [`Lebenoa/rainbowblood`](https://github.com/Lebenoa/rainbowblood)（★ 0）
-- [`fidstar/Pasturology`](https://github.com/fidstar/Pasturology)（★ 0）
+- [`chencn/forge`](https://github.com/chencn/forge)（★ 4）
+- [`baibenyu/YiXianPai`](https://github.com/baibenyu/YiXianPai)（★ 3）
+- [`NotLeji/Project-Orbit`](https://github.com/NotLeji/Project-Orbit)（★ 1）
+- [`haolixiang623/xinglian-replication`](https://github.com/haolixiang623/xinglian-replication)（★ 1）
+- [`Cielo-y-Mar/skydive-local`](https://github.com/Cielo-y-Mar/skydive-local)（★ 0）
+- [`I-and-Others/temsilci-bench`](https://github.com/I-and-Others/temsilci-bench)（★ 0）
+- [`LaChimere/agent-coding`](https://github.com/LaChimere/agent-coding)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -62,6 +63,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-30 19:09 UTC | 整点自动 | +7 | -0 | +7 | 2677 |
 | 2026-12-30 18:08 UTC | 整点自动 | +6 | -0 | +6 | 2670 |
 | 2026-12-30 17:08 UTC | 整点自动 | +10 | -1 | +9 | 2664 |
 | 2026-12-30 16:08 UTC | 整点自动 | +3 | -0 | +3 | 2655 |
@@ -71,7 +73,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-30 12:08 UTC | 整点自动 | +2 | -1 | +1 | 2640 |
 | 2026-12-30 11:08 UTC | 整点自动 | +6 | -2 | +4 | 2639 |
 | 2026-12-30 10:09 UTC | 整点自动 | +3 | -1 | +2 | 2635 |
-| 2026-12-30 09:08 UTC | 整点自动 | +5 | -1 | +4 | 2633 |
 <!-- MITNC-CHANGES:END -->
 
 ---
