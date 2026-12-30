@@ -37,34 +37,32 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 07:09 UTC** · 当前已核验采用仓库：**2626** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 08:08 UTC** · 当前已核验采用仓库：**2629** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-30 06:08 UTC → 2026-12-30 07:09 UTC）
+### 最近一轮变更（2026-12-30 07:09 UTC → 2026-12-30 08:08 UTC）
 
-- **新增采用：** +7 个
-- **撤换 / 移除：** -3 个
-- **净变化：** +4 个
+- **新增采用：** +5 个
+- **撤换 / 移除：** -2 个
+- **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`RSJWY/UnrealHotUpdatePlugins`](https://github.com/RSJWY/UnrealHotUpdatePlugins)（★ 0）
-- [`XiaomengXu5/ImmeDIAte`](https://github.com/XiaomengXu5/ImmeDIAte)（★ 0）
-- [`gg4224681/dualsense-voice-trigger`](https://github.com/gg4224681/dualsense-voice-trigger)（★ 0）
-- [`yhaa233/machine-state`](https://github.com/yhaa233/machine-state)（★ 0）
-- [`MiChuan/MusicTheory`](https://github.com/MiChuan/MusicTheory)（★ 0）
-- [`doctorcotton/awdl-pause`](https://github.com/doctorcotton/awdl-pause)（★ 0）
-- [`Joao-Fernandes-da-Conceicao/yjwrlp.github.io`](https://github.com/Joao-Fernandes-da-Conceicao/yjwrlp.github.io)（★ 0）
+- [`zcl9602/lrworkspace`](https://github.com/zcl9602/lrworkspace)（★ 2）
+- [`defthr7-eng/the-real-vibe-coding`](https://github.com/defthr7-eng/the-real-vibe-coding)（★ 1）
+- [`MysaDC/i18n`](https://github.com/MysaDC/i18n)（★ 0）
+- [`zcl9602/lrw-bio-orchestrator`](https://github.com/zcl9602/lrw-bio-orchestrator)（★ 0）
+- [`RSJWY/UnrealProjectDistillPlugin`](https://github.com/RSJWY/UnrealProjectDistillPlugin)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`vngnc3/hermes-bridge`](https://github.com/vngnc3/hermes-bridge)（★ 1） — 原文件 `LICENSE`
-- [`vngnc3/mf-assets`](https://github.com/vngnc3/mf-assets)（★ 2） — 原文件 `LICENSE`
-- [`Ronnie-Young/YouJoin`](https://github.com/Ronnie-Young/YouJoin)（★ 0） — 原文件 `LICENSE`
+- [`ccncana/dsh-effort-gpt-skin`](https://github.com/ccncana/dsh-effort-gpt-skin)（★ 0） — 原文件 `LICENSE`
+- [`ccncana/dsh-claude-preset-lite`](https://github.com/ccncana/dsh-claude-preset-lite)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-30 08:08 UTC | 整点自动 | +5 | -2 | +3 | 2629 |
 | 2026-12-30 07:09 UTC | 整点自动 | +7 | -3 | +4 | 2626 |
 | 2026-12-30 06:08 UTC | 整点自动 | +0 | -0 | +0 | 2622 |
 | 2026-12-30 06:02 UTC | 整点自动 | +7 | -1 | +6 | 2622 |
@@ -74,7 +72,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-30 02:08 UTC | 整点自动 | +7 | -0 | +7 | 2603 |
 | 2026-12-30 01:08 UTC | 整点自动 | +3 | -0 | +3 | 2596 |
 | 2026-12-30 00:08 UTC | 整点自动 | +3 | -0 | +3 | 2593 |
-| 2026-12-29 23:29 UTC | 整点自动 | +0 | -0 | +0 | 2590 |
 <!-- MITNC-CHANGES:END -->
 
 ---
