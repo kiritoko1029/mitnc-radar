@@ -37,27 +37,32 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 13:08 UTC** · 当前已核验采用仓库：**2641** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 14:06 UTC** · 当前已核验采用仓库：**2646** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-30 12:08 UTC → 2026-12-30 13:08 UTC）
+### 最近一轮变更（2026-12-30 13:08 UTC → 2026-12-30 14:06 UTC）
 
-- **新增采用：** +2 个
+- **新增采用：** +6 个
 - **撤换 / 移除：** -1 个
-- **净变化：** +1 个
+- **净变化：** +5 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Kun-xui/USBtoos`](https://github.com/Kun-xui/USBtoos)（★ 0）
-- [`Anikomat/SMOG`](https://github.com/Anikomat/SMOG)（★ 0）
+- [`janmk1453/tavern-annual-report`](https://github.com/janmk1453/tavern-annual-report)（★ 0）
+- [`ParticleStudio/Rust-Web-UI-Engine`](https://github.com/ParticleStudio/Rust-Web-UI-Engine)（★ 0）
+- [`omercanvural/VMV`](https://github.com/omercanvural/VMV)（★ 0）
+- [`FaelGnahz/BattleBrothers-Pure-CJK-Display`](https://github.com/FaelGnahz/BattleBrothers-Pure-CJK-Display)（★ 0）
+- [`MengdanXue/career-os`](https://github.com/MengdanXue/career-os)（★ 0）
+- [`Clifford-Swartz/plato-duplex`](https://github.com/Clifford-Swartz/plato-duplex)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`tushenCQC/gpu-keybench`](https://github.com/tushenCQC/gpu-keybench)（★ 0） — 原文件 `LICENSE`
+- [`NONe1010-baaw/VouchLens`](https://github.com/NONe1010-baaw/VouchLens)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-30 14:06 UTC | 整点自动 | +6 | -1 | +5 | 2646 |
 | 2026-12-30 13:08 UTC | 整点自动 | +2 | -1 | +1 | 2641 |
 | 2026-12-30 12:08 UTC | 整点自动 | +2 | -1 | +1 | 2640 |
 | 2026-12-30 11:08 UTC | 整点自动 | +6 | -2 | +4 | 2639 |
@@ -67,7 +72,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-30 07:09 UTC | 整点自动 | +7 | -3 | +4 | 2626 |
 | 2026-12-30 06:08 UTC | 整点自动 | +0 | -0 | +0 | 2622 |
 | 2026-12-30 06:02 UTC | 整点自动 | +7 | -1 | +6 | 2622 |
-| 2026-12-30 05:08 UTC | 整点自动 | +8 | -2 | +6 | 2616 |
 <!-- MITNC-CHANGES:END -->
 
 ---
