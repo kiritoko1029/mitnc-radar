@@ -37,21 +37,17 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 20:08 UTC** · 当前已核验采用仓库：**2682** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 20:45 UTC** · 当前已核验采用仓库：**2683** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-30 19:09 UTC → 2026-12-30 20:08 UTC）
+### 最近一轮变更（2026-12-30 20:08 UTC → 2026-12-30 20:45 UTC）
 
-- **新增采用：** +5 个
+- **新增采用：** +1 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +5 个
+- **净变化：** +1 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Atlas3DSS/switchboard`](https://github.com/Atlas3DSS/switchboard)（★ 2）
-- [`steamplus-kit/steam-ai-agent`](https://github.com/steamplus-kit/steam-ai-agent)（★ 0）
-- [`steamplus-kit/steam-social-nexus`](https://github.com/steamplus-kit/steam-social-nexus)（★ 0）
-- [`steamplus-kit/steam-badge-atlas`](https://github.com/steamplus-kit/steam-badge-atlas)（★ 0）
-- [`neura-jordan/language-lab`](https://github.com/neura-jordan/language-lab)（★ 0）
+- [`theesfeld/scratchbuf-linux`](https://github.com/theesfeld/scratchbuf-linux)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -61,6 +57,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-30 20:45 UTC | 整点自动 | +1 | -0 | +1 | 2683 |
 | 2026-12-30 20:08 UTC | 整点自动 | +5 | -0 | +5 | 2682 |
 | 2026-12-30 19:09 UTC | 整点自动 | +7 | -0 | +7 | 2677 |
 | 2026-12-30 18:08 UTC | 整点自动 | +6 | -0 | +6 | 2670 |
@@ -70,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-30 14:06 UTC | 整点自动 | +6 | -1 | +5 | 2646 |
 | 2026-12-30 13:08 UTC | 整点自动 | +2 | -1 | +1 | 2641 |
 | 2026-12-30 12:08 UTC | 整点自动 | +2 | -1 | +1 | 2640 |
-| 2026-12-30 11:08 UTC | 整点自动 | +6 | -2 | +4 | 2639 |
 <!-- MITNC-CHANGES:END -->
 
 ---
