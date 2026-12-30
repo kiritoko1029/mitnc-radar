@@ -37,28 +37,33 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 10:09 UTC** · 当前已核验采用仓库：**2635** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 11:08 UTC** · 当前已核验采用仓库：**2639** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-30 09:08 UTC → 2026-12-30 10:09 UTC）
+### 最近一轮变更（2026-12-30 10:09 UTC → 2026-12-30 11:08 UTC）
 
-- **新增采用：** +3 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +2 个
+- **新增采用：** +6 个
+- **撤换 / 移除：** -2 个
+- **净变化：** +4 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`wyzh0117/dsh-Kun`](https://github.com/wyzh0117/dsh-Kun)（★ 0）
-- [`hddsdyw/Guanchao-Arena`](https://github.com/hddsdyw/Guanchao-Arena)（★ 0）
-- [`sofo-s/MaskOFF`](https://github.com/sofo-s/MaskOFF)（★ 0）
+- [`qiuzhiaho1149-prog/agent-os`](https://github.com/qiuzhiaho1149-prog/agent-os)（★ 0）
+- [`StarFall-86/BuZhaMao`](https://github.com/StarFall-86/BuZhaMao)（★ 0）
+- [`dpz945/dsh-upgrade-guard`](https://github.com/dpz945/dsh-upgrade-guard)（★ 0）
+- [`feifei2005/SensorVaultAndroid`](https://github.com/feifei2005/SensorVaultAndroid)（★ 0）
+- [`heruoxin/Psychohistory`](https://github.com/heruoxin/Psychohistory)（★ 0）
+- [`magical-messi10/QuietRelay-Android`](https://github.com/magical-messi10/QuietRelay-Android)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`shouryadixitisverycool/lite`](https://github.com/shouryadixitisverycool/lite)（★ 2） — 原文件 `LICENSE`
+- [`pepijnfrenken/aerarium`](https://github.com/pepijnfrenken/aerarium)（★ 0） — 原文件 `LICENSE`
+- [`pepijnfrenken/calchas`](https://github.com/pepijnfrenken/calchas)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-30 11:08 UTC | 整点自动 | +6 | -2 | +4 | 2639 |
 | 2026-12-30 10:09 UTC | 整点自动 | +3 | -1 | +2 | 2635 |
 | 2026-12-30 09:08 UTC | 整点自动 | +5 | -1 | +4 | 2633 |
 | 2026-12-30 08:08 UTC | 整点自动 | +5 | -2 | +3 | 2629 |
@@ -68,7 +73,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-30 05:08 UTC | 整点自动 | +8 | -2 | +6 | 2616 |
 | 2026-12-30 04:08 UTC | 整点自动 | +5 | -2 | +3 | 2610 |
 | 2026-12-30 03:08 UTC | 整点自动 | +5 | -1 | +4 | 2607 |
-| 2026-12-30 02:08 UTC | 整点自动 | +7 | -0 | +7 | 2603 |
 <!-- MITNC-CHANGES:END -->
 
 ---
