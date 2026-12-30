@@ -37,22 +37,19 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 15:09 UTC** · 当前已核验采用仓库：**2652** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 16:08 UTC** · 当前已核验采用仓库：**2655** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-30 14:06 UTC → 2026-12-30 15:09 UTC）
+### 最近一轮变更（2026-12-30 15:09 UTC → 2026-12-30 16:08 UTC）
 
-- **新增采用：** +6 个
+- **新增采用：** +3 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +6 个
+- **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`oritong/AppliedAutopsy`](https://github.com/oritong/AppliedAutopsy)（★ 0）
-- [`ai-freer/alma-session-hub`](https://github.com/ai-freer/alma-session-hub)（★ 0）
-- [`yhc904444-eng/agy-self-verify-loop`](https://github.com/yhc904444-eng/agy-self-verify-loop)（★ 0）
-- [`b1Gc0/ParaTrans`](https://github.com/b1Gc0/ParaTrans)（★ 0）
-- [`hitechcloudvn/2fa`](https://github.com/hitechcloudvn/2fa)（★ 0）
-- [`morpheus980506-hub/zutaizhigou`](https://github.com/morpheus980506-hub/zutaizhigou)（★ 0）
+- [`Living-MiceQwQ/Strata`](https://github.com/Living-MiceQwQ/Strata)（★ 2）
+- [`wdsjdr/WhaleNav`](https://github.com/wdsjdr/WhaleNav)（★ 0）
+- [`Yuki97/fretboard-lab`](https://github.com/Yuki97/fretboard-lab)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -62,6 +59,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-30 16:08 UTC | 整点自动 | +3 | -0 | +3 | 2655 |
 | 2026-12-30 15:09 UTC | 整点自动 | +6 | -0 | +6 | 2652 |
 | 2026-12-30 14:06 UTC | 整点自动 | +6 | -1 | +5 | 2646 |
 | 2026-12-30 13:08 UTC | 整点自动 | +2 | -1 | +1 | 2641 |
@@ -71,7 +69,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-30 09:08 UTC | 整点自动 | +5 | -1 | +4 | 2633 |
 | 2026-12-30 08:08 UTC | 整点自动 | +5 | -2 | +3 | 2629 |
 | 2026-12-30 07:09 UTC | 整点自动 | +7 | -3 | +4 | 2626 |
-| 2026-12-30 06:08 UTC | 整点自动 | +0 | -0 | +0 | 2622 |
 <!-- MITNC-CHANGES:END -->
 
 ---
