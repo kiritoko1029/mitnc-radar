@@ -37,34 +37,33 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 05:08 UTC** · 当前已核验采用仓库：**2616** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 06:02 UTC** · 当前已核验采用仓库：**2622** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-30 04:08 UTC → 2026-12-30 05:08 UTC）
+### 最近一轮变更（2026-12-30 05:08 UTC → 2026-12-30 06:02 UTC）
 
-- **新增采用：** +8 个
-- **撤换 / 移除：** -2 个
+- **新增采用：** +7 个
+- **撤换 / 移除：** -1 个
 - **净变化：** +6 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`skyer-now/carlos-flow`](https://github.com/skyer-now/carlos-flow)（★ 4）
-- [`ershiyidian/libero-selftest`](https://github.com/ershiyidian/libero-selftest)（★ 1）
-- [`fanfeng777/molluzzo-mod16`](https://github.com/fanfeng777/molluzzo-mod16)（★ 1）
-- [`AndrewChan2022/Athena`](https://github.com/AndrewChan2022/Athena)（★ 0）
-- [`WiIIbesunny/free`](https://github.com/WiIIbesunny/free)（★ 0）
-- [`tushenCQC/gpu-keybench`](https://github.com/tushenCQC/gpu-keybench)（★ 0）
-- [`NONe1010-baaw/VouchLens`](https://github.com/NONe1010-baaw/VouchLens)（★ 0）
-- [`Rabbitmeaw/ideck-mac`](https://github.com/Rabbitmeaw/ideck-mac)（★ 0）
+- [`blackkcold/tools-bar`](https://github.com/blackkcold/tools-bar)（★ 1）
+- [`haoranyoung09-sys/subrosa`](https://github.com/haoranyoung09-sys/subrosa)（★ 1）
+- [`blackkcold/MediaBridge`](https://github.com/blackkcold/MediaBridge)（★ 0）
+- [`blackkcold/dcmconverter`](https://github.com/blackkcold/dcmconverter)（★ 0）
+- [`blackkcold/Family-Weathy-2.1`](https://github.com/blackkcold/Family-Weathy-2.1)（★ 0）
+- [`blackkcold/livis-bridge-for-hermes`](https://github.com/blackkcold/livis-bridge-for-hermes)（★ 0）
+- [`blackkcold/Token-Cost-Relay-Contract`](https://github.com/blackkcold/Token-Cost-Relay-Contract)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`wzhs-114/CursorStudio`](https://github.com/wzhs-114/CursorStudio)（★ 4） — 原文件 `LICENSE`
-- [`ByteJuno/Theta`](https://github.com/ByteJuno/Theta)（★ 4） — 原文件 `LICENSE`
+- [`ZYHUO/RattleX`](https://github.com/ZYHUO/RattleX)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-30 06:02 UTC | 整点自动 | +7 | -1 | +6 | 2622 |
 | 2026-12-30 05:08 UTC | 整点自动 | +8 | -2 | +6 | 2616 |
 | 2026-12-30 04:08 UTC | 整点自动 | +5 | -2 | +3 | 2610 |
 | 2026-12-30 03:08 UTC | 整点自动 | +5 | -1 | +4 | 2607 |
@@ -74,7 +73,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-29 23:29 UTC | 整点自动 | +0 | -0 | +0 | 2590 |
 | 2026-12-29 23:08 UTC | 整点自动 | +4 | -0 | +4 | 2590 |
 | 2026-12-29 22:08 UTC | 整点自动 | +1 | -0 | +1 | 2586 |
-| 2026-12-29 21:09 UTC | 整点自动 | +1 | -0 | +1 | 2585 |
 <!-- MITNC-CHANGES:END -->
 
 ---
