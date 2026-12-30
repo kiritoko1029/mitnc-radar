@@ -37,28 +37,36 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 16:08 UTC** · 当前已核验采用仓库：**2655** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 17:08 UTC** · 当前已核验采用仓库：**2664** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-30 15:09 UTC → 2026-12-30 16:08 UTC）
+### 最近一轮变更（2026-12-30 16:08 UTC → 2026-12-30 17:08 UTC）
 
-- **新增采用：** +3 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +3 个
+- **新增采用：** +10 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +9 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Living-MiceQwQ/Strata`](https://github.com/Living-MiceQwQ/Strata)（★ 2）
-- [`wdsjdr/WhaleNav`](https://github.com/wdsjdr/WhaleNav)（★ 0）
-- [`Yuki97/fretboard-lab`](https://github.com/Yuki97/fretboard-lab)（★ 0）
+- [`dst-dmp/dst-management-platform-index`](https://github.com/dst-dmp/dst-management-platform-index)（★ 2）
+- [`CardoSystems/Meshlog-App`](https://github.com/CardoSystems/Meshlog-App)（★ 1）
+- [`Onemanmountain/effective-claims-writing`](https://github.com/Onemanmountain/effective-claims-writing)（★ 0）
+- [`Onemanmountain/NetBoundary`](https://github.com/Onemanmountain/NetBoundary)（★ 0）
+- [`Onemanmountain/pdf-to-epub`](https://github.com/Onemanmountain/pdf-to-epub)（★ 0）
+- [`Onemanmountain/agent-chat-sync`](https://github.com/Onemanmountain/agent-chat-sync)（★ 0）
+- [`ybtou/dsh-chat-smooth`](https://github.com/ybtou/dsh-chat-smooth)（★ 0）
+- [`wudanyang6/ThingsReminders`](https://github.com/wudanyang6/ThingsReminders)（★ 0）
+- [`JeSaisPaz/omp-eta`](https://github.com/JeSaisPaz/omp-eta)（★ 0）
+- [`not502/magpie-agent-trae-intl`](https://github.com/not502/magpie-agent-trae-intl)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`wyzh0117/dsh-Kun`](https://github.com/wyzh0117/dsh-Kun)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-30 17:08 UTC | 整点自动 | +10 | -1 | +9 | 2664 |
 | 2026-12-30 16:08 UTC | 整点自动 | +3 | -0 | +3 | 2655 |
 | 2026-12-30 15:09 UTC | 整点自动 | +6 | -0 | +6 | 2652 |
 | 2026-12-30 14:06 UTC | 整点自动 | +6 | -1 | +5 | 2646 |
@@ -68,7 +76,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-30 10:09 UTC | 整点自动 | +3 | -1 | +2 | 2635 |
 | 2026-12-30 09:08 UTC | 整点自动 | +5 | -1 | +4 | 2633 |
 | 2026-12-30 08:08 UTC | 整点自动 | +5 | -2 | +3 | 2629 |
-| 2026-12-30 07:09 UTC | 整点自动 | +7 | -3 | +4 | 2626 |
 <!-- MITNC-CHANGES:END -->
 
 ---
