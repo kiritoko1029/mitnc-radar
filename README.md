@@ -37,29 +37,43 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 08:08 UTC** · 当前已核验采用仓库：**2760** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 09:08 UTC** · 当前已核验采用仓库：**2776** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-31 07:08 UTC → 2026-12-31 08:08 UTC）
+### 最近一轮变更（2026-12-31 08:08 UTC → 2026-12-31 09:08 UTC）
 
-- **新增采用：** +4 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +4 个
+- **新增采用：** +17 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +16 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`rayn1314/opencode-autoretry`](https://github.com/rayn1314/opencode-autoretry)（★ 1）
-- [`2018liuzhiyuan/ReCAST-WAM`](https://github.com/2018liuzhiyuan/ReCAST-WAM)（★ 0）
-- [`FlyDangerFox/winc-mermaid`](https://github.com/FlyDangerFox/winc-mermaid)（★ 0）
-- [`rayn1314/opencode-model-variants`](https://github.com/rayn1314/opencode-model-variants)（★ 0）
+- [`SimWecan/MCPWindow-OpenSource`](https://github.com/SimWecan/MCPWindow-OpenSource)（★ 1）
+- [`w4n9H/mangoz`](https://github.com/w4n9H/mangoz)（★ 1）
+- [`MadMike0204/BrainDisk`](https://github.com/MadMike0204/BrainDisk)（★ 0）
+- [`Luhy2/PaperEdge`](https://github.com/Luhy2/PaperEdge)（★ 0）
+- [`Znjmu/claude-uninstaller`](https://github.com/Znjmu/claude-uninstaller)（★ 0）
+- [`Si1ight/AgentXiangqi`](https://github.com/Si1ight/AgentXiangqi)（★ 0）
+- [`DaLongZhuaZi/CengLuan`](https://github.com/DaLongZhuaZi/CengLuan)（★ 0）
+- [`SimWecan/ProjectShow`](https://github.com/SimWecan/ProjectShow)（★ 0）
+- [`SimWecan/thinking-desktop`](https://github.com/SimWecan/thinking-desktop)（★ 0）
+- [`KazeLiu/OmniSearch`](https://github.com/KazeLiu/OmniSearch)（★ 0）
+- [`Si1ight/AstraFTK`](https://github.com/Si1ight/AstraFTK)（★ 0）
+- [`carcorti/A058233`](https://github.com/carcorti/A058233)（★ 0）
+- [`weizhongbao/mos-hsm`](https://github.com/weizhongbao/mos-hsm)（★ 0）
+- [`DarkDarkdDarkWine/android-wallpaper`](https://github.com/DarkDarkdDarkWine/android-wallpaper)（★ 0）
+- [`DarkDarkdDarkWine/android-countdown`](https://github.com/DarkDarkdDarkWine/android-countdown)（★ 0）
+- [`DarkDarkdDarkWine/android-weather`](https://github.com/DarkDarkdDarkWine/android-weather)（★ 0）
+- [`bocurg/AutoResinSupport-Agent`](https://github.com/bocurg/AutoResinSupport-Agent)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`AAAAHABBBB/Dream-Sieve`](https://github.com/AAAAHABBBB/Dream-Sieve)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-31 09:08 UTC | 整点自动 | +17 | -1 | +16 | 2776 |
 | 2026-12-31 08:08 UTC | 整点自动 | +4 | -0 | +4 | 2760 |
 | 2026-12-31 07:08 UTC | 整点自动 | +6 | -0 | +6 | 2756 |
 | 2026-12-31 06:09 UTC | 整点自动 | +7 | -0 | +7 | 2750 |
@@ -69,7 +83,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-31 02:08 UTC | 整点自动 | +2 | -0 | +2 | 2691 |
 | 2026-12-31 01:40 UTC | 整点自动 | +2 | -0 | +2 | 2689 |
 | 2026-12-31 01:08 UTC | 整点自动 | +1 | -0 | +1 | 2687 |
-| 2026-12-31 00:08 UTC | 整点自动 | +0 | -1 | -1 | 2686 |
 <!-- MITNC-CHANGES:END -->
 
 ---
