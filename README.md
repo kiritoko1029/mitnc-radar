@@ -37,33 +37,20 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 04:08 UTC** · 当前已核验采用仓库：**2739** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 05:08 UTC** · 当前已核验采用仓库：**2743** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-31 03:08 UTC → 2026-12-31 04:08 UTC）
+### 最近一轮变更（2026-12-31 04:08 UTC → 2026-12-31 05:08 UTC）
 
-- **新增采用：** +17 个
+- **新增采用：** +4 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +17 个
+- **净变化：** +4 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`LittleJake/animate-image-crawler`](https://github.com/LittleJake/animate-image-crawler)（★ 5）
-- [`LittleJake/html5-canvas-joystick`](https://github.com/LittleJake/html5-canvas-joystick)（★ 2）
-- [`LittleJake/bookmark-demo`](https://github.com/LittleJake/bookmark-demo)（★ 1）
-- [`LittleJake/Typecho-ApiInOne`](https://github.com/LittleJake/Typecho-ApiInOne)（★ 1）
-- [`zay002/ABoard`](https://github.com/zay002/ABoard)（★ 0）
-- [`LittleJake/EMPathy`](https://github.com/LittleJake/EMPathy)（★ 0）
-- [`LittleJake/Typecho-UserInfo`](https://github.com/LittleJake/Typecho-UserInfo)（★ 0）
-- [`math-yiluo/LLC-GL-Lean`](https://github.com/math-yiluo/LLC-GL-Lean)（★ 0）
-- [`LittleJake/Typecho-LazyLoading`](https://github.com/LittleJake/Typecho-LazyLoading)（★ 0）
-- [`LittleJake/TOTP-Django-multiuser`](https://github.com/LittleJake/TOTP-Django-multiuser)（★ 0）
-- [`LittleJake/fail2ban-server-chan`](https://github.com/LittleJake/fail2ban-server-chan)（★ 0）
-- [`LittleJake/ThinkOBS`](https://github.com/LittleJake/ThinkOBS)（★ 0）
-- [`LittleJake/QR-by-UA-get-URL`](https://github.com/LittleJake/QR-by-UA-get-URL)（★ 0）
-- [`LittleJake/education-huawei-memory-leak`](https://github.com/LittleJake/education-huawei-memory-leak)（★ 0）
-- [`LittleJake/huawei-modelart-lease`](https://github.com/LittleJake/huawei-modelart-lease)（★ 0）
-- [`LittleJake/Android-Compose-Calculator`](https://github.com/LittleJake/Android-Compose-Calculator)（★ 0）
-- [`LittleJake/Beat-Saber-Custom-Level-Cleaner`](https://github.com/LittleJake/Beat-Saber-Custom-Level-Cleaner)（★ 0）
+- [`mounta1n-18/dsh-rich-content`](https://github.com/mounta1n-18/dsh-rich-content)（★ 1）
+- [`mounta1n-18/dsh-teaching-preset`](https://github.com/mounta1n-18/dsh-teaching-preset)（★ 1）
+- [`Enirlow/clipvault`](https://github.com/Enirlow/clipvault)（★ 0）
+- [`fruitdrop00-max/oops-simulator`](https://github.com/fruitdrop00-max/oops-simulator)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -73,6 +60,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-31 05:08 UTC | 整点自动 | +4 | -0 | +4 | 2743 |
 | 2026-12-31 04:08 UTC | 整点自动 | +17 | -0 | +17 | 2739 |
 | 2026-12-31 03:08 UTC | 整点自动 | +31 | -0 | +31 | 2722 |
 | 2026-12-31 02:08 UTC | 整点自动 | +2 | -0 | +2 | 2691 |
@@ -82,7 +70,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-30 23:08 UTC | 整点自动 | +2 | -0 | +2 | 2687 |
 | 2026-12-30 22:08 UTC | 整点自动 | +2 | -0 | +2 | 2685 |
 | 2026-12-30 21:08 UTC | 整点自动 | +0 | -0 | +0 | 2683 |
-| 2026-12-30 20:45 UTC | 整点自动 | +1 | -0 | +1 | 2683 |
 <!-- MITNC-CHANGES:END -->
 
 ---
