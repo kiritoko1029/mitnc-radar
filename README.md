@@ -37,17 +37,18 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 01:08 UTC** · 当前已核验采用仓库：**2687** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 01:40 UTC** · 当前已核验采用仓库：**2689** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-31 00:08 UTC → 2026-12-31 01:08 UTC）
+### 最近一轮变更（2026-12-31 01:08 UTC → 2026-12-31 01:40 UTC）
 
-- **新增采用：** +1 个
+- **新增采用：** +2 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +1 个
+- **净变化：** +2 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`DEFAULTNAME01/noca-windows-api-demo`](https://github.com/DEFAULTNAME01/noca-windows-api-demo)（★ 0）
+- [`Joe1sn/S-inject`](https://github.com/Joe1sn/S-inject)（★ 629）
+- [`mein9/aoi-64`](https://github.com/mein9/aoi-64)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -57,6 +58,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-31 01:40 UTC | 整点自动 | +2 | -0 | +2 | 2689 |
 | 2026-12-31 01:08 UTC | 整点自动 | +1 | -0 | +1 | 2687 |
 | 2026-12-31 00:08 UTC | 整点自动 | +0 | -1 | -1 | 2686 |
 | 2026-12-30 23:08 UTC | 整点自动 | +2 | -0 | +2 | 2687 |
@@ -66,7 +68,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-30 20:08 UTC | 整点自动 | +5 | -0 | +5 | 2682 |
 | 2026-12-30 19:09 UTC | 整点自动 | +7 | -0 | +7 | 2677 |
 | 2026-12-30 18:08 UTC | 整点自动 | +6 | -0 | +6 | 2670 |
-| 2026-12-30 17:08 UTC | 整点自动 | +10 | -1 | +9 | 2664 |
 <!-- MITNC-CHANGES:END -->
 
 ---
