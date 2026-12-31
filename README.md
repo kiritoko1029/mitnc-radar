@@ -37,17 +37,17 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 22:08 UTC** · 当前已核验采用仓库：**2831** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 23:08 UTC** · 当前已核验采用仓库：**2832** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-31 21:08 UTC → 2026-12-31 22:08 UTC）
+### 最近一轮变更（2026-12-31 22:08 UTC → 2026-12-31 23:08 UTC）
 
-- **新增采用：** +0 个
+- **新增采用：** +1 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +0 个
+- **净变化：** +1 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`moyerdestroyer/enceinte`](https://github.com/moyerdestroyer/enceinte)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -57,6 +57,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-31 23:08 UTC | 整点自动 | +1 | -0 | +1 | 2832 |
 | 2026-12-31 22:08 UTC | 整点自动 | +0 | -0 | +0 | 2831 |
 | 2026-12-31 21:08 UTC | 整点自动 | +1 | -1 | +0 | 2831 |
 | 2026-12-31 20:08 UTC | 整点自动 | +2 | -2 | +0 | 2831 |
@@ -66,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-31 17:08 UTC | 整点自动 | +5 | -0 | +5 | 2820 |
 | 2026-12-31 16:08 UTC | 整点自动 | +9 | -0 | +9 | 2815 |
 | 2026-12-31 15:08 UTC | 整点自动 | +7 | -2 | +5 | 2806 |
-| 2026-12-31 14:09 UTC | 整点自动 | +8 | -0 | +8 | 2801 |
 <!-- MITNC-CHANGES:END -->
 
 ---
