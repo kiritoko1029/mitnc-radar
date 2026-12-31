@@ -37,28 +37,27 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 20:08 UTC** · 当前已核验采用仓库：**2831** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 21:08 UTC** · 当前已核验采用仓库：**2831** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-31 19:09 UTC → 2026-12-31 20:08 UTC）
+### 最近一轮变更（2026-12-31 20:08 UTC → 2026-12-31 21:08 UTC）
 
-- **新增采用：** +2 个
-- **撤换 / 移除：** -2 个
+- **新增采用：** +1 个
+- **撤换 / 移除：** -1 个
 - **净变化：** +0 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`libreMotion/libreMotion`](https://github.com/libreMotion/libreMotion)（★ 1）
-- [`aybr1/The-Alt-F4-Game`](https://github.com/aybr1/The-Alt-F4-Game)（★ 0）
+- [`nikholmogorov/codex-rate-limit-guard`](https://github.com/nikholmogorov/codex-rate-limit-guard)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`Altena-Works/Noesis-Halo`](https://github.com/Altena-Works/Noesis-Halo)（★ 9） — 原文件 `LICENSE`
-- [`Altena-Works/kumiko-runtime`](https://github.com/Altena-Works/kumiko-runtime)（★ 5） — 原文件 `LICENSE`
+- [`JH427/SIN`](https://github.com/JH427/SIN)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-31 21:08 UTC | 整点自动 | +1 | -1 | +0 | 2831 |
 | 2026-12-31 20:08 UTC | 整点自动 | +2 | -2 | +0 | 2831 |
 | 2026-12-31 19:09 UTC | 整点自动 | +5 | -0 | +5 | 2831 |
 | 2026-12-31 18:09 UTC | 整点自动 | +3 | -0 | +3 | 2826 |
@@ -68,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-31 15:08 UTC | 整点自动 | +7 | -2 | +5 | 2806 |
 | 2026-12-31 14:09 UTC | 整点自动 | +8 | -0 | +8 | 2801 |
 | 2026-12-31 13:08 UTC | 整点自动 | +5 | -2 | +3 | 2793 |
-| 2026-12-31 12:08 UTC | 整点自动 | +5 | -1 | +4 | 2790 |
 <!-- MITNC-CHANGES:END -->
 
 ---
