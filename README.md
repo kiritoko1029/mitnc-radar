@@ -37,31 +37,34 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 13:08 UTC** · 当前已核验采用仓库：**2793** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 14:09 UTC** · 当前已核验采用仓库：**2801** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-31 12:08 UTC → 2026-12-31 13:08 UTC）
+### 最近一轮变更（2026-12-31 13:08 UTC → 2026-12-31 14:09 UTC）
 
-- **新增采用：** +5 个
-- **撤换 / 移除：** -2 个
-- **净变化：** +3 个
+- **新增采用：** +8 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +8 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`maxwoj/wedderburn-gemm`](https://github.com/maxwoj/wedderburn-gemm)（★ 0）
-- [`wbzhangyuan/quotanest`](https://github.com/wbzhangyuan/quotanest)（★ 0）
-- [`Onemanmountain/satellite-pass-predictor`](https://github.com/Onemanmountain/satellite-pass-predictor)（★ 0）
-- [`zerotiming/2027-gift`](https://github.com/zerotiming/2027-gift)（★ 0）
-- [`Rayista/SuboBusAnnouncement`](https://github.com/Rayista/SuboBusAnnouncement)（★ 0）
+- [`Altena-Works/kumiko-runtime`](https://github.com/Altena-Works/kumiko-runtime)（★ 1）
+- [`MikuMaster-c/BrilliantFish`](https://github.com/MikuMaster-c/BrilliantFish)（★ 0）
+- [`Gemini-water14235/dsh-blender-recursive`](https://github.com/Gemini-water14235/dsh-blender-recursive)（★ 0）
+- [`Aminoacteam/haigin`](https://github.com/Aminoacteam/haigin)（★ 0）
+- [`tomatomd/aaaa-unblock`](https://github.com/tomatomd/aaaa-unblock)（★ 0）
+- [`DaikonArmorOrigin/pokerole-trpg-zh-cn`](https://github.com/DaikonArmorOrigin/pokerole-trpg-zh-cn)（★ 0）
+- [`SimWecan/ProjectShowWorkbench-OpenSource`](https://github.com/SimWecan/ProjectShowWorkbench-OpenSource)（★ 0）
+- [`qpalzmowksmx/Poor_rooP`](https://github.com/qpalzmowksmx/Poor_rooP)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`empire-of-eeveelution/eeveetrasfur-origin`](https://github.com/empire-of-eeveelution/eeveetrasfur-origin)（★ 0） — 原文件 `LICENSE`
-- [`SimWecan/ProjectShow`](https://github.com/SimWecan/ProjectShow)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-31 14:09 UTC | 整点自动 | +8 | -0 | +8 | 2801 |
 | 2026-12-31 13:08 UTC | 整点自动 | +5 | -2 | +3 | 2793 |
 | 2026-12-31 12:08 UTC | 整点自动 | +5 | -1 | +4 | 2790 |
 | 2026-12-31 11:08 UTC | 整点自动 | +7 | -0 | +7 | 2786 |
@@ -71,7 +74,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-31 08:08 UTC | 整点自动 | +4 | -0 | +4 | 2760 |
 | 2026-12-31 07:08 UTC | 整点自动 | +6 | -0 | +6 | 2756 |
 | 2026-12-31 06:09 UTC | 整点自动 | +7 | -0 | +7 | 2750 |
-| 2026-12-31 05:08 UTC | 整点自动 | +4 | -0 | +4 | 2743 |
 <!-- MITNC-CHANGES:END -->
 
 ---
