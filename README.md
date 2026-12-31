@@ -37,21 +37,19 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 17:08 UTC** · 当前已核验采用仓库：**2820** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 17:51 UTC** · 当前已核验采用仓库：**2823** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-31 16:08 UTC → 2026-12-31 17:08 UTC）
+### 最近一轮变更（2026-12-31 17:08 UTC → 2026-12-31 17:51 UTC）
 
-- **新增采用：** +5 个
+- **新增采用：** +3 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +5 个
+- **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`bradleat/sandbagger`](https://github.com/bradleat/sandbagger)（★ 3）
-- [`alexivy/youzhiyouxing-mcp`](https://github.com/alexivy/youzhiyouxing-mcp)（★ 0）
-- [`fly-to-tomorrow/quma-vision`](https://github.com/fly-to-tomorrow/quma-vision)（★ 0）
-- [`andreasviner/moe-expert-orthogonality`](https://github.com/andreasviner/moe-expert-orthogonality)（★ 0）
-- [`alexivy/wecom-agent`](https://github.com/alexivy/wecom-agent)（★ 0）
+- [`Mxy-qm/dsh-super-agynt`](https://github.com/Mxy-qm/dsh-super-agynt)（★ 0）
+- [`3401305848yq-pixel/horizon-tree`](https://github.com/3401305848yq-pixel/horizon-tree)（★ 0）
+- [`COOLSTORM36/disk-pilot`](https://github.com/COOLSTORM36/disk-pilot)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -61,6 +59,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-31 17:51 UTC | 整点自动 | +3 | -0 | +3 | 2823 |
 | 2026-12-31 17:08 UTC | 整点自动 | +5 | -0 | +5 | 2820 |
 | 2026-12-31 16:08 UTC | 整点自动 | +9 | -0 | +9 | 2815 |
 | 2026-12-31 15:08 UTC | 整点自动 | +7 | -2 | +5 | 2806 |
@@ -70,7 +69,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-31 11:08 UTC | 整点自动 | +7 | -0 | +7 | 2786 |
 | 2026-12-31 10:08 UTC | 整点自动 | +3 | -0 | +3 | 2779 |
 | 2026-12-31 09:18 UTC | 整点自动 | +0 | -0 | +0 | 2776 |
-| 2026-12-31 09:08 UTC | 整点自动 | +17 | -1 | +16 | 2776 |
 <!-- MITNC-CHANGES:END -->
 
 ---
