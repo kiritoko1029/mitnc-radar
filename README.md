@@ -37,9 +37,9 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 17:51 UTC** · 当前已核验采用仓库：**2823** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 18:09 UTC** · 当前已核验采用仓库：**2826** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-31 17:08 UTC → 2026-12-31 17:51 UTC）
+### 最近一轮变更（2026-12-31 17:51 UTC → 2026-12-31 18:09 UTC）
 
 - **新增采用：** +3 个
 - **撤换 / 移除：** -0 个
@@ -47,9 +47,9 @@ This site is a measurement project, not legal advice. Official license repositor
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Mxy-qm/dsh-super-agynt`](https://github.com/Mxy-qm/dsh-super-agynt)（★ 0）
-- [`3401305848yq-pixel/horizon-tree`](https://github.com/3401305848yq-pixel/horizon-tree)（★ 0）
-- [`COOLSTORM36/disk-pilot`](https://github.com/COOLSTORM36/disk-pilot)（★ 0）
+- [`Hoshivela/visio-diagrams`](https://github.com/Hoshivela/visio-diagrams)（★ 1）
+- [`hmarquardt/agent-procs`](https://github.com/hmarquardt/agent-procs)（★ 0）
+- [`simpsonx/h3-engine`](https://github.com/simpsonx/h3-engine)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -59,6 +59,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-31 18:09 UTC | 整点自动 | +3 | -0 | +3 | 2826 |
 | 2026-12-31 17:51 UTC | 整点自动 | +3 | -0 | +3 | 2823 |
 | 2026-12-31 17:08 UTC | 整点自动 | +5 | -0 | +5 | 2820 |
 | 2026-12-31 16:08 UTC | 整点自动 | +9 | -0 | +9 | 2815 |
@@ -68,7 +69,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-31 12:08 UTC | 整点自动 | +5 | -1 | +4 | 2790 |
 | 2026-12-31 11:08 UTC | 整点自动 | +7 | -0 | +7 | 2786 |
 | 2026-12-31 10:08 UTC | 整点自动 | +3 | -0 | +3 | 2779 |
-| 2026-12-31 09:18 UTC | 整点自动 | +0 | -0 | +0 | 2776 |
 <!-- MITNC-CHANGES:END -->
 
 ---
