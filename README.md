@@ -37,20 +37,23 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 05:08 UTC** · 当前已核验采用仓库：**2743** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 06:09 UTC** · 当前已核验采用仓库：**2750** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-31 04:08 UTC → 2026-12-31 05:08 UTC）
+### 最近一轮变更（2026-12-31 05:08 UTC → 2026-12-31 06:09 UTC）
 
-- **新增采用：** +4 个
+- **新增采用：** +7 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +4 个
+- **净变化：** +7 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`mounta1n-18/dsh-rich-content`](https://github.com/mounta1n-18/dsh-rich-content)（★ 1）
-- [`mounta1n-18/dsh-teaching-preset`](https://github.com/mounta1n-18/dsh-teaching-preset)（★ 1）
-- [`Enirlow/clipvault`](https://github.com/Enirlow/clipvault)（★ 0）
-- [`fruitdrop00-max/oops-simulator`](https://github.com/fruitdrop00-max/oops-simulator)（★ 0）
+- [`runyuan-wang/runyuan-wang`](https://github.com/runyuan-wang/runyuan-wang)（★ 1）
+- [`Banezzz/LocalScribe`](https://github.com/Banezzz/LocalScribe)（★ 0）
+- [`zhao2596989641/BilibiliPC_hmos`](https://github.com/zhao2596989641/BilibiliPC_hmos)（★ 0）
+- [`latteye/Helena`](https://github.com/latteye/Helena)（★ 0）
+- [`zoiyrxif/tcad-mesh-auditor`](https://github.com/zoiyrxif/tcad-mesh-auditor)（★ 0）
+- [`zoiyrxif/tcad-flow2d`](https://github.com/zoiyrxif/tcad-flow2d)（★ 0）
+- [`kerlico/nitrogen`](https://github.com/kerlico/nitrogen)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -60,6 +63,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-31 06:09 UTC | 整点自动 | +7 | -0 | +7 | 2750 |
 | 2026-12-31 05:08 UTC | 整点自动 | +4 | -0 | +4 | 2743 |
 | 2026-12-31 04:08 UTC | 整点自动 | +17 | -0 | +17 | 2739 |
 | 2026-12-31 03:08 UTC | 整点自动 | +31 | -0 | +31 | 2722 |
@@ -69,7 +73,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-31 00:08 UTC | 整点自动 | +0 | -1 | -1 | 2686 |
 | 2026-12-30 23:08 UTC | 整点自动 | +2 | -0 | +2 | 2687 |
 | 2026-12-30 22:08 UTC | 整点自动 | +2 | -0 | +2 | 2685 |
-| 2026-12-30 21:08 UTC | 整点自动 | +0 | -0 | +0 | 2683 |
 <!-- MITNC-CHANGES:END -->
 
 ---
