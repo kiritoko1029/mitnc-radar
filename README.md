@@ -37,27 +37,27 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-30 23:08 UTC** · 当前已核验采用仓库：**2687** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 00:08 UTC** · 当前已核验采用仓库：**2686** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-30 22:08 UTC → 2026-12-30 23:08 UTC）
+### 最近一轮变更（2026-12-30 23:08 UTC → 2026-12-31 00:08 UTC）
 
-- **新增采用：** +2 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +2 个
+- **新增采用：** +0 个
+- **撤换 / 移除：** -1 个
+- **净变化：** -1 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`guohub8080/music12`](https://github.com/guohub8080/music12)（★ 6）
-- [`flyingludens/planar-aviation`](https://github.com/flyingludens/planar-aviation)（★ 0）
+本轮无新确认的采用仓库。
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`aozaki-kuro/commission-index`](https://github.com/aozaki-kuro/commission-index)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-31 00:08 UTC | 整点自动 | +0 | -1 | -1 | 2686 |
 | 2026-12-30 23:08 UTC | 整点自动 | +2 | -0 | +2 | 2687 |
 | 2026-12-30 22:08 UTC | 整点自动 | +2 | -0 | +2 | 2685 |
 | 2026-12-30 21:08 UTC | 整点自动 | +0 | -0 | +0 | 2683 |
@@ -67,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-30 18:08 UTC | 整点自动 | +6 | -0 | +6 | 2670 |
 | 2026-12-30 17:08 UTC | 整点自动 | +10 | -1 | +9 | 2664 |
 | 2026-12-30 16:08 UTC | 整点自动 | +3 | -0 | +3 | 2655 |
-| 2026-12-30 15:09 UTC | 整点自动 | +6 | -0 | +6 | 2652 |
 <!-- MITNC-CHANGES:END -->
 
 ---
