@@ -37,33 +37,35 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 15:08 UTC** · 当前已核验采用仓库：**2806** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 16:08 UTC** · 当前已核验采用仓库：**2815** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-31 14:09 UTC → 2026-12-31 15:08 UTC）
+### 最近一轮变更（2026-12-31 15:08 UTC → 2026-12-31 16:08 UTC）
 
-- **新增采用：** +7 个
-- **撤换 / 移除：** -2 个
-- **净变化：** +5 个
+- **新增采用：** +9 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +9 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`DOIT-Ben/pocketAI`](https://github.com/DOIT-Ben/pocketAI)（★ 7）
-- [`SELER33/soundlock-rsN`](https://github.com/SELER33/soundlock-rsN)（★ 1）
-- [`Ronnie-Young/CircuitStash-Server`](https://github.com/Ronnie-Young/CircuitStash-Server)（★ 0）
-- [`Roin626/work-monitor`](https://github.com/Roin626/work-monitor)（★ 0）
-- [`Gemini-water14235/dsh-fine-grained-delegation`](https://github.com/Gemini-water14235/dsh-fine-grained-delegation)（★ 0）
-- [`liuwenjie74/dsh-mcp-lazy`](https://github.com/liuwenjie74/dsh-mcp-lazy)（★ 0）
-- [`Gemini-water14235/dsh-image-detail`](https://github.com/Gemini-water14235/dsh-image-detail)（★ 0）
+- [`Aitherium/awskills`](https://github.com/Aitherium/awskills)（★ 3）
+- [`KRDIVYANSH121/simulator`](https://github.com/KRDIVYANSH121/simulator)（★ 1）
+- [`davidghatley/llg-lab`](https://github.com/davidghatley/llg-lab)（★ 0）
+- [`DKsoup/thinkboard`](https://github.com/DKsoup/thinkboard)（★ 0）
+- [`awkwardusername/colorful-led`](https://github.com/awkwardusername/colorful-led)（★ 0）
+- [`kasuganosora/ime`](https://github.com/kasuganosora/ime)（★ 0）
+- [`davidren0513/Ink-Diary`](https://github.com/davidren0513/Ink-Diary)（★ 0）
+- [`cdstelly/gcc-industrial-twin`](https://github.com/cdstelly/gcc-industrial-twin)（★ 0）
+- [`seeyouwzy-sketch/Jarvis`](https://github.com/seeyouwzy-sketch/Jarvis)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`qikairo7/dsh-reach`](https://github.com/qikairo7/dsh-reach)（★ 1） — 原文件 `LICENSE`
-- [`MikuMaster-c/BrilliantFish`](https://github.com/MikuMaster-c/BrilliantFish)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-31 16:08 UTC | 整点自动 | +9 | -0 | +9 | 2815 |
 | 2026-12-31 15:08 UTC | 整点自动 | +7 | -2 | +5 | 2806 |
 | 2026-12-31 14:09 UTC | 整点自动 | +8 | -0 | +8 | 2801 |
 | 2026-12-31 13:08 UTC | 整点自动 | +5 | -2 | +3 | 2793 |
@@ -73,7 +75,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-31 09:18 UTC | 整点自动 | +0 | -0 | +0 | 2776 |
 | 2026-12-31 09:08 UTC | 整点自动 | +17 | -1 | +16 | 2776 |
 | 2026-12-31 08:08 UTC | 整点自动 | +4 | -0 | +4 | 2760 |
-| 2026-12-31 07:08 UTC | 整点自动 | +6 | -0 | +6 | 2756 |
 <!-- MITNC-CHANGES:END -->
 
 ---
