@@ -37,17 +37,19 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 09:18 UTC** · 当前已核验采用仓库：**2776** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 10:08 UTC** · 当前已核验采用仓库：**2779** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-31 09:08 UTC → 2026-12-31 09:18 UTC）
+### 最近一轮变更（2026-12-31 09:18 UTC → 2026-12-31 10:08 UTC）
 
-- **新增采用：** +0 个
+- **新增采用：** +3 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +0 个
+- **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`Srivardhan0615/vajra`](https://github.com/Srivardhan0615/vajra)（★ 1）
+- [`Asunfly/infinity-personal`](https://github.com/Asunfly/infinity-personal)（★ 0）
+- [`grey8631/MarkPad`](https://github.com/grey8631/MarkPad)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -57,6 +59,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-31 10:08 UTC | 整点自动 | +3 | -0 | +3 | 2779 |
 | 2026-12-31 09:18 UTC | 整点自动 | +0 | -0 | +0 | 2776 |
 | 2026-12-31 09:08 UTC | 整点自动 | +17 | -1 | +16 | 2776 |
 | 2026-12-31 08:08 UTC | 整点自动 | +4 | -0 | +4 | 2760 |
@@ -66,7 +69,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-31 04:08 UTC | 整点自动 | +17 | -0 | +17 | 2739 |
 | 2026-12-31 03:08 UTC | 整点自动 | +31 | -0 | +31 | 2722 |
 | 2026-12-31 02:08 UTC | 整点自动 | +2 | -0 | +2 | 2691 |
-| 2026-12-31 01:40 UTC | 整点自动 | +2 | -0 | +2 | 2689 |
 <!-- MITNC-CHANGES:END -->
 
 ---
