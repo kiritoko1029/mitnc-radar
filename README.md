@@ -37,30 +37,32 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 12:08 UTC** · 当前已核验采用仓库：**2790** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 13:08 UTC** · 当前已核验采用仓库：**2793** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-31 11:08 UTC → 2026-12-31 12:08 UTC）
+### 最近一轮变更（2026-12-31 12:08 UTC → 2026-12-31 13:08 UTC）
 
 - **新增采用：** +5 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +4 个
+- **撤换 / 移除：** -2 个
+- **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`tonton-Ni/tpu-spot-autopilot`](https://github.com/tonton-Ni/tpu-spot-autopilot)（★ 1）
-- [`981773252/tesla-usb-root`](https://github.com/981773252/tesla-usb-root)（★ 0）
-- [`sepiablue-ai/claude-spyware-check-prompt`](https://github.com/sepiablue-ai/claude-spyware-check-prompt)（★ 0）
-- [`aaaaaacd7-dev/youtube-livechat-ja-zh`](https://github.com/aaaaaacd7-dev/youtube-livechat-ja-zh)（★ 0）
-- [`torpedo-leaf/paper-ink-slides`](https://github.com/torpedo-leaf/paper-ink-slides)（★ 0）
+- [`maxwoj/wedderburn-gemm`](https://github.com/maxwoj/wedderburn-gemm)（★ 0）
+- [`wbzhangyuan/quotanest`](https://github.com/wbzhangyuan/quotanest)（★ 0）
+- [`Onemanmountain/satellite-pass-predictor`](https://github.com/Onemanmountain/satellite-pass-predictor)（★ 0）
+- [`zerotiming/2027-gift`](https://github.com/zerotiming/2027-gift)（★ 0）
+- [`Rayista/SuboBusAnnouncement`](https://github.com/Rayista/SuboBusAnnouncement)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`zay002/ABoard`](https://github.com/zay002/ABoard)（★ 0） — 原文件 `LICENSE`
+- [`empire-of-eeveelution/eeveetrasfur-origin`](https://github.com/empire-of-eeveelution/eeveetrasfur-origin)（★ 0） — 原文件 `LICENSE`
+- [`SimWecan/ProjectShow`](https://github.com/SimWecan/ProjectShow)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-31 13:08 UTC | 整点自动 | +5 | -2 | +3 | 2793 |
 | 2026-12-31 12:08 UTC | 整点自动 | +5 | -1 | +4 | 2790 |
 | 2026-12-31 11:08 UTC | 整点自动 | +7 | -0 | +7 | 2786 |
 | 2026-12-31 10:08 UTC | 整点自动 | +3 | -0 | +3 | 2779 |
@@ -70,7 +72,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-31 07:08 UTC | 整点自动 | +6 | -0 | +6 | 2756 |
 | 2026-12-31 06:09 UTC | 整点自动 | +7 | -0 | +7 | 2750 |
 | 2026-12-31 05:08 UTC | 整点自动 | +4 | -0 | +4 | 2743 |
-| 2026-12-31 04:08 UTC | 整点自动 | +17 | -0 | +17 | 2739 |
 <!-- MITNC-CHANGES:END -->
 
 ---
