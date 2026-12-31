@@ -37,23 +37,22 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 06:09 UTC** · 当前已核验采用仓库：**2750** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 07:08 UTC** · 当前已核验采用仓库：**2756** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-31 05:08 UTC → 2026-12-31 06:09 UTC）
+### 最近一轮变更（2026-12-31 06:09 UTC → 2026-12-31 07:08 UTC）
 
-- **新增采用：** +7 个
+- **新增采用：** +6 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +7 个
+- **净变化：** +6 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`runyuan-wang/runyuan-wang`](https://github.com/runyuan-wang/runyuan-wang)（★ 1）
-- [`Banezzz/LocalScribe`](https://github.com/Banezzz/LocalScribe)（★ 0）
-- [`zhao2596989641/BilibiliPC_hmos`](https://github.com/zhao2596989641/BilibiliPC_hmos)（★ 0）
-- [`latteye/Helena`](https://github.com/latteye/Helena)（★ 0）
-- [`zoiyrxif/tcad-mesh-auditor`](https://github.com/zoiyrxif/tcad-mesh-auditor)（★ 0）
-- [`zoiyrxif/tcad-flow2d`](https://github.com/zoiyrxif/tcad-flow2d)（★ 0）
-- [`kerlico/nitrogen`](https://github.com/kerlico/nitrogen)（★ 0）
+- [`KonuriMaki2004/WinPilot`](https://github.com/KonuriMaki2004/WinPilot)（★ 0）
+- [`Chenshengm/codex-handoff`](https://github.com/Chenshengm/codex-handoff)（★ 0）
+- [`HaiMing0314/oas-web`](https://github.com/HaiMing0314/oas-web)（★ 0）
+- [`rayn1314/agent-mail-switcher`](https://github.com/rayn1314/agent-mail-switcher)（★ 0）
+- [`handy-h/Labtrace`](https://github.com/handy-h/Labtrace)（★ 0）
+- [`PumpkinTTL/glmQuotaDashboard`](https://github.com/PumpkinTTL/glmQuotaDashboard)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -63,6 +62,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-31 07:08 UTC | 整点自动 | +6 | -0 | +6 | 2756 |
 | 2026-12-31 06:09 UTC | 整点自动 | +7 | -0 | +7 | 2750 |
 | 2026-12-31 05:08 UTC | 整点自动 | +4 | -0 | +4 | 2743 |
 | 2026-12-31 04:08 UTC | 整点自动 | +17 | -0 | +17 | 2739 |
@@ -72,7 +72,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-31 01:08 UTC | 整点自动 | +1 | -0 | +1 | 2687 |
 | 2026-12-31 00:08 UTC | 整点自动 | +0 | -1 | -1 | 2686 |
 | 2026-12-30 23:08 UTC | 整点自动 | +2 | -0 | +2 | 2687 |
-| 2026-12-30 22:08 UTC | 整点自动 | +2 | -0 | +2 | 2685 |
 <!-- MITNC-CHANGES:END -->
 
 ---
