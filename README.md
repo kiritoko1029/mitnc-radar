@@ -37,19 +37,21 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 18:09 UTC** · 当前已核验采用仓库：**2826** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 19:09 UTC** · 当前已核验采用仓库：**2831** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-31 17:51 UTC → 2026-12-31 18:09 UTC）
+### 最近一轮变更（2026-12-31 18:09 UTC → 2026-12-31 19:09 UTC）
 
-- **新增采用：** +3 个
+- **新增采用：** +5 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +3 个
+- **净变化：** +5 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Hoshivela/visio-diagrams`](https://github.com/Hoshivela/visio-diagrams)（★ 1）
-- [`hmarquardt/agent-procs`](https://github.com/hmarquardt/agent-procs)（★ 0）
-- [`simpsonx/h3-engine`](https://github.com/simpsonx/h3-engine)（★ 0）
+- [`bitz010/OpenCamSilicon`](https://github.com/bitz010/OpenCamSilicon)（★ 15）
+- [`MDaV05/POMO`](https://github.com/MDaV05/POMO)（★ 1）
+- [`Nimble-M/chip-timing-editor`](https://github.com/Nimble-M/chip-timing-editor)（★ 0）
+- [`andrew-zyf/az-image-hosting-service`](https://github.com/andrew-zyf/az-image-hosting-service)（★ 0）
+- [`andrew-zyf/andrew-zyf.github.io`](https://github.com/andrew-zyf/andrew-zyf.github.io)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -59,6 +61,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-31 19:09 UTC | 整点自动 | +5 | -0 | +5 | 2831 |
 | 2026-12-31 18:09 UTC | 整点自动 | +3 | -0 | +3 | 2826 |
 | 2026-12-31 17:51 UTC | 整点自动 | +3 | -0 | +3 | 2823 |
 | 2026-12-31 17:08 UTC | 整点自动 | +5 | -0 | +5 | 2820 |
@@ -68,7 +71,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-31 13:08 UTC | 整点自动 | +5 | -2 | +3 | 2793 |
 | 2026-12-31 12:08 UTC | 整点自动 | +5 | -1 | +4 | 2790 |
 | 2026-12-31 11:08 UTC | 整点自动 | +7 | -0 | +7 | 2786 |
-| 2026-12-31 10:08 UTC | 整点自动 | +3 | -0 | +3 | 2779 |
 <!-- MITNC-CHANGES:END -->
 
 ---
