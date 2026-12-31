@@ -37,25 +37,21 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 16:08 UTC** · 当前已核验采用仓库：**2815** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 17:08 UTC** · 当前已核验采用仓库：**2820** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-31 15:08 UTC → 2026-12-31 16:08 UTC）
+### 最近一轮变更（2026-12-31 16:08 UTC → 2026-12-31 17:08 UTC）
 
-- **新增采用：** +9 个
+- **新增采用：** +5 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +9 个
+- **净变化：** +5 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Aitherium/awskills`](https://github.com/Aitherium/awskills)（★ 3）
-- [`KRDIVYANSH121/simulator`](https://github.com/KRDIVYANSH121/simulator)（★ 1）
-- [`davidghatley/llg-lab`](https://github.com/davidghatley/llg-lab)（★ 0）
-- [`DKsoup/thinkboard`](https://github.com/DKsoup/thinkboard)（★ 0）
-- [`awkwardusername/colorful-led`](https://github.com/awkwardusername/colorful-led)（★ 0）
-- [`kasuganosora/ime`](https://github.com/kasuganosora/ime)（★ 0）
-- [`davidren0513/Ink-Diary`](https://github.com/davidren0513/Ink-Diary)（★ 0）
-- [`cdstelly/gcc-industrial-twin`](https://github.com/cdstelly/gcc-industrial-twin)（★ 0）
-- [`seeyouwzy-sketch/Jarvis`](https://github.com/seeyouwzy-sketch/Jarvis)（★ 0）
+- [`bradleat/sandbagger`](https://github.com/bradleat/sandbagger)（★ 3）
+- [`alexivy/youzhiyouxing-mcp`](https://github.com/alexivy/youzhiyouxing-mcp)（★ 0）
+- [`fly-to-tomorrow/quma-vision`](https://github.com/fly-to-tomorrow/quma-vision)（★ 0）
+- [`andreasviner/moe-expert-orthogonality`](https://github.com/andreasviner/moe-expert-orthogonality)（★ 0）
+- [`alexivy/wecom-agent`](https://github.com/alexivy/wecom-agent)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -65,6 +61,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-31 17:08 UTC | 整点自动 | +5 | -0 | +5 | 2820 |
 | 2026-12-31 16:08 UTC | 整点自动 | +9 | -0 | +9 | 2815 |
 | 2026-12-31 15:08 UTC | 整点自动 | +7 | -2 | +5 | 2806 |
 | 2026-12-31 14:09 UTC | 整点自动 | +8 | -0 | +8 | 2801 |
@@ -74,7 +71,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-31 10:08 UTC | 整点自动 | +3 | -0 | +3 | 2779 |
 | 2026-12-31 09:18 UTC | 整点自动 | +0 | -0 | +0 | 2776 |
 | 2026-12-31 09:08 UTC | 整点自动 | +17 | -1 | +16 | 2776 |
-| 2026-12-31 08:08 UTC | 整点自动 | +4 | -0 | +4 | 2760 |
 <!-- MITNC-CHANGES:END -->
 
 ---
