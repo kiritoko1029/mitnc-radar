@@ -37,19 +37,23 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 10:08 UTC** · 当前已核验采用仓库：**2779** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2026-12-31 11:08 UTC** · 当前已核验采用仓库：**2786** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-31 09:18 UTC → 2026-12-31 10:08 UTC）
+### 最近一轮变更（2026-12-31 10:08 UTC → 2026-12-31 11:08 UTC）
 
-- **新增采用：** +3 个
+- **新增采用：** +7 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +3 个
+- **净变化：** +7 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Srivardhan0615/vajra`](https://github.com/Srivardhan0615/vajra)（★ 1）
-- [`Asunfly/infinity-personal`](https://github.com/Asunfly/infinity-personal)（★ 0）
-- [`grey8631/MarkPad`](https://github.com/grey8631/MarkPad)（★ 0）
+- [`JohnNuwan/Octopus`](https://github.com/JohnNuwan/Octopus)（★ 2）
+- [`JohnNuwan/Biblio_IA`](https://github.com/JohnNuwan/Biblio_IA)（★ 1）
+- [`JohnNuwan/tiktok_auto`](https://github.com/JohnNuwan/tiktok_auto)（★ 0）
+- [`JohnNuwan/Muzero_Pro_Trader`](https://github.com/JohnNuwan/Muzero_Pro_Trader)（★ 0）
+- [`SlientLake/you-are-the-next`](https://github.com/SlientLake/you-are-the-next)（★ 0）
+- [`opcooc/EchoSub`](https://github.com/opcooc/EchoSub)（★ 0）
+- [`JeSaisPaz/omp-gtts`](https://github.com/JeSaisPaz/omp-gtts)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -59,6 +63,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2026-12-31 11:08 UTC | 整点自动 | +7 | -0 | +7 | 2786 |
 | 2026-12-31 10:08 UTC | 整点自动 | +3 | -0 | +3 | 2779 |
 | 2026-12-31 09:18 UTC | 整点自动 | +0 | -0 | +0 | 2776 |
 | 2026-12-31 09:08 UTC | 整点自动 | +17 | -1 | +16 | 2776 |
@@ -68,7 +73,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-31 05:08 UTC | 整点自动 | +4 | -0 | +4 | 2743 |
 | 2026-12-31 04:08 UTC | 整点自动 | +17 | -0 | +17 | 2739 |
 | 2026-12-31 03:08 UTC | 整点自动 | +31 | -0 | +31 | 2722 |
-| 2026-12-31 02:08 UTC | 整点自动 | +2 | -0 | +2 | 2691 |
 <!-- MITNC-CHANGES:END -->
 
 ---
