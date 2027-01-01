@@ -37,31 +37,28 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 19:08 UTC** · 当前已核验采用仓库：**2915** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 20:08 UTC** · 当前已核验采用仓库：**2914** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-01 18:09 UTC → 2027-01-01 19:08 UTC）
+### 最近一轮变更（2027-01-01 19:08 UTC → 2027-01-01 20:08 UTC）
 
-- **新增采用：** +6 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +6 个
+- **新增采用：** +1 个
+- **撤换 / 移除：** -2 个
+- **净变化：** -1 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`ZackO2o/Hy4.1-Flash-4x2080Ti-PK-4x7900XTX`](https://github.com/ZackO2o/Hy4.1-Flash-4x2080Ti-PK-4x7900XTX)（★ 56）
-- [`notplaime/smarttally`](https://github.com/notplaime/smarttally)（★ 1）
-- [`johnneycao/bambu-p3c-3mf`](https://github.com/johnneycao/bambu-p3c-3mf)（★ 0）
-- [`henry16574/MorionStreaming`](https://github.com/henry16574/MorionStreaming)（★ 0）
-- [`henry16574/MorionGraphicsCV`](https://github.com/henry16574/MorionGraphicsCV)（★ 0）
-- [`deven367/marginalia`](https://github.com/deven367/marginalia)（★ 0）
+- [`AuroraEvelynAria/ComfyUI-Workflow-Builder`](https://github.com/AuroraEvelynAria/ComfyUI-Workflow-Builder)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`showkw/rs-explorer`](https://github.com/showkw/rs-explorer)（★ 1） — 原文件 `LICENSE`
+- [`linmiror/dsh-agent-meeting`](https://github.com/linmiror/dsh-agent-meeting)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-01 20:08 UTC | 整点自动 | +1 | -2 | -1 | 2914 |
 | 2027-01-01 19:08 UTC | 整点自动 | +6 | -0 | +6 | 2915 |
 | 2027-01-01 18:09 UTC | 整点自动 | +4 | -0 | +4 | 2909 |
 | 2027-01-01 17:08 UTC | 整点自动 | +4 | -2 | +2 | 2905 |
@@ -71,7 +68,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-01 14:08 UTC | 整点自动 | +9 | -1 | +8 | 2897 |
 | 2027-01-01 13:08 UTC | 整点自动 | +5 | -3 | +2 | 2889 |
 | 2027-01-01 12:09 UTC | 整点自动 | +5 | -0 | +5 | 2887 |
-| 2027-01-01 11:08 UTC | 整点自动 | +3 | -0 | +3 | 2882 |
 <!-- MITNC-CHANGES:END -->
 
 ---
