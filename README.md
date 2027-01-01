@@ -37,30 +37,33 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 12:09 UTC** · 当前已核验采用仓库：**2887** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 13:08 UTC** · 当前已核验采用仓库：**2889** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-01 11:08 UTC → 2027-01-01 12:09 UTC）
+### 最近一轮变更（2027-01-01 12:09 UTC → 2027-01-01 13:08 UTC）
 
 - **新增采用：** +5 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +5 个
+- **撤换 / 移除：** -3 个
+- **净变化：** +2 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`1720491553-web/codex-workbench`](https://github.com/1720491553-web/codex-workbench)（★ 0）
-- [`YeatsAL/DevEco-Remote-Bridge`](https://github.com/YeatsAL/DevEco-Remote-Bridge)（★ 0）
-- [`janetohearnmlw110-creator/etingshuo-word-pk-assist`](https://github.com/janetohearnmlw110-creator/etingshuo-word-pk-assist)（★ 0）
-- [`rebinelee/QSR-Bench`](https://github.com/rebinelee/QSR-Bench)（★ 0）
-- [`nowwcastle-sudo/naru`](https://github.com/nowwcastle-sudo/naru)（★ 0）
+- [`1720491553-web/codex-mobile`](https://github.com/1720491553-web/codex-mobile)（★ 2）
+- [`LoongPhoenix520/DeadSpace3-BotPersonalityToggle`](https://github.com/LoongPhoenix520/DeadSpace3-BotPersonalityToggle)（★ 0）
+- [`penguin-wwy/dsh-token-fit`](https://github.com/penguin-wwy/dsh-token-fit)（★ 0）
+- [`guileen/formal-math`](https://github.com/guileen/formal-math)（★ 0）
+- [`mol8649mol/math-iterative-fractal-viewer`](https://github.com/mol8649mol/math-iterative-fractal-viewer)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`playmananga-sys/DeskPetAgent`](https://github.com/playmananga-sys/DeskPetAgent)（★ 1） — 原文件 `LICENSE`
+- [`DeskPetAgent/DeskPetAgent`](https://github.com/DeskPetAgent/DeskPetAgent)（★ 0） — 原文件 `LICENSE`
+- [`Ronnie-Young/CircuitStash-Server`](https://github.com/Ronnie-Young/CircuitStash-Server)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-01 13:08 UTC | 整点自动 | +5 | -3 | +2 | 2889 |
 | 2027-01-01 12:09 UTC | 整点自动 | +5 | -0 | +5 | 2887 |
 | 2027-01-01 11:08 UTC | 整点自动 | +3 | -0 | +3 | 2882 |
 | 2027-01-01 10:08 UTC | 整点自动 | +4 | -0 | +4 | 2879 |
@@ -70,7 +73,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-01 06:38 UTC | 整点自动 | +4 | -0 | +4 | 2862 |
 | 2027-01-01 06:08 UTC | 整点自动 | +4 | -0 | +4 | 2858 |
 | 2027-01-01 05:08 UTC | 整点自动 | +14 | -0 | +14 | 2854 |
-| 2027-01-01 04:09 UTC | 整点自动 | +3 | -0 | +3 | 2840 |
 <!-- MITNC-CHANGES:END -->
 
 ---
