@@ -37,26 +37,30 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 21:08 UTC** · 当前已核验采用仓库：**2914** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 22:09 UTC** · 当前已核验采用仓库：**2917** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-01 20:08 UTC → 2027-01-01 21:08 UTC）
+### 最近一轮变更（2027-01-01 21:08 UTC → 2027-01-01 22:09 UTC）
 
-- **新增采用：** +0 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +0 个
+- **新增采用：** +4 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`ListeningPost/lpgz`](https://github.com/ListeningPost/lpgz)（★ 1）
+- [`creeperfox987/germanium`](https://github.com/creeperfox987/germanium)（★ 0）
+- [`HotspringDev/VaultProbe`](https://github.com/HotspringDev/VaultProbe)（★ 0）
+- [`dyx3364738934-dev/teamforge`](https://github.com/dyx3364738934-dev/teamforge)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`simault/releases`](https://github.com/simault/releases)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-01 22:09 UTC | 整点自动 | +4 | -1 | +3 | 2917 |
 | 2027-01-01 21:08 UTC | 整点自动 | +0 | -0 | +0 | 2914 |
 | 2027-01-01 20:08 UTC | 整点自动 | +1 | -2 | -1 | 2914 |
 | 2027-01-01 19:08 UTC | 整点自动 | +6 | -0 | +6 | 2915 |
@@ -66,7 +70,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-01 15:46 UTC | 整点自动 | +3 | -0 | +3 | 2901 |
 | 2027-01-01 15:09 UTC | 整点自动 | +1 | -0 | +1 | 2898 |
 | 2027-01-01 14:08 UTC | 整点自动 | +9 | -1 | +8 | 2897 |
-| 2027-01-01 13:08 UTC | 整点自动 | +5 | -3 | +2 | 2889 |
 <!-- MITNC-CHANGES:END -->
 
 ---
