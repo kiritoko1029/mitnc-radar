@@ -37,17 +37,19 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 15:09 UTC** · 当前已核验采用仓库：**2898** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 15:46 UTC** · 当前已核验采用仓库：**2901** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-01 14:08 UTC → 2027-01-01 15:09 UTC）
+### 最近一轮变更（2027-01-01 15:09 UTC → 2027-01-01 15:46 UTC）
 
-- **新增采用：** +1 个
+- **新增采用：** +3 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +1 个
+- **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`hankdab/Piduono`](https://github.com/hankdab/Piduono)（★ 0）
+- [`pandasir/lektvo`](https://github.com/pandasir/lektvo)（★ 0）
+- [`nishimiyasyoukoqaq-hub/NAI-Viewfinder`](https://github.com/nishimiyasyoukoqaq-hub/NAI-Viewfinder)（★ 0）
+- [`aeligeti/token-budget`](https://github.com/aeligeti/token-budget)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -57,6 +59,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-01 15:46 UTC | 整点自动 | +3 | -0 | +3 | 2901 |
 | 2027-01-01 15:09 UTC | 整点自动 | +1 | -0 | +1 | 2898 |
 | 2027-01-01 14:08 UTC | 整点自动 | +9 | -1 | +8 | 2897 |
 | 2027-01-01 13:08 UTC | 整点自动 | +5 | -3 | +2 | 2889 |
@@ -66,7 +69,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-01 09:08 UTC | 整点自动 | +5 | -0 | +5 | 2875 |
 | 2027-01-01 08:09 UTC | 整点自动 | +3 | -0 | +3 | 2870 |
 | 2027-01-01 07:08 UTC | 整点自动 | +5 | -0 | +5 | 2867 |
-| 2027-01-01 06:38 UTC | 整点自动 | +4 | -0 | +4 | 2862 |
 <!-- MITNC-CHANGES:END -->
 
 ---
