@@ -37,34 +37,27 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 14:08 UTC** · 当前已核验采用仓库：**2897** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 15:09 UTC** · 当前已核验采用仓库：**2898** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-01 13:08 UTC → 2027-01-01 14:08 UTC）
+### 最近一轮变更（2027-01-01 14:08 UTC → 2027-01-01 15:09 UTC）
 
-- **新增采用：** +9 个
-- **撤换 / 移除：** -1 个
-- **净变化：** +8 个
+- **新增采用：** +1 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +1 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`X2Ming/MingStarSoft-Pro`](https://github.com/X2Ming/MingStarSoft-Pro)（★ 2）
-- [`libreUFI/libreUFI`](https://github.com/libreUFI/libreUFI)（★ 1）
-- [`Siyuan-chat/private-cellar`](https://github.com/Siyuan-chat/private-cellar)（★ 0）
-- [`fidstar/dsh-chemical-draw-skill`](https://github.com/fidstar/dsh-chemical-draw-skill)（★ 0）
-- [`hellomrbigshot/QHDSharp`](https://github.com/hellomrbigshot/QHDSharp)（★ 0）
-- [`CervinLiu/almost-real`](https://github.com/CervinLiu/almost-real)（★ 0）
-- [`CervinLiu/tihai-project`](https://github.com/CervinLiu/tihai-project)（★ 0）
-- [`CervinLiu/tianora-fria-portal`](https://github.com/CervinLiu/tianora-fria-portal)（★ 0）
-- [`CervinLiu/senta-ai`](https://github.com/CervinLiu/senta-ai)（★ 0）
+- [`hankdab/Piduono`](https://github.com/hankdab/Piduono)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`zerotiming/2027-gift`](https://github.com/zerotiming/2027-gift)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-01 15:09 UTC | 整点自动 | +1 | -0 | +1 | 2898 |
 | 2027-01-01 14:08 UTC | 整点自动 | +9 | -1 | +8 | 2897 |
 | 2027-01-01 13:08 UTC | 整点自动 | +5 | -3 | +2 | 2889 |
 | 2027-01-01 12:09 UTC | 整点自动 | +5 | -0 | +5 | 2887 |
@@ -74,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-01 08:09 UTC | 整点自动 | +3 | -0 | +3 | 2870 |
 | 2027-01-01 07:08 UTC | 整点自动 | +5 | -0 | +5 | 2867 |
 | 2027-01-01 06:38 UTC | 整点自动 | +4 | -0 | +4 | 2862 |
-| 2027-01-01 06:08 UTC | 整点自动 | +4 | -0 | +4 | 2858 |
 <!-- MITNC-CHANGES:END -->
 
 ---
