@@ -37,20 +37,21 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 06:38 UTC** · 当前已核验采用仓库：**2862** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 07:08 UTC** · 当前已核验采用仓库：**2867** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-01 06:08 UTC → 2027-01-01 06:38 UTC）
+### 最近一轮变更（2027-01-01 06:38 UTC → 2027-01-01 07:08 UTC）
 
-- **新增采用：** +4 个
+- **新增采用：** +5 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +4 个
+- **净变化：** +5 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`HW742944354/kirikiri-toolkit`](https://github.com/HW742944354/kirikiri-toolkit)（★ 1）
-- [`HW742944354/visual-novel-translation-patch-proofreading`](https://github.com/HW742944354/visual-novel-translation-patch-proofreading)（★ 1）
-- [`Windy-Sora/SillyTavern-CardInspector`](https://github.com/Windy-Sora/SillyTavern-CardInspector)（★ 1）
-- [`polaurs/xmediabar`](https://github.com/polaurs/xmediabar)（★ 0）
+- [`dengzhe-hou/Research-Writing-Prompts`](https://github.com/dengzhe-hou/Research-Writing-Prompts)（★ 45）
+- [`aseeber/Fijera`](https://github.com/aseeber/Fijera)（★ 1）
+- [`lishewen/Jtt1179.Issuer`](https://github.com/lishewen/Jtt1179.Issuer)（★ 0）
+- [`EasyGuo114514/claude-fm-relay`](https://github.com/EasyGuo114514/claude-fm-relay)（★ 0）
+- [`polaurs/XFrame`](https://github.com/polaurs/XFrame)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -60,6 +61,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-01 07:08 UTC | 整点自动 | +5 | -0 | +5 | 2867 |
 | 2027-01-01 06:38 UTC | 整点自动 | +4 | -0 | +4 | 2862 |
 | 2027-01-01 06:08 UTC | 整点自动 | +4 | -0 | +4 | 2858 |
 | 2027-01-01 05:08 UTC | 整点自动 | +14 | -0 | +14 | 2854 |
@@ -69,7 +71,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-01 01:08 UTC | 整点自动 | +5 | -1 | +4 | 2836 |
 | 2027-01-01 00:08 UTC | 整点自动 | +0 | -0 | +0 | 2832 |
 | 2026-12-31 23:28 UTC | 整点自动 | +0 | -0 | +0 | 2832 |
-| 2026-12-31 23:08 UTC | 整点自动 | +1 | -0 | +1 | 2832 |
 <!-- MITNC-CHANGES:END -->
 
 ---
