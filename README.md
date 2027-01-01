@@ -37,19 +37,21 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 08:09 UTC** · 当前已核验采用仓库：**2870** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 09:08 UTC** · 当前已核验采用仓库：**2875** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-01 07:08 UTC → 2027-01-01 08:09 UTC）
+### 最近一轮变更（2027-01-01 08:09 UTC → 2027-01-01 09:08 UTC）
 
-- **新增采用：** +3 个
+- **新增采用：** +5 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +3 个
+- **净变化：** +5 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`70SeptZero/daily-remind`](https://github.com/70SeptZero/daily-remind)（★ 1）
-- [`cdryzun/router-monitor`](https://github.com/cdryzun/router-monitor)（★ 0）
-- [`Shiveshrane/Inkling-2-RLTuning`](https://github.com/Shiveshrane/Inkling-2-RLTuning)（★ 0）
+- [`lvyc1234/udp_tcp_proxy`](https://github.com/lvyc1234/udp_tcp_proxy)（★ 0）
+- [`ahhhhhn0Q932/Study`](https://github.com/ahhhhhn0Q932/Study)（★ 0）
+- [`ahhhhhn0Q932/-WinterBreak_Skill_Demo`](https://github.com/ahhhhhn0Q932/-WinterBreak_Skill_Demo)（★ 0）
+- [`ahhhhhn0Q932/MinecraftModPile`](https://github.com/ahhhhhn0Q932/MinecraftModPile)（★ 0）
+- [`ahhhhhn0Q932/Project-Ladder`](https://github.com/ahhhhhn0Q932/Project-Ladder)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -59,6 +61,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-01 09:08 UTC | 整点自动 | +5 | -0 | +5 | 2875 |
 | 2027-01-01 08:09 UTC | 整点自动 | +3 | -0 | +3 | 2870 |
 | 2027-01-01 07:08 UTC | 整点自动 | +5 | -0 | +5 | 2867 |
 | 2027-01-01 06:38 UTC | 整点自动 | +4 | -0 | +4 | 2862 |
@@ -68,7 +71,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-01 03:09 UTC | 整点自动 | +0 | -1 | -1 | 2837 |
 | 2027-01-01 02:09 UTC | 整点自动 | +3 | -1 | +2 | 2838 |
 | 2027-01-01 01:08 UTC | 整点自动 | +5 | -1 | +4 | 2836 |
-| 2027-01-01 00:08 UTC | 整点自动 | +0 | -0 | +0 | 2832 |
 <!-- MITNC-CHANGES:END -->
 
 ---
