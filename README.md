@@ -37,26 +37,31 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 00:08 UTC** · 当前已核验采用仓库：**2832** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 01:08 UTC** · 当前已核验采用仓库：**2836** 个（含发起仓库）。
 
-### 最近一轮变更（2026-12-31 23:28 UTC → 2027-01-01 00:08 UTC）
+### 最近一轮变更（2027-01-01 00:08 UTC → 2027-01-01 01:08 UTC）
 
-- **新增采用：** +0 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +0 个
+- **新增采用：** +5 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +4 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`DESKTOP-PD809CE/risk-engine`](https://github.com/DESKTOP-PD809CE/risk-engine)（★ 1）
+- [`openclassic/wa2js`](https://github.com/openclassic/wa2js)（★ 1）
+- [`DESKTOP-PD809CE/SMV`](https://github.com/DESKTOP-PD809CE/SMV)（★ 0）
+- [`acxcdkgj/acxcdkgj.github.io`](https://github.com/acxcdkgj/acxcdkgj.github.io)（★ 0）
+- [`SC-Sunflower/Verdora`](https://github.com/SC-Sunflower/Verdora)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`duyl328/portico-ssh`](https://github.com/duyl328/portico-ssh)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-01 01:08 UTC | 整点自动 | +5 | -1 | +4 | 2836 |
 | 2027-01-01 00:08 UTC | 整点自动 | +0 | -0 | +0 | 2832 |
 | 2026-12-31 23:28 UTC | 整点自动 | +0 | -0 | +0 | 2832 |
 | 2026-12-31 23:08 UTC | 整点自动 | +1 | -0 | +1 | 2832 |
@@ -66,7 +71,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-31 19:09 UTC | 整点自动 | +5 | -0 | +5 | 2831 |
 | 2026-12-31 18:09 UTC | 整点自动 | +3 | -0 | +3 | 2826 |
 | 2026-12-31 17:51 UTC | 整点自动 | +3 | -0 | +3 | 2823 |
-| 2026-12-31 17:08 UTC | 整点自动 | +5 | -0 | +5 | 2820 |
 <!-- MITNC-CHANGES:END -->
 
 ---
