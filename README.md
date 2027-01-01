@@ -37,27 +37,31 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 16:08 UTC** · 当前已核验采用仓库：**2903** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 17:08 UTC** · 当前已核验采用仓库：**2905** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-01 15:46 UTC → 2027-01-01 16:08 UTC）
+### 最近一轮变更（2027-01-01 16:08 UTC → 2027-01-01 17:08 UTC）
 
-- **新增采用：** +2 个
-- **撤换 / 移除：** -0 个
+- **新增采用：** +4 个
+- **撤换 / 移除：** -2 个
 - **净变化：** +2 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`JosephusZhou/simple-web-cinema`](https://github.com/JosephusZhou/simple-web-cinema)（★ 0）
-- [`ch3n4y/govault`](https://github.com/ch3n4y/govault)（★ 0）
+- [`mura-aya/usbhub-sw`](https://github.com/mura-aya/usbhub-sw)（★ 0）
+- [`kvvipa0028/agenthub`](https://github.com/kvvipa0028/agenthub)（★ 0）
+- [`Xiaoxiaoxiaolongbao/DragSkin`](https://github.com/Xiaoxiaoxiaolongbao/DragSkin)（★ 0）
+- [`showkw/rs-explorer`](https://github.com/showkw/rs-explorer)（★ 0）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`X2Ming/StarSoft`](https://github.com/X2Ming/StarSoft)（★ 2） — 原文件 `LICENSE`
+- [`X2Ming/MingStarSoft-Pro`](https://github.com/X2Ming/MingStarSoft-Pro)（★ 2） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-01 17:08 UTC | 整点自动 | +4 | -2 | +2 | 2905 |
 | 2027-01-01 16:08 UTC | 整点自动 | +2 | -0 | +2 | 2903 |
 | 2027-01-01 15:46 UTC | 整点自动 | +3 | -0 | +3 | 2901 |
 | 2027-01-01 15:09 UTC | 整点自动 | +1 | -0 | +1 | 2898 |
@@ -67,7 +71,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-01 11:08 UTC | 整点自动 | +3 | -0 | +3 | 2882 |
 | 2027-01-01 10:08 UTC | 整点自动 | +4 | -0 | +4 | 2879 |
 | 2027-01-01 09:08 UTC | 整点自动 | +5 | -0 | +5 | 2875 |
-| 2027-01-01 08:09 UTC | 整点自动 | +3 | -0 | +3 | 2870 |
 <!-- MITNC-CHANGES:END -->
 
 ---
