@@ -37,26 +37,29 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 03:09 UTC** · 当前已核验采用仓库：**2837** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 04:09 UTC** · 当前已核验采用仓库：**2840** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-01 02:09 UTC → 2027-01-01 03:09 UTC）
+### 最近一轮变更（2027-01-01 03:09 UTC → 2027-01-01 04:09 UTC）
 
-- **新增采用：** +0 个
-- **撤换 / 移除：** -1 个
-- **净变化：** -1 个
+- **新增采用：** +3 个
+- **撤换 / 移除：** -0 个
+- **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`Nninghx/snow-toolbox`](https://github.com/Nninghx/snow-toolbox)（★ 1）
+- [`handy-h/RimeConfig`](https://github.com/handy-h/RimeConfig)（★ 0）
+- [`iaoexl/SerialX`](https://github.com/iaoexl/SerialX)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`ArkNill/llm-chronicle`](https://github.com/ArkNill/llm-chronicle)（★ 0） — 原文件 `LICENSE`
+本轮未观察到已核验仓库撤换许可证。
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-01 04:09 UTC | 整点自动 | +3 | -0 | +3 | 2840 |
 | 2027-01-01 03:09 UTC | 整点自动 | +0 | -1 | -1 | 2837 |
 | 2027-01-01 02:09 UTC | 整点自动 | +3 | -1 | +2 | 2838 |
 | 2027-01-01 01:08 UTC | 整点自动 | +5 | -1 | +4 | 2836 |
@@ -66,7 +69,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-31 22:08 UTC | 整点自动 | +0 | -0 | +0 | 2831 |
 | 2026-12-31 21:08 UTC | 整点自动 | +1 | -1 | +0 | 2831 |
 | 2026-12-31 20:08 UTC | 整点自动 | +2 | -2 | +0 | 2831 |
-| 2026-12-31 19:09 UTC | 整点自动 | +5 | -0 | +5 | 2831 |
 <!-- MITNC-CHANGES:END -->
 
 ---
