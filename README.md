@@ -37,9 +37,9 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 06:08 UTC** · 当前已核验采用仓库：**2858** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 06:38 UTC** · 当前已核验采用仓库：**2862** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-01 05:08 UTC → 2027-01-01 06:08 UTC）
+### 最近一轮变更（2027-01-01 06:08 UTC → 2027-01-01 06:38 UTC）
 
 - **新增采用：** +4 个
 - **撤换 / 移除：** -0 个
@@ -47,10 +47,10 @@ This site is a measurement project, not legal advice. Official license repositor
 
 #### 新增名单（最多展示前 25 个）
 
-- [`bokseapit/Mare-Universalis`](https://github.com/bokseapit/Mare-Universalis)（★ 0）
-- [`LinZong/vocaloid7-vprx`](https://github.com/LinZong/vocaloid7-vprx)（★ 0）
-- [`Apachely/ChengShu`](https://github.com/Apachely/ChengShu)（★ 0）
-- [`math-yiluo/Cuspidal-Compact-Induction-Lean`](https://github.com/math-yiluo/Cuspidal-Compact-Induction-Lean)（★ 0）
+- [`HW742944354/kirikiri-toolkit`](https://github.com/HW742944354/kirikiri-toolkit)（★ 1）
+- [`HW742944354/visual-novel-translation-patch-proofreading`](https://github.com/HW742944354/visual-novel-translation-patch-proofreading)（★ 1）
+- [`Windy-Sora/SillyTavern-CardInspector`](https://github.com/Windy-Sora/SillyTavern-CardInspector)（★ 1）
+- [`polaurs/xmediabar`](https://github.com/polaurs/xmediabar)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -60,6 +60,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-01 06:38 UTC | 整点自动 | +4 | -0 | +4 | 2862 |
 | 2027-01-01 06:08 UTC | 整点自动 | +4 | -0 | +4 | 2858 |
 | 2027-01-01 05:08 UTC | 整点自动 | +14 | -0 | +14 | 2854 |
 | 2027-01-01 04:09 UTC | 整点自动 | +3 | -0 | +3 | 2840 |
@@ -69,7 +70,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-01 00:08 UTC | 整点自动 | +0 | -0 | +0 | 2832 |
 | 2026-12-31 23:28 UTC | 整点自动 | +0 | -0 | +0 | 2832 |
 | 2026-12-31 23:08 UTC | 整点自动 | +1 | -0 | +1 | 2832 |
-| 2026-12-31 22:08 UTC | 整点自动 | +0 | -0 | +0 | 2831 |
 <!-- MITNC-CHANGES:END -->
 
 ---
