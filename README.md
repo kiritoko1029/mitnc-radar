@@ -37,20 +37,19 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 10:08 UTC** · 当前已核验采用仓库：**2879** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 11:08 UTC** · 当前已核验采用仓库：**2882** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-01 09:08 UTC → 2027-01-01 10:08 UTC）
+### 最近一轮变更（2027-01-01 10:08 UTC → 2027-01-01 11:08 UTC）
 
-- **新增采用：** +4 个
+- **新增采用：** +3 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +4 个
+- **净变化：** +3 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`zhanweipan/qianqing-desk`](https://github.com/zhanweipan/qianqing-desk)（★ 1）
-- [`BruceX007/LM-EA7-Hasselblad-X`](https://github.com/BruceX007/LM-EA7-Hasselblad-X)（★ 0）
-- [`12202106/Unknown`](https://github.com/12202106/Unknown)（★ 0）
-- [`Janana6767/yueliu-rd08`](https://github.com/Janana6767/yueliu-rd08)（★ 0）
+- [`Patisight/Kairoden-Markets`](https://github.com/Patisight/Kairoden-Markets)（★ 1）
+- [`itszphuang/GeoAssert`](https://github.com/itszphuang/GeoAssert)（★ 0）
+- [`RockW-ZzZ/tspi-rk3566-Multi-function-debug-server-tool`](https://github.com/RockW-ZzZ/tspi-rk3566-Multi-function-debug-server-tool)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -60,6 +59,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-01 11:08 UTC | 整点自动 | +3 | -0 | +3 | 2882 |
 | 2027-01-01 10:08 UTC | 整点自动 | +4 | -0 | +4 | 2879 |
 | 2027-01-01 09:08 UTC | 整点自动 | +5 | -0 | +5 | 2875 |
 | 2027-01-01 08:09 UTC | 整点自动 | +3 | -0 | +3 | 2870 |
@@ -69,7 +69,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-01 05:08 UTC | 整点自动 | +14 | -0 | +14 | 2854 |
 | 2027-01-01 04:09 UTC | 整点自动 | +3 | -0 | +3 | 2840 |
 | 2027-01-01 03:09 UTC | 整点自动 | +0 | -1 | -1 | 2837 |
-| 2027-01-01 02:09 UTC | 整点自动 | +3 | -1 | +2 | 2838 |
 <!-- MITNC-CHANGES:END -->
 
 ---
