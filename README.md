@@ -37,19 +37,30 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 04:09 UTC** · 当前已核验采用仓库：**2840** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-01 05:08 UTC** · 当前已核验采用仓库：**2854** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-01 03:09 UTC → 2027-01-01 04:09 UTC）
+### 最近一轮变更（2027-01-01 04:09 UTC → 2027-01-01 05:08 UTC）
 
-- **新增采用：** +3 个
+- **新增采用：** +14 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +3 个
+- **净变化：** +14 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Nninghx/snow-toolbox`](https://github.com/Nninghx/snow-toolbox)（★ 1）
-- [`handy-h/RimeConfig`](https://github.com/handy-h/RimeConfig)（★ 0）
-- [`iaoexl/SerialX`](https://github.com/iaoexl/SerialX)（★ 0）
+- [`Patisight/HFSS-Optimizer`](https://github.com/Patisight/HFSS-Optimizer)（★ 29）
+- [`PicassoStudio/warpdb`](https://github.com/PicassoStudio/warpdb)（★ 19）
+- [`H-ATK/Man-ui-application`](https://github.com/H-ATK/Man-ui-application)（★ 0）
+- [`H-ATK/Man-code-editor`](https://github.com/H-ATK/Man-code-editor)（★ 0）
+- [`H-ATK/Man-driver-embedded`](https://github.com/H-ATK/Man-driver-embedded)（★ 0）
+- [`H-ATK/Man-driver-iso`](https://github.com/H-ATK/Man-driver-iso)（★ 0）
+- [`H-ATK/Man-driver-common`](https://github.com/H-ATK/Man-driver-common)（★ 0）
+- [`H-ATK/Man-driver-core`](https://github.com/H-ATK/Man-driver-core)（★ 0）
+- [`H-ATK/Man-ui-embedded`](https://github.com/H-ATK/Man-ui-embedded)（★ 0）
+- [`H-ATK/Man-ui-pure-system`](https://github.com/H-ATK/Man-ui-pure-system)（★ 0）
+- [`PicassoStudio/pg_warp`](https://github.com/PicassoStudio/pg_warp)（★ 0）
+- [`loki-2027/loki-2027.github.io`](https://github.com/loki-2027/loki-2027.github.io)（★ 0）
+- [`guanyue91141/orca-python-runner`](https://github.com/guanyue91141/orca-python-runner)（★ 0）
+- [`Mersand/com.mersand.hyperclassic`](https://github.com/Mersand/com.mersand.hyperclassic)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -59,6 +70,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-01 05:08 UTC | 整点自动 | +14 | -0 | +14 | 2854 |
 | 2027-01-01 04:09 UTC | 整点自动 | +3 | -0 | +3 | 2840 |
 | 2027-01-01 03:09 UTC | 整点自动 | +0 | -1 | -1 | 2837 |
 | 2027-01-01 02:09 UTC | 整点自动 | +3 | -1 | +2 | 2838 |
@@ -68,7 +80,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2026-12-31 23:08 UTC | 整点自动 | +1 | -0 | +1 | 2832 |
 | 2026-12-31 22:08 UTC | 整点自动 | +0 | -0 | +0 | 2831 |
 | 2026-12-31 21:08 UTC | 整点自动 | +1 | -1 | +0 | 2831 |
-| 2026-12-31 20:08 UTC | 整点自动 | +2 | -2 | +0 | 2831 |
 <!-- MITNC-CHANGES:END -->
 
 ---
