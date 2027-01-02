@@ -37,19 +37,20 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 06:08 UTC** · 当前已核验采用仓库：**2941** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 07:08 UTC** · 当前已核验采用仓库：**2945** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-02 05:08 UTC → 2027-01-02 06:08 UTC）
+### 最近一轮变更（2027-01-02 06:08 UTC → 2027-01-02 07:08 UTC）
 
-- **新增采用：** +3 个
+- **新增采用：** +4 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +3 个
+- **净变化：** +4 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`ericzhaomac/G923Beat`](https://github.com/ericzhaomac/G923Beat)（★ 0）
-- [`freesiapro/App-Certificate-Blocker`](https://github.com/freesiapro/App-Certificate-Blocker)（★ 0）
-- [`nixoid/biodecompiler`](https://github.com/nixoid/biodecompiler)（★ 0）
+- [`ElijahX01/LeyLine-Simulator`](https://github.com/ElijahX01/LeyLine-Simulator)（★ 22）
+- [`SpongeBaby-124/antigravity-codex-hub`](https://github.com/SpongeBaby-124/antigravity-codex-hub)（★ 0）
+- [`ShiningRay/bosk`](https://github.com/ShiningRay/bosk)（★ 0）
+- [`soswmwwm/lumono`](https://github.com/soswmwwm/lumono)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -59,6 +60,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-02 07:08 UTC | 整点自动 | +4 | -0 | +4 | 2945 |
 | 2027-01-02 06:08 UTC | 整点自动 | +3 | -0 | +3 | 2941 |
 | 2027-01-02 05:08 UTC | 整点自动 | +4 | -0 | +4 | 2938 |
 | 2027-01-02 04:08 UTC | 整点自动 | +2 | -0 | +2 | 2934 |
@@ -68,7 +70,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-02 01:08 UTC | 整点自动 | +0 | -0 | +0 | 2921 |
 | 2027-01-02 00:08 UTC | 整点自动 | +2 | -0 | +2 | 2921 |
 | 2027-01-01 23:08 UTC | 整点自动 | +2 | -0 | +2 | 2919 |
-| 2027-01-01 22:09 UTC | 整点自动 | +4 | -1 | +3 | 2917 |
 <!-- MITNC-CHANGES:END -->
 
 ---
