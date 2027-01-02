@@ -37,22 +37,17 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 03:08 UTC** · 当前已核验采用仓库：**2932** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 03:21 UTC** · 当前已核验采用仓库：**2932** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-02 02:08 UTC → 2027-01-02 03:08 UTC）
+### 最近一轮变更（2027-01-02 03:08 UTC → 2027-01-02 03:21 UTC）
 
-- **新增采用：** +6 个
+- **新增采用：** +0 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +6 个
+- **净变化：** +0 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Franky100-pig/sign-midi`](https://github.com/Franky100-pig/sign-midi)（★ 1）
-- [`handy-h/ConfigMate_Rust`](https://github.com/handy-h/ConfigMate_Rust)（★ 0）
-- [`WBX0513/JianPuMaker`](https://github.com/WBX0513/JianPuMaker)（★ 0）
-- [`notkumu/Nook`](https://github.com/notkumu/Nook)（★ 0）
-- [`3322karry/ST-NovelReader-py`](https://github.com/3322karry/ST-NovelReader-py)（★ 0）
-- [`Qua-Drant/Tuneprint`](https://github.com/Qua-Drant/Tuneprint)（★ 0）
+本轮无新确认的采用仓库。
 
 #### 撤换 / 移除名单
 
@@ -62,6 +57,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-02 03:21 UTC | 整点自动 | +0 | -0 | +0 | 2932 |
 | 2027-01-02 03:08 UTC | 整点自动 | +6 | -0 | +6 | 2932 |
 | 2027-01-02 02:08 UTC | 整点自动 | +5 | -0 | +5 | 2926 |
 | 2027-01-02 01:08 UTC | 整点自动 | +0 | -0 | +0 | 2921 |
@@ -71,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-01 21:08 UTC | 整点自动 | +0 | -0 | +0 | 2914 |
 | 2027-01-01 20:08 UTC | 整点自动 | +1 | -2 | -1 | 2914 |
 | 2027-01-01 19:08 UTC | 整点自动 | +6 | -0 | +6 | 2915 |
-| 2027-01-01 18:09 UTC | 整点自动 | +4 | -0 | +4 | 2909 |
 <!-- MITNC-CHANGES:END -->
 
 ---
