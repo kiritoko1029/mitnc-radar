@@ -37,17 +37,21 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 01:08 UTC** · 当前已核验采用仓库：**2921** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 02:08 UTC** · 当前已核验采用仓库：**2926** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-02 00:08 UTC → 2027-01-02 01:08 UTC）
+### 最近一轮变更（2027-01-02 01:08 UTC → 2027-01-02 02:08 UTC）
 
-- **新增采用：** +0 个
+- **新增采用：** +5 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +0 个
+- **净变化：** +5 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`raulcorreia7/bof3-sdk`](https://github.com/raulcorreia7/bof3-sdk)（★ 0）
+- [`raulcorreia7/bof3-studio`](https://github.com/raulcorreia7/bof3-studio)（★ 0）
+- [`Aitherium/windowsgoodbye`](https://github.com/Aitherium/windowsgoodbye)（★ 0）
+- [`Aitherium/awact`](https://github.com/Aitherium/awact)（★ 0）
+- [`linmiror/dsh-team-flow`](https://github.com/linmiror/dsh-team-flow)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -57,6 +61,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-02 02:08 UTC | 整点自动 | +5 | -0 | +5 | 2926 |
 | 2027-01-02 01:08 UTC | 整点自动 | +0 | -0 | +0 | 2921 |
 | 2027-01-02 00:08 UTC | 整点自动 | +2 | -0 | +2 | 2921 |
 | 2027-01-01 23:08 UTC | 整点自动 | +2 | -0 | +2 | 2919 |
@@ -66,7 +71,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-01 19:08 UTC | 整点自动 | +6 | -0 | +6 | 2915 |
 | 2027-01-01 18:09 UTC | 整点自动 | +4 | -0 | +4 | 2909 |
 | 2027-01-01 17:08 UTC | 整点自动 | +4 | -2 | +2 | 2905 |
-| 2027-01-01 16:08 UTC | 整点自动 | +2 | -0 | +2 | 2903 |
 <!-- MITNC-CHANGES:END -->
 
 ---
