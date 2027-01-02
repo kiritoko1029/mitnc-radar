@@ -37,18 +37,17 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 00:08 UTC** · 当前已核验采用仓库：**2921** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 01:08 UTC** · 当前已核验采用仓库：**2921** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-01 23:08 UTC → 2027-01-02 00:08 UTC）
+### 最近一轮变更（2027-01-02 00:08 UTC → 2027-01-02 01:08 UTC）
 
-- **新增采用：** +2 个
+- **新增采用：** +0 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +2 个
+- **净变化：** +0 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`sadaharu-gintama/SecondBrain`](https://github.com/sadaharu-gintama/SecondBrain)（★ 0）
-- [`sadaharu-gintama/vesper-vault`](https://github.com/sadaharu-gintama/vesper-vault)（★ 0）
+本轮无新确认的采用仓库。
 
 #### 撤换 / 移除名单
 
@@ -58,6 +57,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-02 01:08 UTC | 整点自动 | +0 | -0 | +0 | 2921 |
 | 2027-01-02 00:08 UTC | 整点自动 | +2 | -0 | +2 | 2921 |
 | 2027-01-01 23:08 UTC | 整点自动 | +2 | -0 | +2 | 2919 |
 | 2027-01-01 22:09 UTC | 整点自动 | +4 | -1 | +3 | 2917 |
@@ -67,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-01 18:09 UTC | 整点自动 | +4 | -0 | +4 | 2909 |
 | 2027-01-01 17:08 UTC | 整点自动 | +4 | -2 | +2 | 2905 |
 | 2027-01-01 16:08 UTC | 整点自动 | +2 | -0 | +2 | 2903 |
-| 2027-01-01 15:46 UTC | 整点自动 | +3 | -0 | +3 | 2901 |
 <!-- MITNC-CHANGES:END -->
 
 ---
