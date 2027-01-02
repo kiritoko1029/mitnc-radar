@@ -37,29 +37,29 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 07:08 UTC** · 当前已核验采用仓库：**2945** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 08:08 UTC** · 当前已核验采用仓库：**2947** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-02 06:08 UTC → 2027-01-02 07:08 UTC）
+### 最近一轮变更（2027-01-02 07:08 UTC → 2027-01-02 08:08 UTC）
 
-- **新增采用：** +4 个
-- **撤换 / 移除：** -0 个
-- **净变化：** +4 个
+- **新增采用：** +3 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +2 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`ElijahX01/LeyLine-Simulator`](https://github.com/ElijahX01/LeyLine-Simulator)（★ 22）
-- [`SpongeBaby-124/antigravity-codex-hub`](https://github.com/SpongeBaby-124/antigravity-codex-hub)（★ 0）
-- [`ShiningRay/bosk`](https://github.com/ShiningRay/bosk)（★ 0）
-- [`soswmwwm/lumono`](https://github.com/soswmwwm/lumono)（★ 0）
+- [`localarena/polyart-benchmark`](https://github.com/localarena/polyart-benchmark)（★ 62）
+- [`ElijahX01/LeyLine-Loom`](https://github.com/ElijahX01/LeyLine-Loom)（★ 22）
+- [`MathNodes/ShuffleShutter`](https://github.com/MathNodes/ShuffleShutter)（★ 1）
 
 #### 撤换 / 移除名单
 
-本轮未观察到已核验仓库撤换许可证。
+- [`lshmax002/FlightLog`](https://github.com/lshmax002/FlightLog)（★ 2） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-02 08:08 UTC | 整点自动 | +3 | -1 | +2 | 2947 |
 | 2027-01-02 07:08 UTC | 整点自动 | +4 | -0 | +4 | 2945 |
 | 2027-01-02 06:08 UTC | 整点自动 | +3 | -0 | +3 | 2941 |
 | 2027-01-02 05:08 UTC | 整点自动 | +4 | -0 | +4 | 2938 |
@@ -69,7 +69,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-02 02:08 UTC | 整点自动 | +5 | -0 | +5 | 2926 |
 | 2027-01-02 01:08 UTC | 整点自动 | +0 | -0 | +0 | 2921 |
 | 2027-01-02 00:08 UTC | 整点自动 | +2 | -0 | +2 | 2921 |
-| 2027-01-01 23:08 UTC | 整点自动 | +2 | -0 | +2 | 2919 |
 <!-- MITNC-CHANGES:END -->
 
 ---
