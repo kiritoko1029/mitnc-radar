@@ -37,18 +37,17 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 19:08 UTC** · 当前已核验采用仓库：**2981** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 20:08 UTC** · 当前已核验采用仓库：**2982** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-02 18:15 UTC → 2027-01-02 19:08 UTC）
+### 最近一轮变更（2027-01-02 19:08 UTC → 2027-01-02 20:08 UTC）
 
-- **新增采用：** +2 个
+- **新增采用：** +1 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +2 个
+- **净变化：** +1 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`StarrYMSkY/ai-infra-intelligence`](https://github.com/StarrYMSkY/ai-infra-intelligence)（★ 0）
-- [`tiantangc/NeoMinesweeper`](https://github.com/tiantangc/NeoMinesweeper)（★ 0）
+- [`aexol/hynemo`](https://github.com/aexol/hynemo)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -58,6 +57,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-02 20:08 UTC | 整点自动 | +1 | -0 | +1 | 2982 |
 | 2027-01-02 19:08 UTC | 整点自动 | +2 | -0 | +2 | 2981 |
 | 2027-01-02 18:15 UTC | 整点自动 | +0 | -0 | +0 | 2979 |
 | 2027-01-02 18:08 UTC | 整点自动 | +5 | -1 | +4 | 2979 |
@@ -67,7 +67,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-02 13:08 UTC | 整点自动 | +2 | -1 | +1 | 2958 |
 | 2027-01-02 12:08 UTC | 整点自动 | +5 | -0 | +5 | 2957 |
 | 2027-01-02 11:21 UTC | 整点自动 | +0 | -0 | +0 | 2952 |
-| 2027-01-02 11:08 UTC | 整点自动 | +2 | -0 | +2 | 2952 |
 <!-- MITNC-CHANGES:END -->
 
 ---
