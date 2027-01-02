@@ -37,17 +37,18 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 03:21 UTC** · 当前已核验采用仓库：**2932** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 04:08 UTC** · 当前已核验采用仓库：**2934** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-02 03:08 UTC → 2027-01-02 03:21 UTC）
+### 最近一轮变更（2027-01-02 03:21 UTC → 2027-01-02 04:08 UTC）
 
-- **新增采用：** +0 个
+- **新增采用：** +2 个
 - **撤换 / 移除：** -0 个
-- **净变化：** +0 个
+- **净变化：** +2 个
 
 #### 新增名单（最多展示前 25 个）
 
-本轮无新确认的采用仓库。
+- [`molyin-ai/awesome-ai-prompts`](https://github.com/molyin-ai/awesome-ai-prompts)（★ 20）
+- [`niustark/ScreenMarker-WinShun`](https://github.com/niustark/ScreenMarker-WinShun)（★ 0）
 
 #### 撤换 / 移除名单
 
@@ -57,6 +58,7 @@ This site is a measurement project, not legal advice. Official license repositor
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-02 04:08 UTC | 整点自动 | +2 | -0 | +2 | 2934 |
 | 2027-01-02 03:21 UTC | 整点自动 | +0 | -0 | +0 | 2932 |
 | 2027-01-02 03:08 UTC | 整点自动 | +6 | -0 | +6 | 2932 |
 | 2027-01-02 02:08 UTC | 整点自动 | +5 | -0 | +5 | 2926 |
@@ -66,7 +68,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-01 22:09 UTC | 整点自动 | +4 | -1 | +3 | 2917 |
 | 2027-01-01 21:08 UTC | 整点自动 | +0 | -0 | +0 | 2914 |
 | 2027-01-01 20:08 UTC | 整点自动 | +1 | -2 | -1 | 2914 |
-| 2027-01-01 19:08 UTC | 整点自动 | +6 | -0 | +6 | 2915 |
 <!-- MITNC-CHANGES:END -->
 
 ---
