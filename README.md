@@ -37,26 +37,31 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 17:09 UTC** · 当前已核验采用仓库：**2975** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 18:08 UTC** · 当前已核验采用仓库：**2979** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-02 16:08 UTC → 2027-01-02 17:09 UTC）
+### 最近一轮变更（2027-01-02 17:09 UTC → 2027-01-02 18:08 UTC）
 
-- **新增采用：** +1 个
+- **新增采用：** +5 个
 - **撤换 / 移除：** -1 个
-- **净变化：** +0 个
+- **净变化：** +4 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`Will9529/mitos`](https://github.com/Will9529/mitos)（★ 0）
+- [`PicassoStudio/warpsci`](https://github.com/PicassoStudio/warpsci)（★ 2）
+- [`ReactionControl/CBMConsistency`](https://github.com/ReactionControl/CBMConsistency)（★ 0）
+- [`david1a21/palettify-pro`](https://github.com/david1a21/palettify-pro)（★ 0）
+- [`FishTi-4/qqmusic-linux-patch`](https://github.com/FishTi-4/qqmusic-linux-patch)（★ 0）
+- [`ChuGe1206/Pinicillin`](https://github.com/ChuGe1206/Pinicillin)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`wsdzwx2001/dotabyss-offline-player`](https://github.com/wsdzwx2001/dotabyss-offline-player)（★ 0） — 原文件 `LICENSE`
+- [`Will9529/mitos`](https://github.com/Will9529/mitos)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-02 18:08 UTC | 整点自动 | +5 | -1 | +4 | 2979 |
 | 2027-01-02 17:09 UTC | 整点自动 | +1 | -1 | +0 | 2975 |
 | 2027-01-02 16:08 UTC | 整点自动 | +10 | -1 | +9 | 2975 |
 | 2027-01-02 15:08 UTC | 整点自动 | +12 | -4 | +8 | 2966 |
@@ -66,7 +71,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-02 11:08 UTC | 整点自动 | +2 | -0 | +2 | 2952 |
 | 2027-01-02 10:09 UTC | 整点自动 | +2 | -4 | -2 | 2950 |
 | 2027-01-02 09:09 UTC | 整点自动 | +5 | -0 | +5 | 2952 |
-| 2027-01-02 08:08 UTC | 整点自动 | +3 | -1 | +2 | 2947 |
 <!-- MITNC-CHANGES:END -->
 
 ---
