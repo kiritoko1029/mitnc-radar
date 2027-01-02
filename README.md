@@ -37,40 +37,36 @@ This site is a measurement project, not legal advice. Official license repositor
 ## 每小时变更 / Hourly Changes
 
 <!-- MITNC-CHANGES:START -->
-> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 15:08 UTC** · 当前已核验采用仓库：**2966** 个（含发起仓库）。
+> 由每小时定时扫描自动更新 · 最近数据完成时间：**2027-01-02 16:08 UTC** · 当前已核验采用仓库：**2975** 个（含发起仓库）。
 
-### 最近一轮变更（2027-01-02 13:08 UTC → 2027-01-02 15:08 UTC）
+### 最近一轮变更（2027-01-02 15:08 UTC → 2027-01-02 16:08 UTC）
 
-- **新增采用：** +12 个
-- **撤换 / 移除：** -4 个
-- **净变化：** +8 个
+- **新增采用：** +10 个
+- **撤换 / 移除：** -1 个
+- **净变化：** +9 个
 
 #### 新增名单（最多展示前 25 个）
 
-- [`ggxyb/AIX-Forge`](https://github.com/ggxyb/AIX-Forge)（★ 0）
-- [`sadaharu-gintama/gcp-daily-digest`](https://github.com/sadaharu-gintama/gcp-daily-digest)（★ 0）
-- [`sadaharu-gintama/doxent-obsidian-sync`](https://github.com/sadaharu-gintama/doxent-obsidian-sync)（★ 0）
-- [`sadaharu-gintama/gemini-pdf-study-kit`](https://github.com/sadaharu-gintama/gemini-pdf-study-kit)（★ 0）
-- [`sadaharu-gintama/bitwarden-dedupe`](https://github.com/sadaharu-gintama/bitwarden-dedupe)（★ 0）
-- [`EncodexLabs/Afterstorm`](https://github.com/EncodexLabs/Afterstorm)（★ 0）
-- [`EncodexLabs/Infernus`](https://github.com/EncodexLabs/Infernus)（★ 0）
-- [`CuyoApp/douyin-like`](https://github.com/CuyoApp/douyin-like)（★ 0）
-- [`cn-zekang/glaze-blog`](https://github.com/cn-zekang/glaze-blog)（★ 0）
-- [`NoahMadison/guitar-string-ffc`](https://github.com/NoahMadison/guitar-string-ffc)（★ 0）
-- [`zokforce/zoklens`](https://github.com/zokforce/zoklens)（★ 0）
-- [`kino-koki/Modern-SSS`](https://github.com/kino-koki/Modern-SSS)（★ 0）
+- [`wujikei/wujikei.github.io`](https://github.com/wujikei/wujikei.github.io)（★ 1）
+- [`wujikei/kotonoha-shoin`](https://github.com/wujikei/kotonoha-shoin)（★ 1）
+- [`AAA-talent/codex-voice-roleplay`](https://github.com/AAA-talent/codex-voice-roleplay)（★ 1）
+- [`unscomic/WordGloss`](https://github.com/unscomic/WordGloss)（★ 1）
+- [`diecell-ai/daisy`](https://github.com/diecell-ai/daisy)（★ 0）
+- [`Yangxiaolongismygirl/cross-harness-hub`](https://github.com/Yangxiaolongismygirl/cross-harness-hub)（★ 0）
+- [`pressdot/Happy2027`](https://github.com/pressdot/Happy2027)（★ 0）
+- [`Sam-2177/flywire-locomotor-brakes`](https://github.com/Sam-2177/flywire-locomotor-brakes)（★ 0）
+- [`XueQi-Lu/project-sidescroll-mmo`](https://github.com/XueQi-Lu/project-sidescroll-mmo)（★ 0）
+- [`XueQi-Lu/turn-battler`](https://github.com/XueQi-Lu/turn-battler)（★ 0）
 
 #### 撤换 / 移除名单
 
-- [`Acrabxie/lumeri`](https://github.com/Acrabxie/lumeri)（★ 5） — 原文件 `LICENSE`
-- [`dkoshenkov/nothing-game`](https://github.com/dkoshenkov/nothing-game)（★ 0） — 原文件 `LICENSE`
-- [`deshark42/dsh-plugins`](https://github.com/deshark42/dsh-plugins)（★ 0） — 原文件 `LICENSE`
-- [`kerlico/nitrogen`](https://github.com/kerlico/nitrogen)（★ 0） — 原文件 `LICENSE`
+- [`ggxyb/AIX-Forge`](https://github.com/ggxyb/AIX-Forge)（★ 0） — 原文件 `LICENSE`
 
 ### 最近扫描区间汇总
 
 | 完成时间 | 触发方式 | 新增 | 撤换/移除 | 净变化 | 核验后总数 |
 | --- | --- | ---: | ---: | ---: | ---: |
+| 2027-01-02 16:08 UTC | 整点自动 | +10 | -1 | +9 | 2975 |
 | 2027-01-02 15:08 UTC | 整点自动 | +12 | -4 | +8 | 2966 |
 | 2027-01-02 13:08 UTC | 整点自动 | +2 | -1 | +1 | 2958 |
 | 2027-01-02 12:08 UTC | 整点自动 | +5 | -0 | +5 | 2957 |
@@ -80,7 +76,6 @@ This site is a measurement project, not legal advice. Official license repositor
 | 2027-01-02 09:09 UTC | 整点自动 | +5 | -0 | +5 | 2952 |
 | 2027-01-02 08:08 UTC | 整点自动 | +3 | -1 | +2 | 2947 |
 | 2027-01-02 07:08 UTC | 整点自动 | +4 | -0 | +4 | 2945 |
-| 2027-01-02 06:08 UTC | 整点自动 | +3 | -0 | +3 | 2941 |
 <!-- MITNC-CHANGES:END -->
 
 ---
